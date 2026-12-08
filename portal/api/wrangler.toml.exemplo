@@ -1,0 +1,21 @@
+# Modelo. Copie para wrangler.toml para ligar o serviço (docs/portal.md).
+# Nenhum segredo vai neste arquivo. Os ids abaixo saem da conta do Cloudflare, criados por quem tem a conta.
+name = "legis-api"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[vars]
+ORIGEM_SITE = "https://DOMINIO-DO-PORTAL"   # único site que pode enviar relatos
+RELATOS_ATIVOS = "nao"                      # "sim" liga o envio
+CONTAS_ATIVAS = "nao"                       # contas: estrutura desligada
+
+[[d1_databases]]
+binding = "DB"
+database_name = "legis-relatos"
+database_id = "PREENCHER"
+
+[[unsafe.bindings]]                         # limite de envios: 5 por minuto por endereço de rede, só em memória
+name = "LIMITE"
+type = "ratelimit"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }

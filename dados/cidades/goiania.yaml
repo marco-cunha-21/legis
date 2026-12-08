@@ -1,0 +1,523 @@
+# Cadastro de Goiânia: 20ª Legislatura (2025-2028).
+#
+# Este arquivo é a unidade de replicação do sistema: cidade nova é arquivo novo,
+# sem tocar no código. Ele também é a lista fechada de falantes possíveis: o
+# atribuidor só pode devolver um `id` daqui ou `desconhecido`. Nome que não está
+# aqui não pode ser publicado: por isso, mexer neste arquivo é ato editorial.
+#
+# Fonte da lista: https://www.goiania.go.leg.br/institucional/parlamentares
+# Partido = filiação atual informada pela Casa, que pode diferir da do pleito de
+# 2024.
+
+cidade: Goiânia
+uf: GO
+# @camaragoiania existe mas está parado desde 2012. As sessões vão pro canal
+# da TV Câmara, como transmissão ao vivo (aba /streams).
+canal_youtube: "https://www.youtube.com/@tvcamaragoiania"
+site_camara: "https://www.goiania.go.leg.br"
+# sapl: https://sapl.goiania.go.leg.br existe, mas em 2026-10-07 servia
+# certificado autoassinado. Verificação de TLS não se desliga para ler;
+# a chave fica vazia até o certificado ser válido.
+
+# Onde a Casa publica as atas. `{ano}` é substituído.
+atas:
+  indice: "https://www.goiania.go.leg.br/processo-legislativo/Atas-das-sessoes/atas-{ano}"
+  pausa_s: 3.0
+fuso: America/Sao_Paulo
+
+# `vereadores:` são sempre desta legislatura. Quem saiu vai para `entidades:`.
+legislatura:
+  numero: 20
+  inicio: 2025-01-01
+  fim: 2028-12-31
+
+# Formulações do ritual. Variam por casa legislativa: é isso que esta lista
+# existe pra absorver sem código novo. São regex Python, case-insensitive,
+# aplicadas sobre o texto do ASR (que não tem pontuação confiável).
+#
+# Se o padrão tiver grupo de captura, o grupo 1 é lido como o nome do orador.
+# Se não tiver, o nome é procurado no texto logo após a marca.
+ritual:
+  anuncio:
+    - "com a palavra,? (?:o|a) (?:nobre )?vereador(?:a)?"
+    - "(?:concedo|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?"
+    - "tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?"
+    # Este embute o nome no meio, então captura explicitamente: o grupo 1 é
+    # o que vai para resolver_nome.
+    - "(?:convido|chamo) (?:o|a) vereador(?:a)? (.{0,40}?) (?:para|pra) (?:fazer uso d)?a tribuna"
+    - "inscrito(?:a)? (?:o|a) vereador(?:a)?"
+  fim:
+    - "devolvo a palavra"
+    - "obrigad[oa],? (?:senhor|sr\\.?) presidente"
+    - "era o que (?:eu )?tinha a dizer"
+    - "encerro (?:a )?minha fala"
+
+vereadores:
+  - id: aava-santiago
+    nome_parlamentar: "Aava Santiago"
+    partido: PSB
+    variacoes: ["Ava Santiago"]
+    cargos:
+      - cargo: "4ª Secretária da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: anselmo-pereira
+    nome_parlamentar: "Anselmo Pereira"
+    partido: MDB
+    cargos:
+      - cargo: "1º Vice-Presidente da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: bessa
+    nome_parlamentar: "Bessa"
+    partido: Mobiliza
+
+  - id: bruno-diniz
+    nome_parlamentar: "Bruno Diniz"
+    partido: MDB
+
+  - id: cabo-senna
+    nome_parlamentar: "Cabo Senna"
+    partido: Mobiliza
+    variacoes: ["Senna"]
+
+  - id: coronel-urzeda
+    nome_parlamentar: "Coronel Urzêda"
+    grafia_dificil: true
+    partido: PL
+    variacoes: ["Urzêda", "Coronel Urzeda"]
+    cargos:
+      - cargo: "2º Vice-Presidente Corregedor"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: denicio-trindade
+    nome_parlamentar: "Denício Trindade"
+    partido: "União Brasil"
+
+  - id: rose-cruvinel
+    nome_parlamentar: "Doutora Rose Cruvinel"
+    nome_civil: "Maria Roselene Cruvinel"
+    partido: "União Brasil"
+    variacoes: ["Rose Cruvinel", "Doutora Rose", "Dra. Rose Cruvinel"]
+
+  - id: dr-gustavo
+    nome_parlamentar: "Dr. Gustavo"
+    partido: Agir
+    variacoes: ["Doutor Gustavo"]
+
+  - id: fabricio-rosa
+    nome_parlamentar: "Fabrício Rosa"
+    partido: PT
+
+  - id: romario-policarpo
+    nome_parlamentar: "GCM Romário Policarpo"
+    partido: Cidadania
+    variacoes: ["Romário Policarpo", "Policarpo", "Romário"]
+    # Cargos são datados: o presidente de 2025 não é necessariamente o de 2027.
+    cargos:
+      - cargo: "Presidente da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: geverson-abel
+    nome_parlamentar: "Geverson Abel"
+    partido: Republicanos
+
+  - id: henrique-alves
+    nome_parlamentar: "Henrique Alves"
+    partido: MDB
+    cargos:
+      - cargo: "1º Secretário da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: heyler-leao
+    nome_parlamentar: "Heyler Leão"
+    partido: PP
+    variacoes: ["Heyler"]
+
+  - id: igor-franco
+    nome_parlamentar: "Igor Franco"
+    partido: Podemos
+
+  - id: isaias-ribeiro
+    nome_parlamentar: "Isaías Ribeiro"
+    nome_civil: "Isaías Ribeiro Santana"
+    partido: Republicanos
+    cargos:
+      - cargo: "2º Vice-Presidente da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: juarez-lopes
+    nome_parlamentar: "Juarez Lopes"
+    nome_civil: "Juarez de Souza Lopes"
+    partido: PDT
+    cargos:
+      - cargo: "2º Secretário da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: katia
+    nome_parlamentar: "Kátia"
+    partido: PT
+
+  - id: leia-klebia
+    nome_parlamentar: "Léia Klebia"
+    grafia_dificil: true
+    partido: Podemos
+    variacoes: ["Leia Klebia", "Klebia"]
+    cargos:
+      - cargo: "4ª Vice-Presidente da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: leo-jose
+    nome_parlamentar: "Leo José"
+    partido: Solidariedade
+    variacoes: ["Léo José"]
+
+  - id: luan-alves
+    nome_parlamentar: "Luan Alves"
+    partido: MDB
+
+  - id: lucas-kitao
+    nome_parlamentar: "Lucas Kitão"
+    partido: Mobiliza
+    variacoes: ["Kitão"]
+
+  - id: lucas-vergilio
+    nome_parlamentar: "Lucas Vergílio"
+    partido: MDB
+    variacoes: ["Vergílio"]
+
+  - id: major-vitor-hugo
+    nome_parlamentar: "Major Vitor Hugo"
+    partido: PL
+    variacoes: ["Vitor Hugo", "Victor Hugo", "Major Victor Hugo"]
+
+  - id: markim-goya
+    nome_parlamentar: "Markim Goyá"
+    partido: PRD
+    variacoes: ["Marquim Goyá", "Markim Goiá"]
+
+  - id: olavo-pires
+    nome_parlamentar: "Olavo Pires"
+    partido: PRTB
+
+  - id: oseias-varao
+    nome_parlamentar: "Oséias Varão"
+    partido: PL
+    variacoes: ["Varão"]
+    cargos:
+      - cargo: "5º Secretário da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: pedro-azulao-jr
+    nome_parlamentar: "Pedro Azulão Jr"
+    partido: MDB
+    variacoes: ["Azulão", "Pedro Azulão", "Pedro Azulão Júnior"]
+
+  - id: professor-edward
+    nome_parlamentar: "Professor Edward"
+    nome_civil: "Edward Madureira"
+    partido: PT
+    variacoes: ["Edward Madureira Brasil"]
+
+  - id: ronilson-reis
+    nome_parlamentar: "Ronilson Reis"
+    partido: Solidariedade
+
+  - id: sanches-da-federal
+    nome_parlamentar: "Sanches da Federal"
+    partido: Progressistas
+    variacoes: ["Sanches"]
+
+  - id: sargento-novandir
+    nome_parlamentar: "Sargento Novandir"
+    partido: Democrata
+    variacoes: ["Novandir"]
+    cargos:
+      - cargo: "3º Vice-Presidente da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: thialu-guiotti
+    nome_parlamentar: "Thialu Guiotti"
+    grafia_dificil: true
+    partido: Avante
+    variacoes: ["Thialu"]
+    cargos:
+      - cargo: "3º Secretário da Mesa Diretora"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: tiao-peixoto
+    nome_parlamentar: "Tião Peixoto"
+    nome_civil: "Sebastião Peixoto"
+    partido: PSDB
+    cargos:
+      - cargo: "1º Vice-Presidente Corregedor"
+        inicio: 2025-01-01
+        fim: 2026-12-31
+
+  - id: welton-lemos
+    nome_parlamentar: "Welton Lemos"
+    grafia_dificil: true
+    partido: Novo
+
+  - id: william-do-armazem-silva
+    nome_parlamentar: "William do Armazém Silva"
+    partido: PRTB
+    variacoes: ["William do Armazém", "Armazém Silva"]
+
+  - id: willian-veloso
+    nome_parlamentar: "Willian Veloso"
+    partido: PL
+    variacoes: ["Veloso", "William Veloso"]
+
+# Quem pode ser citado sem poder falar. Escopo separado por construção: ver
+# resolver_falante() vs resolver_mencao() em legis/cadastro.py.
+#
+# Existe porque projeto tramita mais que mandato: a Casa cita autoria de
+# ex-vereadores da 19ª Legislatura. Com eles em `vereadores:` um ex-vereador
+# viraria orador possível e o veto de ambiguidade abriria um buraco.
+#
+# Fonte: .../institucional/parlamentares/Parlamentares-anteriores/parlamentares-19
+entidades:
+  - id: sandro-mabel
+    nome: "Sandro Mabel"
+    tipo: executivo
+    cargo: "Prefeito de Goiânia"
+    periodo:
+      inicio: 2025-01-01
+
+  - id: anderson-sales
+    nome: "Anderson Sales"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: bill-guerra
+    nome: "Bill Guerra"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: dr-gian
+    nome: "Dr. Gian"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: izidio-alves
+    nome: "Izídio Alves"
+    tipo: vereador_anterior
+    legislaturas: [19]
+    variacoes: ["Izidio Alves", "Isidio Alves"]
+
+  - id: joaozinho-guimaraes
+    nome: "Joãozinho Guimarães"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: kleybe-morais
+    nome: "Kleybe Morais"
+    tipo: vereador_anterior
+    legislaturas: [19]
+    variacoes: ["Kleybe"]
+
+  - id: leandro-sena
+    nome: "Leandro Sena"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: luciula-do-recanto
+    nome: "Luciula do Recanto"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: paulo-magalhaes
+    nome: "Paulo Magalhães"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: raphael-da-saude
+    nome: "Raphael da Saúde"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: sabrina-garcez
+    nome: "Sabrina Garcez"
+    tipo: vereador_anterior
+    legislaturas: [19]
+    variacoes: ["Sabrina"]
+
+  - id: sandes-junior
+    nome: "Sandes Júnior"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: clecio-alves
+    nome: "Clécio Alves"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: danilo-arraes
+    nome: "Danilo Arraes"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: delegado-alvaro-cassio
+    nome: "Delegado Álvaro Cássio"
+    tipo: vereador_anterior
+    legislaturas: [19]
+    variacoes: ["Álvaro Cássio"]
+
+  - id: edgar-duarte
+    nome: "Edgar Duarte"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: edivaldo-carlos
+    nome: "Edivaldo Carlos"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: fabricio-bonfim
+    nome: "Fabrício Bonfim"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: felipe-cortes
+    nome: "Felipe Cortes"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: gabriela-rodart
+    nome: "Gabriela Rodart"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: guilherme-graus
+    nome: "Guilherme Graus"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: jaiminho
+    nome: "Jaiminho"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: kilao
+    nome: "Kilão"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: marcos-antonio
+    nome: "Marcos Antonio"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: marcos-rosa
+    nome: "Marcos Rosa"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: marcio-do-carmo
+    nome: "Márcio do Carmo"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: marlon
+    nome: "Marlon"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: mauro-rubem
+    nome: "Mauro Rubem"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: pastor-wilson
+    nome: "Pastor Wilson"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: paulo-henrique-da-farmacia
+    nome: "Paulo Henrique da Farmácia"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: professor-marcio
+    nome: "Professor Márcio"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: rodolfo-souza
+    nome: "Rodolfo Souza"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: santana-gomes
+    nome: "Santana Gomes"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+  - id: telemaco-brandao
+    nome: "Telêmaco Brandão"
+    tipo: vereador_anterior
+    legislaturas: [19]
+
+# Vocabulário local. Vira initial_prompt via cadastro.gerar_initial_prompt().
+#
+# `colide_com` define a prioridade do termo
+# no orçamento de 223 tokens do prompt. O critério é irrecuperabilidade, não
+# importância. Quando "Comurg" vira "com urgência", o texto resultante é
+# português perfeito: nenhum casamento aproximado conserta depois, porque não
+# há nada de errado com ele; só não é o que foi dito. Já um nome com uma letra
+# trocada o resolver_nome() da Fase 1 recupera.
+#
+# Termo sem `colide_com` é prioridade baixa: entra se sobrar orçamento.
+vocabulario_extra:
+  - termo: Comurg          # Companhia de Urbanização de Goiânia
+    colide_com: "com urgência"
+  - termo: Amma            # Agência Municipal do Meio Ambiente
+    colide_com: "ama"
+  - termo: Paço Municipal
+    colide_com: "passo municipal"
+  - termo: CCJR            # Const., Justiça e Redação: é como a Casa escreve
+    colide_com: "cê cê jota erre"
+  - termo: SET             # Superintendência de Trânsito
+    colide_com: "sete"
+  - termo: Sedem
+    colide_com: "se dem"
+  - termo: Seinfra
+    colide_com: "se infra"
+  - termo: Comob
+    colide_com: "com ob"
+  - termo: Saneago
+    colide_com: "sane ago"
+  - termo: APM             # Área Pública Municipal
+    colide_com: "a pê eme"
+  - termo: Seplanh
+  - termo: Palácio das Campinas
+  - termo: Plenário Vereador Trajano Guimarães
+  - termo: Comissão de Constituição, Justiça e Redação
+  - termo: Comissão de Finanças e Tributação
+  - termo: autógrafo de lei
+  - termo: plano diretor
+  - termo: zoneamento
+  - termo: IPTU
+  - termo: ISS
+  - termo: emenda impositiva
+  - termo: requerimento
+  - termo: moção de aplauso
+  - termo: projeto de lei complementar
+  - termo: regime de urgência
+  - termo: questão de ordem
+  - termo: aparte
+  - termo: tribuna
+  - termo: Setor Bueno
+  - termo: Jardim Goiás

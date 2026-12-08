@@ -1,0 +1,230 @@
+{
+ "regra": "Votação nominal = registro de votação (RegistroVotacao, API do SAPL) com pelo menos um voto individual (VotoParlamentar). Janela: votações de sessões plenárias com data_inicio entre 2025-02-01 e 2026-11-17 (data da sessão a que pertence o item da ordem do dia ou do expediente votado). Só sessões do plenário: ficam fora as votações em 'sessões plenárias' cujo tipo (TipoSessaoPlenaria) indica reunião de comissão, CPI, audiência pública, seminário/fórum/conferência, parlamento mirim/jovem, teste ou treinamento (regex em coletar.py: NAO_PLENARIA; 'Reunião' só conta como plenário quando qualificada como ordinária, extraordinária, especial, solene etc.); essas exclusões não contam para o cap e são listadas por câmara. Ficam fora também as votações de teste ou treinamento do sistema, pela ementa (lista fechada em coletar.py: MARCAS_TESTE), listadas em meta.exclusoes_teste. Por câmara, as votações nominais da janela que o Legis leu; quando ele viu mais votos ou votações do que publica (teto de páginas, erro ou registro não devolvido pelo servidor), a câmara sai com incompleta = true e as datas da votação mais antiga e da mais recente publicadas. Tipo da votação (tipo_votacao do SAPL): 2 nominal, 1 simbólica, 3 secreta, 4 leitura. Só a nominal entra na contagem de votações nominais e de votos. Votação secreta sai com o resultado e os totais publicados e sem nenhum voto individual, mesmo que a câmara os tenha lançado. Simbólica e leitura com voto lançado saem com os votos, marcadas pelo tipo, fora da contagem de nominais. Voto: o texto exatamente como o SAPL publica (Sim, Não, Abstenção, Não Votou, ...). Simbólicas (registro sem nenhum voto individual) só são contadas, não listadas, e a contagem usa a data de registro (data_hora) do registro de votação a partir de 'simbolicas_desde', não a data da sessão. Totais (sim, nao, abstencoes) = os números publicados no próprio registro de votação. Câmaras = as que estão com status ok no arquivo de câmaras da coleta (VEREADORES_JSON).",
+ "janela": {
+  "desde": "2025-02-01",
+  "ate": "2026-11-17"
+ },
+ "cap": 1000000000,
+ "gerado_em": "2026-11-17T20:56:59+00:00",
+ "fonte": "API REST do SAPL de cada câmara: /api/sessao/votoparlamentar/, /api/sessao/registrovotacao/, /api/sessao/ordemdia/, /api/sessao/expedientemateria/, /api/sessao/sessaoplenaria/, /api/materia/materialegislativa/, /api/materia/tipomaterialegislativa/, /api/sessao/tiporesultadovotacao/, /api/parlamentares/parlamentar/",
+ "contagens": {
+  "camaras": 647,
+  "por_status": {
+   "ok": 512,
+   "inacessivel": 18,
+   "sem_votacao_registrada": 44,
+   "so_simbolicas": 73
+  },
+  "inacessiveis_por_motivo": {
+   "rede:ConnectionError": 15,
+   "http_504_repetido": 1,
+   "rede:ReadTimeout": 1,
+   "registros_http_404": 1
+  },
+  "camaras_com_nominal": 511,
+  "camaras_cap_atingido": 0,
+  "camaras_incompletas": 1,
+  "camaras_incompletas_com_nominal": 1,
+  "camaras_limite_paginas": 0,
+  "camaras_registros_nao_devolvidos": 0,
+  "votacoes_sem_registro": 0,
+  "votacoes_teste_excluidas": 4,
+  "camaras_filtro_data_ignorado": 2,
+  "camaras_filtro_data_nao_verificado": 0,
+  "votacoes_nominais": 129304,
+  "votos_individuais": 1433794,
+  "simbolicas_contadas": 206774,
+  "parlamentares_fora_da_lista": 329,
+  "parlamentares_fora_da_lista_na_coleta": 353,
+  "parlamentares_em_camara_sem_lista": 18,
+  "camaras_com_nominal_sem_lista": 2,
+  "registros_de_voto": 1433794,
+  "votos": 1327720,
+  "votacoes_secretas_sem_voto": 3,
+  "votacoes_simbolicas_com_voto": 76,
+  "votacoes_leitura_com_voto": 42,
+  "camaras_so_com_tipo_nao_nominal": 1
+ },
+ "valores_voto": {
+  "Sim": 1298658,
+  "Não Votou": 106115,
+  "Não": 25412,
+  "Abstenção": 5268,
+  "Abster": 2,
+  "Ausente": 2
+ },
+ "mascaramento_ementas": {
+  "[data omitida]": 39,
+  "[CPF omitido]": 3,
+  "[telefone omitido]": 1,
+  "[e-mail omitido]": 3,
+  "[RG omitido]": 1
+ },
+ "mascaramento_regra": "dado pessoal dentro de ementas, pela máscara de portal/gerador/limpar_pessoais.py: CPF (com dígito verificador), RG civil, telefone, e-mail e data de nascimento viram [CPF omitido], [RG omitido], [telefone omitido], [e-mail omitido], [data omitida]",
+ "tipo_votacao_codigos": {
+  "2": 129304,
+  "1": 76,
+  "4": 42,
+  "3": 3
+ },
+ "exclusoes_teste": {
+  "regra": "votação cuja ementa traz marca explícita de teste ou treinamento do sistema (lista fechada em coletar.py, MARCAS_TESTE); a votação sai da publicação e fica listada aqui",
+  "marcas": [
+   "treinamento de votacao ou do sistema",
+   "teste de votacao ou do sistema",
+   "teste no sistema",
+   "materia ficticia",
+   "votacao ou materia de teste",
+   "para fins de teste",
+   "simulacao de votacao",
+   "ementa so 'teste'"
+  ],
+  "votacoes": [
+   {
+    "id": 1174,
+    "motivo": "treinamento de votacao ou do sistema",
+    "materia": "PLOL 1/2013",
+    "ementa": "Projeto para treinamento de votação!",
+    "c": "3104205"
+   },
+   {
+    "id": 1173,
+    "motivo": "treinamento de votacao ou do sistema",
+    "materia": "REQ 2/2013",
+    "ementa": "Requerimento 02 para treinamento de votação!",
+    "c": "3104205"
+   },
+   {
+    "id": 1172,
+    "motivo": "treinamento de votacao ou do sistema",
+    "materia": "REQ 1/2013",
+    "ementa": "Requerimento para treinamento de votação!",
+    "c": "3104205"
+   },
+   {
+    "id": 3973,
+    "motivo": "teste de votacao ou do sistema",
+    "materia": "P-LOM 2/2025",
+    "ementa": "PROPOSTA FICTÍCIA PARA TESTE DO SISTEMA SAPL - ACRESCENTA DISPOSITIVOS À LEI ORGÂNICA DO MUNICÍPIO DE LAGOA DA PRATA PARA ESTABELECER DIRETRIZES DE MODERNIZAÇÃO, TRANSPARÊNCIA E REGISTRO DOS ATOS DO PROCESSO LEGISLATIVO E DÁ OUTRAS PROVIDÊNCIAS.",
+    "c": "3137205"
+   }
+  ]
+ },
+ "limite_paginas_votos": null,
+ "campos": {
+  "votacoes[].id": "id do registro de votação no SAPL da câmara (único só dentro da câmara; chave = c + id)",
+  "votacoes[].c": "código IBGE do município",
+  "votacoes[].data": "data da sessão plenária",
+  "votacoes[].s": "id da sessão plenária no SAPL",
+  "votacoes[].tipo_sessao": "nome do tipo da sessão no SAPL",
+  "votacoes[].tipo_votacao": "código tipo_votacao do item da pauta, como o SAPL devolve",
+  "votacoes[].totais": "sim/nao/abstencoes publicados no registro de votação",
+  "votacoes[].u": "página pública de resumo da sessão (https://<host>/sessao/<s>/resumo)",
+  "votacoes[].votos": "[parlamentar_id, voto como publicado]",
+  "materia.u": "https://<host>/materia/<id>",
+  "camaras[].n_simbolicas": "registros de votação sem voto individual com data de registro >= simbolicas_desde",
+  "camaras[].incompleta": "true = o Legis viu na janela mais votos ou votações do que publica (motivos_incompleta)",
+  "camaras[].motivos_incompleta": "limite_paginas (leitura dos votos parou num teto de páginas), votos_incompleto (erro numa página de votos), registros_nao_devolvidos (votações nominais vistas sem o registro de votação: placar, matéria e sessão)",
+  "camaras[].votacao_mais_antiga": "data da sessão da votação publicada mais antiga (e mais_recente, a mais nova)",
+  "camaras[].votos_total_api": "votos individuais com data de registro na janela, segundo a paginação da API; só preenchido quando filtro_data é aplicado ou conferido_pela_leitura",
+  "camaras[].filtro_data": "o servidor aplica o filtro data_hora__gte? aplicado (a mesma contagem com data no futuro deu 0), ignorado (deu o mesmo total, ou a leitura achou voto de antes da janela), conferido_pela_leitura (a leitura foi até o começo da janela) ou nao_verificado",
+  "camaras[].votos_total_sistema": "só com filtro_data ignorado: o total da API, que é o da história inteira do sistema",
+  "camaras[].votos_janela_contados": "só com filtro_data ignorado: votos com data de registro na janela, contados um a um na leitura (quando ela chegou ao começo da janela)",
+  "camaras[].votos_lidos": "votos individuais que o Legis leu (antes de filtrar sessão e janela)",
+  "camaras[].votos_publicados": "votos individuais publicados no portal para a câmara",
+  "camaras[].votacoes_sem_registro": "votações nominais vistas e não publicadas porque o registro não veio",
+  "camaras[].motivo_sem_nominal": "só em sem_nominal_na_janela: comissao, fora_da_janela (sessão antes da janela) ou os dois",
+  "camaras[].coletado_em": "momento (UTC) em que o Legis leu a câmara; votos lançados depois não estão no arquivo",
+  "camaras[].ate_coleta": "data final da janela usada na leitura desta câmara",
+  "camaras[].excluidas_teste": "votações de teste ou treinamento retiradas: id, motivo, matéria, ementa"
+ },
+ "divisao": "um arquivo por UF: votos-municipais-<UF>.json",
+ "temas": {
+  "aceitos": [
+   "saude",
+   "educacao",
+   "seguranca",
+   "transporte",
+   "ambiente",
+   "assistencia",
+   "economia",
+   "cultura",
+   "homenagens"
+  ],
+  "regra": "docs/verificacoes.md",
+  "teste": {
+   "saude": {
+    "precisao": 0.868,
+    "cobertura": 0.592,
+    "vp": 781,
+    "fp": 119,
+    "fn": 539,
+    "passa": true
+   },
+   "educacao": {
+    "precisao": 0.847,
+    "cobertura": 0.74,
+    "vp": 494,
+    "fp": 89,
+    "fn": 174,
+    "passa": true
+   },
+   "seguranca": {
+    "precisao": 0.867,
+    "cobertura": 0.633,
+    "vp": 945,
+    "fp": 145,
+    "fn": 549,
+    "passa": true
+   },
+   "transporte": {
+    "precisao": 0.828,
+    "cobertura": 0.682,
+    "vp": 341,
+    "fp": 71,
+    "fn": 159,
+    "passa": true
+   },
+   "ambiente": {
+    "precisao": 0.842,
+    "cobertura": 0.643,
+    "vp": 506,
+    "fp": 95,
+    "fn": 281,
+    "passa": true
+   },
+   "assistencia": {
+    "precisao": 0.84,
+    "cobertura": 0.532,
+    "vp": 1371,
+    "fp": 261,
+    "fn": 1206,
+    "passa": true
+   },
+   "economia": {
+    "precisao": 0.842,
+    "cobertura": 0.554,
+    "vp": 1641,
+    "fp": 307,
+    "fn": 1319,
+    "passa": true
+   },
+   "cultura": {
+    "precisao": 0.811,
+    "cobertura": 0.469,
+    "vp": 284,
+    "fp": 66,
+    "fn": 321,
+    "passa": true
+   },
+   "homenagens": {
+    "precisao": 0.825,
+    "cobertura": 0.608,
+    "vp": 268,
+    "fp": 57,
+    "fn": 173,
+    "passa": true
+   }
+  }
+ }
+}

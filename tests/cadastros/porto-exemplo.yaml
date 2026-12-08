@@ -1,0 +1,207 @@
+# Cadastro fictício de teste, gerado por scripts/gerar_cadastros_teste.py com semente fixa. Casa, pessoas,
+# nomes, títulos, cargos, datas, partidos, códigos, conflitos e topônimos são sorteados de listas escritas
+# à mão no próprio script; nada vem de cadastro real.
+cidade: Porto Exemplo
+uf: ZZ
+canal_youtube: ''
+fuso: America/Sao_Paulo
+legislatura:
+  numero: 24
+  inicio: &id001 2025-01-01
+  fim: 2028-12-31
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|chamo) (?:o|a) vereador(?:a)? (.{0,40}?) (?:para|pra) (?:fazer uso d)?a tribuna
+  - (?:convido|solicito|solicitou)\s+(?:ao|à|a)\s+(?:nobre\s+)?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  - ^\s*vereador(?:a)?\s+([^,.!?]{2,40})
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+vereadores:
+- id: liez
+  nome_parlamentar: Liez
+  nome_civil: Liez Revuux Láaz
+  partido: PARTIDO D
+  cargos:
+  - cargo: 3º Secretário da Mesa Diretora
+    inicio: 2025-01-18
+    fim: 2026-07-25
+- id: lofuez-meguuz
+  nome_parlamentar: Lofuez Méguuz
+  nome_civil: Lofuez Méguuz
+  partido: PARTIDO F
+  cargos:
+  - cargo: 1º Vice-Presidente da Mesa Diretora
+    inicio: 2025-02-18
+- id: feriez-vazuaz
+  nome_parlamentar: Pastor Fériez Vazuaz
+  nome_civil: Fériez Vazuaz Liuz
+  partido: PARTIDO D
+  variacoes:
+  - Fériez Vazuaz
+  - Pr. Fériez Vazuaz
+  - Feriez Vazuaz
+  - Vazuaz
+- id: miix-fomouz
+  nome_parlamentar: Miix Fomouz
+  nome_civil: Miix Fomouz
+  partido: PARTIDO B
+- id: diloaz
+  nome_parlamentar: Diloaz
+  nome_civil: Diloaz Lóix Bósaux
+  partido: PARTIDO C
+- id: seaz-zobuox
+  nome_parlamentar: Séaz Zóbuox
+  nome_civil: Séaz Zóbuox
+  partido: PARTIDO B
+- id: raaz-beox
+  nome_parlamentar: Ráaz Beox
+  nome_civil: Ráaz Beox Baix
+  partido: PARTIDO D
+  variacoes:
+  - Beox
+  cargos:
+  - cargo: 1º Secretário da Mesa Diretora
+    inicio: 2025-02-10
+- id: dureix-vuux
+  nome_parlamentar: Dureix Vúux
+  nome_civil: Dureix Vúux Numuix
+  partido: PARTIDO A
+  variacoes:
+  - Dureix Vuux
+  - Vúux
+- id: loux-do-memoix
+  nome_parlamentar: Loux do Memoix
+  nome_civil: Loux do Memoix Mólaaz
+  partido: PARTIDO F
+- id: diuz-zuguux
+  nome_parlamentar: Diuz Zúguux
+  nome_civil: Diuz Zúguux Vitaux
+  partido: PARTIDO E
+- id: zeuz-siix
+  nome_parlamentar: Zeuz Siix
+  nome_civil: Zeuz Siix
+  partido: PARTIDO E
+  variacoes:
+  - Siix
+  grafia_dificil: true
+  cargos:
+  - cargo: 2º Vice-Presidente da Mesa Diretora
+    inicio: 2025-01-26
+    fim: 2026-10-18
+- id: vogauz-bouz
+  nome_parlamentar: Coronel Vógauz Bóuz
+  nome_civil: Vógauz Bóuz
+  partido: PARTIDO C
+  variacoes:
+  - Vógauz Bóuz
+  - Cel. Vógauz Bóuz
+  - Vogauz Bouz
+- id: petaaz-neliuz
+  nome_parlamentar: Pétaaz Neliuz
+  nome_civil: Pétaaz Neliuz
+  partido: PARTIDO D
+  variacoes:
+  - Neliuz
+  cargos:
+  - cargo: 2º Secretário da Mesa Diretora
+    inicio: 2025-01-02
+- id: voox-rosaix
+  nome_parlamentar: Voox Rosaix
+  nome_civil: Voox Rosaix Silaix
+  partido: PARTIDO E
+- id: taez-saux
+  nome_parlamentar: Taez Saux
+  nome_civil: Taez Saux Zoix
+  partido: PARTIDO D
+  grafia_dificil: true
+- id: gubiaz-zapiix
+  nome_parlamentar: Gubiaz Zapiix
+  nome_civil: Gubiaz Zapiix Reox
+  partido: PARTIDO B
+  cargos:
+  - cargo: Presidente da Mesa Diretora
+    inicio: 2025-02-24
+- id: maraez-dos-zuux
+  nome_parlamentar: Maraez dos Zuux
+  nome_civil: Maraez dos Zuux Riux
+  partido: PARTIDO B
+- id: dureix-nauz
+  nome_parlamentar: Dureix Nauz
+  nome_civil: Dureix Nauz Vóux
+  partido: PARTIDO E
+- id: caez
+  nome_parlamentar: Caez
+  nome_civil: Caez Ráez
+  partido: PARTIDO F
+- id: vuox-zebaix
+  nome_parlamentar: Vuox Zebaix
+  nome_civil: Vuox Zebaix Teix
+  partido: PARTIDO A
+- id: foix-seux
+  nome_parlamentar: Fóix Séux
+  nome_civil: Fóix Séux Ciez
+  partido: PARTIDO A
+  variacoes:
+  - Foix Seux
+- id: vuez
+  nome_parlamentar: Vuez
+  nome_civil: Vuez Poez Vátiix
+  partido: PARTIDO F
+  grafia_dificil: true
+- id: nituix-naox-neto
+  nome_parlamentar: Nituix Naox Neto
+  nome_civil: Nituix Naox Neto
+  partido: PARTIDO C
+  variacoes:
+  - Naox
+- id: veix-bamaux
+  nome_parlamentar: Veix Bamaux
+  nome_civil: Veix Bamaux Geneux
+  partido: PARTIDO C
+entidades:
+- id: doaz-betouz
+  nome: Doaz Bétouz
+  tipo: executivo
+  cargo: Prefeito de Porto Exemplo
+  periodo:
+    inicio: *id001
+- id: caaz-daaz
+  nome: Cáaz Daaz
+  tipo: vereador_anterior
+  legislaturas:
+  - 23
+- id: roaz-diux
+  nome: Róaz Díux
+  tipo: vereador_anterior
+  legislaturas:
+  - 23
+toponimos:
+- id: dist-tumuuz
+  nome: Tumuuz
+  tipo: distrito
+  fonte: referencia_humana
+  variacoes:
+  - Tu Muuz
+- id: log-liez-peguaz-cuuz
+  nome: Liez Peguaz Cuuz
+  tipo: logradouro
+  fonte: referencia_humana
+- id: equ-riuz
+  nome: Escola Ríuz
+  tipo: equipamento
+  fonte: referencia_humana
+vocabulario_extra:
+- termo: Comurex
+  colide_com: com urex
+- termo: Sedemix
+  colide_com: se demix
+- termo: CCJR
+  colide_com: cê cê jota erre
+- termo: Seplanux

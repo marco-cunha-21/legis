@@ -1,0 +1,84 @@
+{
+ "conferido_em": "2026-11-10",
+ "etapas": [
+  "fonte identificada",
+  "coleta",
+  "organização",
+  "indexação",
+  "publicação"
+ ],
+ "frentes": [
+  {
+   "nome": "Câmaras municipais",
+   "fonte_identificada": {
+    "n": 1190,
+    "de": 5571,
+    "unidade": "municípios com SAPL achado (de 5.571 sondados)"
+   },
+   "coleta": {
+    "n": 131,
+    "unidade": "câmaras com acervo baixado"
+   },
+   "organizacao": {
+    "n": 55305,
+    "unidade": "sessões únicas (deduplicadas)",
+    "alerta": "o acervo guarda páginas repetidas: 336.715 linhas eram 147.938 registros únicos"
+   },
+   "indexacao": {
+    "n": 1574,
+    "unidade": "vereadores em exercício com ficha (presença em sessão desde 01/02/2025)"
+   },
+   "publicacao": {
+    "n": null,
+    "unidade": "não há portal publicado"
+   }
+  },
+  {
+   "nome": "Câmara dos Deputados",
+   "fonte_identificada": {
+    "n": 4,
+    "unidade": "arquivos anuais oficiais (votações, votos, orientações, discursos)"
+   },
+   "coleta": {
+    "n": 195121,
+    "unidade": "votações 1935–2026, de todos os órgãos, nominais e simbólicas (arquivos anuais lidos em 15/11/2026)"
+   },
+   "organizacao": {
+    "n": 1927219,
+    "unidade": "registros de voto individual 2001–2026 (15/11/2026); em 10/11/2026 o arquivo de 2021 não tinha baixado e o total era 1.604.982"
+   },
+   "indexacao": {
+    "n": 1880228,
+    "unidade": "votos válidos de plenário 2003–2026 (Sim, Não, Obstrução, Abstenção) no indicador de fidelidade"
+   },
+   "publicacao": {
+    "n": null,
+    "unidade": "não publicado"
+   }
+  },
+  {
+   "nome": "Senado Federal",
+   "fonte_identificada": {
+    "n": 5,
+    "unidade": "serviços oficiais (senadores, votações, discursos, notas taquigráficas, áudio)"
+   },
+   "coleta": {
+    "n": 3656,
+    "unidade": "votações nominais (sincronizando desde 1991)"
+   },
+   "organizacao": {
+    "n": 98386,
+    "unidade": "discursos"
+   },
+   "indexacao": {
+    "n": 87,
+    "unidade": "trechos de sessão com registro alinhado ao áudio (92% das palavras no segundo exato)"
+   },
+   "publicacao": {
+    "n": null,
+    "unidade": "não publicado"
+   }
+  }
+ ],
+ "bloqueios": []
+}

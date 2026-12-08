@@ -1,0 +1,21 @@
+# Versões exatas com que as medições de pesquisa/ foram feitas. Trocar a versão do
+# faster-whisper ou do ctranslate2 muda a transcrição; para comparar com os números
+# publicados, instale estas: pip install -r versoes-da-medicao.txt
+
+yt-dlp==2026.07.04
+
+faster-whisper==1.2.1
+ctranslate2==4.8.1
+tokenizers==0.23.1
+onnxruntime==1.28.0
+av==18.1.0
+numpy==2.5.2
+
+pydantic==2.13.4
+PyYAML==6.0.3
+pypdf==6.16.1
+
+jiwer==4.0.0
+num2words==0.5.14
+
+pytest==9.1.1

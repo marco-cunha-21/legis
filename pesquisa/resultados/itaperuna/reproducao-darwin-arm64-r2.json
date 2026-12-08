@@ -1,0 +1,38 @@
+{
+ "quando": "2026-10-08T06:53:22+00:00",
+ "maquina": "darwin-arm64",
+ "limiar": 0.229172,
+ "reproduziu": true,
+ "diferencas": {},
+ "esta_maquina": {
+  "fase_1": {
+   "palavras_referencia": 3602,
+   "certas": 2116,
+   "tipo_1": 705,
+   "tipo_2": null,
+   "desconhecido": 781,
+   "cobertura": 0.7832,
+   "precisao": 0.7501
+  },
+  "janela": {
+   "palavras_referencia": 3602,
+   "certas": 1859,
+   "tipo_1": 0,
+   "tipo_2": null,
+   "desconhecido": 1743,
+   "cobertura": 0.5161,
+   "precisao": 1.0
+  },
+  "ultima_fala": {
+   "palavras_referencia": 3602,
+   "certas": 2116,
+   "tipo_1": 0,
+   "tipo_2": null,
+   "desconhecido": 1486,
+   "cobertura": 0.5875,
+   "precisao": 1.0
+  },
+  "agrupamentos": 10,
+  "turnos": 21
+ }
+}

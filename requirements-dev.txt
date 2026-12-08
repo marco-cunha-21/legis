@@ -1,0 +1,9 @@
+# Ambiente mínimo para rodar a suíte inteira que não precisa de GPU nem de
+# modelo baixado: núcleo + PDF + planilhas + medição + geração e envio dos datasets
+# (pyarrow e huggingface_hub; a suíte roda com HF_HUB_OFFLINE=1, tests/conftest.py) + pytest.
+#
+#   pip install -r requirements-dev.txt
+#
+# Os extras `asr` e `diarizacao` (faster-whisper, torch, pyannote) ficam de
+# fora: os testes que dependem deles pulam com motivo escrito.
+-e .[dev,pdf,planilhas,avaliacao,datasets,verificacao]

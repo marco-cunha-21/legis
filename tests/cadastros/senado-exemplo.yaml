@@ -1,0 +1,747 @@
+# Cadastro fictício de teste, gerado por scripts/gerar_cadastros_teste.py com semente fixa. Casa, pessoas,
+# nomes, títulos, cargos, datas, partidos, códigos, conflitos e topônimos são sorteados de listas escritas
+# à mão no próprio script; nada vem de cadastro real.
+cidade: Senado Exemplo
+uf: ZZ
+procedencia_obrigatoria: true
+canal_youtube: ''
+fuso: America/Sao_Paulo
+legislatura:
+  numero: 28
+  inicio: &id001 2025-01-01
+  fim: &id002 2028-12-31
+ritual:
+  anuncio:
+  - pass(?:o|ar|amos|ando)\s+a\s+palavra(?:\s*,[^,]{1,60},)?\s+(?:a|ao|à|para\s+o|para\s+a|pro|pra)\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\s+)*senador(?:a)?(?:\s+l[ií]der)?
+  - conced(?:o|er|eu)\s+a\s+palavra(?:\s*,[^,]{1,60},)?\s+(?:a|ao|à|para\s+o|para\s+a)\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\s+)*senador(?:a)?(?:\s+l[ií]der)?
+  - com\s+a\s+palavra,?\s+(?:o|a)\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\s+)*senador(?:a)?
+  - tem\s+a\s+palavra,?\s+(?:o|a)\s+(?:(?:nobre|querid[oa])\s+)*senador(?:a)?
+  - pr[oó]xim[oa]\s+orador(?:a)?\s+inscrit[oa](?:\s+[ée])?,?\s+(?:o\s+|a\s+)?senador(?:a)?
+  continuacao:
+  - ^\W*(?:v\.?\s*ex[aª]s?\.?|vossa\s+excel[eê]ncia)\s+(?:disp[õo]e|tem)\b.{0,40}\bminutos?\b
+  - ^\W*(?:pelo\s+tempo\s+de\s+|por\s+)\w+\s+minutos?\W*$
+  fim:
+  - muito obrigad[oa],? (?:sr\.?|senhor) presidente
+  - era o que eu tinha a dizer
+vereadores:
+- id: tepeaz-da-tuix
+  nome_parlamentar: Tépeaz da Tuix
+  nome_civil: Tépeaz da Tuix Nineix
+  partido: PARTIDO B
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Tépeaz da Tuix
+      detalhe: CodigoParlamentar 990880
+    nome_civil:
+    - fonte: senado
+      valor: Tépeaz da Tuix Nineix
+      detalhe: CodigoParlamentar 990880
+    partido:
+    - fonte: senado
+      valor: PARTIDO B
+      detalhe: CodigoParlamentar 990880
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990880
+- id: nevoix-caraaz
+  nome_parlamentar: Nevoix Cáraaz
+  nome_civil: Nevoix Cáraaz
+  partido: PARTIDO D
+  variacoes:
+  - Nevoix Caraaz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Nevoix Cáraaz
+      detalhe: CodigoParlamentar 990881
+    nome_civil:
+    - fonte: senado
+      valor: Nevoix Cáraaz
+      detalhe: CodigoParlamentar 990881
+    partido:
+    - fonte: senado
+      valor: PARTIDO D
+      detalhe: CodigoParlamentar 990881
+    variacoes:
+    - fonte: senado
+      valor: Nevoix Caraaz
+      detalhe: CodigoParlamentar 990881
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990881
+- id: fouz-cuguez
+  nome_parlamentar: Doutora Fouz Cuguez
+  nome_civil: Fouz Cuguez
+  partido: PARTIDO D
+  variacoes:
+  - Fouz Cuguez
+  - Dra. Fouz Cuguez
+  - Zuez Caix
+  mandato:
+    inicio: *id001
+    fim: *id002
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Zuez Caix'', SAPL ''Doutora Fouz Cuguez''. As duas estão indexadas.'
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Doutora Fouz Cuguez
+      detalhe: CodigoParlamentar 990882
+    - fonte: tse
+      valor: Zuez Caix
+      detalhe: NM_URNA_CANDIDATO, inventado
+    nome_civil:
+    - fonte: senado
+      valor: Fouz Cuguez
+      detalhe: CodigoParlamentar 990882
+    partido:
+    - fonte: senado
+      valor: PARTIDO D
+      detalhe: CodigoParlamentar 990882
+    variacoes:
+    - fonte: senado
+      valor: Fouz Cuguez; Dra. Fouz Cuguez; Zuez Caix
+      detalhe: CodigoParlamentar 990882
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990882
+- id: ceuz
+  nome_parlamentar: Ceuz
+  nome_civil: Ceuz Zabeuz
+  partido: PARTIDO B
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Ceuz
+      detalhe: CodigoParlamentar 990883
+    nome_civil:
+    - fonte: senado
+      valor: Ceuz Zabeuz
+      detalhe: CodigoParlamentar 990883
+    partido:
+    - fonte: senado
+      valor: PARTIDO B
+      detalhe: CodigoParlamentar 990883
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990883
+- id: ruez-gaux
+  nome_parlamentar: Ruez Gaux
+  nome_civil: Ruez Gaux
+  partido: PARTIDO C
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Ruez Gaux
+      detalhe: CodigoParlamentar 990884
+    nome_civil:
+    - fonte: senado
+      valor: Ruez Gaux
+      detalhe: CodigoParlamentar 990884
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990884
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990884
+- id: bouz-faez
+  nome_parlamentar: Bouz Faez
+  nome_civil: Bouz Faez
+  partido: PARTIDO C
+  variacoes:
+  - Faez
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Bouz Faez
+      detalhe: CodigoParlamentar 990885
+    nome_civil:
+    - fonte: senado
+      valor: Bouz Faez
+      detalhe: CodigoParlamentar 990885
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990885
+    variacoes:
+    - fonte: senado
+      valor: Faez
+      detalhe: CodigoParlamentar 990885
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990885
+- id: reox-goez-neto
+  nome_parlamentar: Reox Góez Neto
+  nome_civil: Reox Góez Neto
+  partido: PARTIDO A
+  variacoes:
+  - Reox Goez Neto
+  - Góez
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Reox Góez Neto
+      detalhe: CodigoParlamentar 990886
+    nome_civil:
+    - fonte: senado
+      valor: Reox Góez Neto
+      detalhe: CodigoParlamentar 990886
+    partido:
+    - fonte: senado
+      valor: PARTIDO A
+      detalhe: CodigoParlamentar 990886
+    variacoes:
+    - fonte: senado
+      valor: Reox Goez Neto; Góez
+      detalhe: CodigoParlamentar 990886
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990886
+- id: noux-luix
+  nome_parlamentar: Nóux Luix
+  nome_civil: Nóux Luix Vebuix
+  partido: PARTIDO D
+  variacoes:
+  - Luix
+  - Cadeez
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Nóux Luix
+      detalhe: CodigoParlamentar 990887
+    nome_civil:
+    - fonte: senado
+      valor: Nóux Luix Vebuix
+      detalhe: CodigoParlamentar 990887
+    partido:
+    - fonte: senado
+      valor: PARTIDO D
+      detalhe: CodigoParlamentar 990887
+    variacoes:
+    - fonte: senado
+      valor: Luix; Cadeez
+      detalhe: CodigoParlamentar 990887
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990887
+- id: toix-do-gereux
+  nome_parlamentar: Tóix do Gereux
+  nome_civil: Tóix do Gereux Zeez
+  partido: PARTIDO B
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Tóix do Gereux
+      detalhe: CodigoParlamentar 990888
+    nome_civil:
+    - fonte: senado
+      valor: Tóix do Gereux Zeez
+      detalhe: CodigoParlamentar 990888
+    partido:
+    - fonte: senado
+      valor: PARTIDO B
+      detalhe: CodigoParlamentar 990888
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990888
+- id: siix-riuz
+  nome_parlamentar: Síix Riuz
+  nome_civil: Síix Riuz Voduox
+  partido: PARTIDO C
+  variacoes:
+  - Siix Riuz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Síix Riuz
+      detalhe: CodigoParlamentar 990889
+    nome_civil:
+    - fonte: senado
+      valor: Síix Riuz Voduox
+      detalhe: CodigoParlamentar 990889
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990889
+    variacoes:
+    - fonte: senado
+      valor: Siix Riuz
+      detalhe: CodigoParlamentar 990889
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990889
+- id: miez-fuuz-neto
+  nome_parlamentar: Miez Fuuz Neto
+  nome_civil: Miez Fuuz Bóux Neto
+  partido: PARTIDO D
+  variacoes:
+  - Fuuz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Miez Fuuz Neto
+      detalhe: CodigoParlamentar 990890
+    nome_civil:
+    - fonte: senado
+      valor: Miez Fuuz Bóux Neto
+      detalhe: CodigoParlamentar 990890
+    partido:
+    - fonte: senado
+      valor: PARTIDO D
+      detalhe: CodigoParlamentar 990890
+    variacoes:
+    - fonte: senado
+      valor: Fuuz
+      detalhe: CodigoParlamentar 990890
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990890
+- id: piuz-zuix-neto
+  nome_parlamentar: Doutora Piuz Zúix Neto
+  nome_civil: Piuz Zúix Neto
+  partido: PARTIDO A
+  variacoes:
+  - Piuz Zúix Neto
+  - Dra. Piuz Zúix Neto
+  - Piuz Zuix Neto
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Doutora Piuz Zúix Neto
+      detalhe: CodigoParlamentar 990891
+    nome_civil:
+    - fonte: senado
+      valor: Piuz Zúix Neto
+      detalhe: CodigoParlamentar 990891
+    partido:
+    - fonte: senado
+      valor: PARTIDO A
+      detalhe: CodigoParlamentar 990891
+    variacoes:
+    - fonte: senado
+      valor: Piuz Zúix Neto; Dra. Piuz Zúix Neto; Piuz Zuix Neto
+      detalhe: CodigoParlamentar 990891
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990891
+- id: sizuux
+  nome_parlamentar: Sizuux
+  nome_civil: Sizuux Dodaaz Bízoez
+  partido: PARTIDO D
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Sizuux
+      detalhe: CodigoParlamentar 990892
+    nome_civil:
+    - fonte: senado
+      valor: Sizuux Dodaaz Bízoez
+      detalhe: CodigoParlamentar 990892
+    partido:
+    - fonte: senado
+      valor: PARTIDO D
+      detalhe: CodigoParlamentar 990892
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990892
+- id: leviux-gafeix-filho
+  nome_parlamentar: Léviux Gafeix Filho
+  nome_civil: Léviux Gafeix Filho
+  partido: PARTIDO C
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Léviux Gafeix Filho
+      detalhe: CodigoParlamentar 990893
+    nome_civil:
+    - fonte: senado
+      valor: Léviux Gafeix Filho
+      detalhe: CodigoParlamentar 990893
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990893
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990893
+- id: migiuz-ciaz
+  nome_parlamentar: Mígiuz Ciaz
+  nome_civil: Mígiuz Ciaz
+  partido: PARTIDO A
+  variacoes:
+  - Migiuz Ciaz
+  - Ciaz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Mígiuz Ciaz
+      detalhe: CodigoParlamentar 990894
+    nome_civil:
+    - fonte: senado
+      valor: Mígiuz Ciaz
+      detalhe: CodigoParlamentar 990894
+    partido:
+    - fonte: senado
+      valor: PARTIDO A
+      detalhe: CodigoParlamentar 990894
+    variacoes:
+    - fonte: senado
+      valor: Migiuz Ciaz; Ciaz
+      detalhe: CodigoParlamentar 990894
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990894
+- id: rigeuz
+  nome_parlamentar: Rigeuz
+  nome_civil: Rigeuz Vuuz
+  partido: PARTIDO C
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Rigeuz
+      detalhe: CodigoParlamentar 990895
+    nome_civil:
+    - fonte: senado
+      valor: Rigeuz Vuuz
+      detalhe: CodigoParlamentar 990895
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990895
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990895
+- id: deux-zaaz
+  nome_parlamentar: Major Deux Záaz
+  nome_civil: Deux Záaz
+  partido: PARTIDO F
+  variacoes:
+  - Deux Záaz
+  - Maj. Deux Záaz
+  - Deux Zaaz
+  - Záaz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Major Deux Záaz
+      detalhe: CodigoParlamentar 990896
+    nome_civil:
+    - fonte: senado
+      valor: Deux Záaz
+      detalhe: CodigoParlamentar 990896
+    partido:
+    - fonte: senado
+      valor: PARTIDO F
+      detalhe: CodigoParlamentar 990896
+    variacoes:
+    - fonte: senado
+      valor: Deux Záaz; Maj. Deux Záaz; Deux Zaaz; Záaz
+      detalhe: CodigoParlamentar 990896
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990896
+- id: razeez-revaaz
+  nome_parlamentar: Coronel Razeez Revaaz
+  nome_civil: Razeez Revaaz Veez
+  partido: PARTIDO C
+  variacoes:
+  - Razeez Revaaz
+  - Cel. Razeez Revaaz
+  - Revaaz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Coronel Razeez Revaaz
+      detalhe: CodigoParlamentar 990897
+    nome_civil:
+    - fonte: senado
+      valor: Razeez Revaaz Veez
+      detalhe: CodigoParlamentar 990897
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990897
+    variacoes:
+    - fonte: senado
+      valor: Razeez Revaaz; Cel. Razeez Revaaz; Revaaz
+      detalhe: CodigoParlamentar 990897
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990897
+- id: temoox-duux
+  nome_parlamentar: Temoox Duux
+  nome_civil: Temoox Duux
+  partido: PARTIDO E
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Temoox Duux
+      detalhe: CodigoParlamentar 990898
+    nome_civil:
+    - fonte: senado
+      valor: Temoox Duux
+      detalhe: CodigoParlamentar 990898
+    partido:
+    - fonte: senado
+      valor: PARTIDO E
+      detalhe: CodigoParlamentar 990898
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990898
+- id: deux
+  nome_parlamentar: Deux
+  nome_civil: Deux Deaz
+  partido: PARTIDO B
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Deux
+      detalhe: CodigoParlamentar 990899
+    nome_civil:
+    - fonte: senado
+      valor: Deux Deaz
+      detalhe: CodigoParlamentar 990899
+    partido:
+    - fonte: senado
+      valor: PARTIDO B
+      detalhe: CodigoParlamentar 990899
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990899
+- id: bunauz
+  nome_parlamentar: Bunauz
+  nome_civil: Bunauz Bílaez
+  partido: PARTIDO C
+  grafia_dificil: true
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Bunauz
+      detalhe: CodigoParlamentar 990900
+    nome_civil:
+    - fonte: senado
+      valor: Bunauz Bílaez
+      detalhe: CodigoParlamentar 990900
+    partido:
+    - fonte: senado
+      valor: PARTIDO C
+      detalhe: CodigoParlamentar 990900
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990900
+- id: vadoux
+  nome_parlamentar: Vadoux
+  nome_civil: Vadoux Gómeox
+  partido: PARTIDO F
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Vadoux
+      detalhe: CodigoParlamentar 990901
+    nome_civil:
+    - fonte: senado
+      valor: Vadoux Gómeox
+      detalhe: CodigoParlamentar 990901
+    partido:
+    - fonte: senado
+      valor: PARTIDO F
+      detalhe: CodigoParlamentar 990901
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990901
+- id: ratiez-gegiuz-jr
+  nome_parlamentar: Ratiez Gégiuz Jr
+  nome_civil: Ratiez Gégiuz Lisouz Júnior
+  partido: PARTIDO E
+  variacoes:
+  - Ratiez Gégiuz Júnior
+  - Ratiez Gegiuz Jr
+  - Seluez Léix
+  mandato:
+    inicio: *id001
+    fim: *id002
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Seluez Léix'', SAPL ''Ratiez Gégiuz Jr''. As duas estão indexadas.'
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Ratiez Gégiuz Jr
+      detalhe: CodigoParlamentar 990902
+    - fonte: tse
+      valor: Seluez Léix
+      detalhe: NM_URNA_CANDIDATO, inventado
+    nome_civil:
+    - fonte: senado
+      valor: Ratiez Gégiuz Lisouz Júnior
+      detalhe: CodigoParlamentar 990902
+    partido:
+    - fonte: senado
+      valor: PARTIDO E
+      detalhe: CodigoParlamentar 990902
+    variacoes:
+    - fonte: senado
+      valor: Ratiez Gégiuz Júnior; Ratiez Gegiuz Jr; Seluez Léix
+      detalhe: CodigoParlamentar 990902
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990902
+- id: mudiix-gulaux-neto
+  nome_parlamentar: Mudiix Gulaux Neto
+  nome_civil: Mudiix Gulaux Riez Neto
+  partido: PARTIDO F
+  variacoes:
+  - Zoveux
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Mudiix Gulaux Neto
+      detalhe: CodigoParlamentar 990903
+    nome_civil:
+    - fonte: senado
+      valor: Mudiix Gulaux Riez Neto
+      detalhe: CodigoParlamentar 990903
+    partido:
+    - fonte: senado
+      valor: PARTIDO F
+      detalhe: CodigoParlamentar 990903
+    variacoes:
+    - fonte: senado
+      valor: Zoveux
+      detalhe: CodigoParlamentar 990903
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990903
+- id: piaz
+  nome_parlamentar: Piaz
+  nome_civil: Piaz Raox Moez
+  partido: PARTIDO F
+  variacoes:
+  - Semauz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      valor: Piaz
+      detalhe: CodigoParlamentar 990904
+    nome_civil:
+    - fonte: senado
+      valor: Piaz Raox Moez
+      detalhe: CodigoParlamentar 990904
+    partido:
+    - fonte: senado
+      valor: PARTIDO F
+      detalhe: CodigoParlamentar 990904
+    variacoes:
+    - fonte: senado
+      valor: Semauz
+      detalhe: CodigoParlamentar 990904
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: CodigoParlamentar 990904
+vocabulario_extra:
+- termo: Comurex
+  colide_com: com urex
+- termo: Sedemix
+  colide_com: se demix
+- termo: CCJR
+  colide_com: cê cê jota erre
+- termo: Seplanux

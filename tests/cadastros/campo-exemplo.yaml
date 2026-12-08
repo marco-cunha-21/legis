@@ -1,0 +1,698 @@
+# Cadastro fictício de teste, gerado por scripts/gerar_cadastros_teste.py com semente fixa. Casa, pessoas,
+# nomes, títulos, cargos, datas, partidos, códigos, conflitos e topônimos são sorteados de listas escritas
+# à mão no próprio script; nada vem de cadastro real.
+cidade: Campo Exemplo
+uf: ZZ
+procedencia_obrigatoria: true
+canal_youtube: ''
+fuso: America/Sao_Paulo
+legislatura:
+  numero: 10
+  inicio: &id001 2025-01-01
+  fim: &id002 2028-12-31
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|chamo) (?:o|a) vereador(?:a)? (.{0,40}?) (?:para|pra) (?:fazer uso d)?a tribuna
+  - (?:convido|solicito|solicitou)\s+(?:ao|à|a)\s+(?:nobre\s+)?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  - ^\s*vereador(?:a)?\s+([^,.!?]{2,40})
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+vereadores:
+- id: guguux
+  nome_parlamentar: Gúguux
+  nome_civil: Gúguux Voboox
+  partido: PARTIDO C
+  variacoes:
+  - Guguux
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Gúguux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Gúguux Voboox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Guguux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: liox
+  nome_parlamentar: Liox
+  nome_civil: Liox Valuez
+  partido: PARTIDO A
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Liox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Liox Valuez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO A
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: poox-paux-jr
+  nome_parlamentar: Poox Paux Jr
+  nome_civil: Poox Paux Fáaz Júnior
+  partido: PARTIDO D
+  variacoes:
+  - Poox Paux Júnior
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Poox Paux Jr
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Poox Paux Fáaz Júnior
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO D
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Poox Paux Júnior
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: peux-faux
+  nome_parlamentar: Peux Faux
+  nome_civil: Peux Faux Daaz
+  partido: PARTIDO D
+  grafia_dificil: true
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Peux Faux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Peux Faux Daaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO D
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: reez-geix
+  nome_parlamentar: Réez Geix
+  nome_civil: Réez Geix Napauz
+  partido: PARTIDO A
+  variacoes:
+  - Reez Geix
+  - Sóuz Coviez
+  mandato:
+    inicio: *id001
+    fim: *id002
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Sóuz Coviez'', SAPL ''Réez Geix''. As duas estão indexadas.'
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Réez Geix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    - fonte: tse
+      valor: Sóuz Coviez
+      detalhe: NM_URNA_CANDIDATO, inventado
+    nome_civil:
+    - fonte: manual
+      valor: Réez Geix Napauz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO A
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Reez Geix; Sóuz Coviez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: mefoux-da-boox
+  nome_parlamentar: Mefoux da Boox
+  nome_civil: Mefoux da Boox Luux
+  partido: PARTIDO F
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Mefoux da Boox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Mefoux da Boox Luux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO F
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: putiez-suux
+  nome_parlamentar: Pútiez Suux
+  nome_civil: Pútiez Suux
+  partido: PARTIDO C
+  variacoes:
+  - Putiez Suux
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Pútiez Suux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Pútiez Suux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Putiez Suux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: calaux-deaz
+  nome_parlamentar: Calaux Deaz
+  nome_civil: Calaux Deaz
+  partido: PARTIDO E
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Calaux Deaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Calaux Deaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO E
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: gisoux-coleez-jr
+  nome_parlamentar: Professora Gisoux Cóleez Jr
+  nome_civil: Gisoux Cóleez Muvaix Júnior
+  partido: PARTIDO F
+  variacoes:
+  - Gisoux Cóleez Jr
+  - Profa. Gisoux Cóleez Jr
+  - Gisoux Cóleez Júnior
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Professora Gisoux Cóleez Jr
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Gisoux Cóleez Muvaix Júnior
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO F
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Gisoux Cóleez Jr; Profa. Gisoux Cóleez Jr; Gisoux Cóleez Júnior
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: muez-douz
+  nome_parlamentar: Muez Douz
+  nome_civil: Muez Douz
+  partido: PARTIDO C
+  variacoes:
+  - Nouz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Muez Douz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Muez Douz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Nouz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: faox-sagaez
+  nome_parlamentar: Faox Sagaez
+  nome_civil: Faox Sagaez
+  partido: PARTIDO D
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Faox Sagaez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Faox Sagaez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO D
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: ziciaz-buluox-filho
+  nome_parlamentar: Zíciaz Buluox Filho
+  nome_civil: Zíciaz Buluox Filho
+  partido: PARTIDO E
+  variacoes:
+  - Buluox
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Zíciaz Buluox Filho
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Zíciaz Buluox Filho
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO E
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Buluox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: zeuz-veuz
+  nome_parlamentar: Zéuz Véuz
+  nome_civil: Zéuz Véuz
+  partido: PARTIDO D
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Zéuz Véuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Zéuz Véuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO D
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: ziux-da-zaox
+  nome_parlamentar: Zíux da Zaox
+  nome_civil: Zíux da Zaox Détaez
+  partido: PARTIDO C
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Zíux da Zaox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Zíux da Zaox Détaez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: maez-dos-puox
+  nome_parlamentar: Maez dos Púox
+  nome_civil: Maez dos Púox Gániux
+  partido: PARTIDO A
+  variacoes:
+  - Maez dos Puox
+  - Lecuox Védeuz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Lecuox Védeuz'', SAPL ''Maez dos Púox''. As duas estão indexadas.'
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Maez dos Púox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    - fonte: tse
+      valor: Lecuox Védeuz
+      detalhe: NM_URNA_CANDIDATO, inventado
+    nome_civil:
+    - fonte: manual
+      valor: Maez dos Púox Gániux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO A
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Maez dos Puox; Lecuox Védeuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: goduuz
+  nome_parlamentar: Goduuz
+  nome_civil: Goduuz Cumoox Fabaez
+  partido: PARTIDO F
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Goduuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Goduuz Cumoox Fabaez
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO F
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: fuaz
+  nome_parlamentar: Fuaz
+  nome_civil: Fuaz Zaez Benaaz
+  partido: PARTIDO C
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Fuaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Fuaz Zaez Benaaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: fuix-dos-faix
+  nome_parlamentar: Fúix dos Fáix
+  nome_civil: Fúix dos Fáix Veox
+  partido: PARTIDO C
+  variacoes:
+  - Fuix dos Faix
+  - Fáix
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Fúix dos Fáix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Fúix dos Fáix Veox
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO C
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Fuix dos Faix; Fáix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: zeuz-mifiux
+  nome_parlamentar: Zéuz Mifiux
+  nome_civil: Zéuz Mifiux
+  partido: PARTIDO A
+  grafia_dificil: true
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Zéuz Mifiux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Zéuz Mifiux
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO A
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: laix-teuz
+  nome_parlamentar: Professora Laix Téuz
+  nome_civil: Laix Téuz
+  partido: PARTIDO D
+  variacoes:
+  - Laix Téuz
+  - Profa. Laix Téuz
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Professora Laix Téuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Laix Téuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO D
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Laix Téuz; Profa. Laix Téuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: minaaz-do-neuz
+  nome_parlamentar: Minaaz do Neuz
+  nome_civil: Minaaz do Neuz Saix
+  partido: PARTIDO E
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Minaaz do Neuz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Minaaz do Neuz Saix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO E
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: dimuaz-dafoaz
+  nome_parlamentar: Dimuaz Dafoaz
+  nome_civil: Dimuaz Dafoaz
+  partido: PARTIDO E
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Dimuaz Dafoaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Dimuaz Dafoaz
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO E
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+- id: legeaz-coziix
+  nome_parlamentar: Légeaz Coziix
+  nome_civil: Légeaz Coziix Métuix
+  partido: PARTIDO E
+  variacoes:
+  - Legeaz Coziix
+  - Coziix
+  mandato:
+    inicio: *id001
+    fim: *id002
+  fontes:
+    nome_parlamentar:
+    - fonte: manual
+      valor: Légeaz Coziix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    nome_civil:
+    - fonte: manual
+      valor: Légeaz Coziix Métuix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    partido:
+    - fonte: manual
+      valor: PARTIDO E
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    variacoes:
+    - fonte: manual
+      valor: Legeaz Coziix; Coziix
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+    mandato:
+    - fonte: manual
+      valor: 2025-01-01..2028-12-31
+      detalhe: sorteado por scripts/gerar_cadastros_teste.py
+entidades:
+- id: rudauz-goez
+  nome: Rudauz Goez
+  tipo: executivo
+  cargo: Prefeito de Campo Exemplo
+  periodo:
+    inicio: *id001
+- id: zaaz-podouz
+  nome: Zaaz Podouz
+  tipo: vereador_anterior
+  legislaturas:
+  - 9
+- id: facaux-louz
+  nome: Facaux Louz
+  tipo: vereador_anterior
+  legislaturas:
+  - 9
+- id: fameez-gonuuz
+  nome: Fameez Gonuuz
+  tipo: vereador_anterior
+  legislaturas:
+  - 9
+vocabulario_extra:
+- termo: Comurex
+  colide_com: com urex
+- termo: Sedemix
+  colide_com: se demix
+- termo: CCJR
+  colide_com: cê cê jota erre
+- termo: Seplanux

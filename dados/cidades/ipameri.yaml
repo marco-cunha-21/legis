@@ -1,0 +1,600 @@
+# Ipameri/GO: cadastro gerado por `python -m legis.novo_cadastro`.
+#
+# Gerado, não conferido. Cada campo diz de onde veio, em `fontes:`; o que
+# nenhuma fonte sustenta não está aqui. O que este arquivo não tem, e não pode
+# ter sem alguém que conheça a Casa:
+#
+#   - cargos da Mesa Diretora (ata e site os trazem; nenhuma fonte usada aqui)
+#   - o rito desta Casa. O bloco `ritual:` abaixo são as formulações de
+#     Goiânia e Itaperuna copiadas e unidas, como semente, e não dizem nada
+#     sobre esta Casa. Elas não vão ao decodificador; são regex sobre a saída
+#     do ASR.
+#   - `vocabulario_extra:` está vazio de propósito. Ele alimenta as hotwords,
+#     e termo alheio à janela degrada a transcrição: três termos de outra Casa,
+#     que couberam com folga e não expulsaram nada, levaram o WER de 0,1195
+#     para 0,2104. Preencher exige ouvir uma sessão desta Casa.
+#   - toponímia local além dos distritos do IBGE
+#
+# Gerado em 2026-09-22T01:03:35Z. Fila humana: 5 item(ns), em dados/cadastro/ipameri/fila-humana.md.
+# Enquanto a fila não estiver vazia, este cadastro não publica matéria.
+procedencia_obrigatoria: true
+cidade: Ipameri
+uf: GO
+canal_youtube: https://www.youtube.com/@camaramunicipaldeipameri
+site_camara: https://ipameri.go.leg.br
+sapl: https://sapl.ipameri.go.leg.br
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|solicito|solicitou) (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  - ^\s*vereador(?:a)?\s+([^,.!?]{2,40})
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+toponimos:
+- id: ipameri
+  nome: Ipameri
+  tipo: distrito
+  fonte: ibge
+- id: cavalheiro
+  nome: Cavalheiro
+  tipo: distrito
+  fonte: ibge
+- id: domiciano-ribeiro
+  nome: Domiciano Ribeiro
+  tipo: distrito
+  fonte: ibge
+vereadores:
+- id: bartozinho-do-veronica
+  nome_parlamentar: Bartozinho do Verônica
+  nome_civil: Bartolomeu Honório do Nascimento Filho
+  partido: PL
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Bartô Filho
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Bartozinho do Verônica
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Bartô Filho
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Bartolomeu Honório do Nascimento Filho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PL
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Bartô Filho
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Bartozinho do Verônica'', SAPL ''Bartô Filho''. As duas estão indexadas;
+    qual é a principal é decisão da Casa.'
+- id: daniel-da-garagem
+  nome_parlamentar: Daniel da Garagem
+  nome_civil: Daniel Martins da Silva
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Daniel da Garagem
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Daniel da Garagem
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Daniel Martins da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: cassio
+  nome_parlamentar: Cássio
+  nome_civil: Cássio Guimaraes dos Santos
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Cássio Guimarães
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Cássio
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Cássio Guimarães
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Cássio Guimaraes dos Santos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Cássio Guimarães
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Cássio'', SAPL ''Cássio Guimarães''. As duas estão indexadas; qual é
+    a principal é decisão da Casa.'
+- id: claudio-machado
+  nome_parlamentar: Claudio Machado
+  nome_civil: Claudio Machado Vaz
+  partido: PSD
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Claudio Machado
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Cláudio Machado
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Claudio Machado Vaz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSD
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: alisson-rosa
+  nome_parlamentar: Alisson Rosa
+  nome_civil: Alisson Jose Rosa de Andrade
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Alisson Rosa
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Alisson Rosa
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Alisson Jose Rosa de Andrade
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: edivar-ribeiro
+  nome_parlamentar: Edivar Ribeiro
+  nome_civil: Jose Edivar Ribeiro
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Edivar Ribeiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Edivar Ribeiro
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Jose Edivar Ribeiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: paulo-sugai
+  nome_parlamentar: Paulo Sugai
+  nome_civil: Paulo Jose Machado Sugai
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Paulo Sugai
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Paulo Sugai
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Paulo Jose Machado Sugai
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: marcelo-godoi
+  nome_parlamentar: Marcelo Godoi
+  nome_civil: Marcelo Aparecido Gomes Godoi
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Marcelo Godoi
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Marcelo Godoi
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Marcelo Aparecido Gomes Godoi
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: geninho
+  nome_parlamentar: Geninho
+  nome_civil: Genivaldo Moreira da Silva
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Geninho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Geninho
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Genivaldo Moreira da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: divino-cigano
+  nome_parlamentar: Divino Cigano
+  nome_civil: Divino dos Reis Machado
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Divino Cigano
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Divino Cigano
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Divino dos Reis Machado
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: neiliane-souza
+  nome_parlamentar: Neiliane Souza
+  nome_civil: Neiliane de Souza e Silva Santos
+  partido: PSDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Neiliane Souza
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Neiliane Souza
+      url: https://sapl.ipameri.go.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/5210109/sapl.json
+      sha256: f9b3ccb02f50ebf7e3d89e337cd7931fd879b3b593bbffd0cb2a65041e8858d1
+      coletado_em: '2026-09-22T01:03:22Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Neiliane de Souza e Silva Santos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_GO.csv
+      sha256: 4b9a5501d846870cd88f1deb8a83d01302bbf16f451cf42e1835fe38a3d69167
+      coletado_em: '2026-09-22T01:03:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+vocabulario_extra: []

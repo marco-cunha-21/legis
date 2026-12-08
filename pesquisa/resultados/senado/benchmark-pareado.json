@@ -1,0 +1,225 @@
+{
+ "descricao": "Comparação pareada do benchmark do Senado nos quartos em que as duas configurações têm o mesmo número de palavras de referência. A unidade de inferência é a sessão (regra 5 do protocolo); o teste por quarto é secundário.",
+ "fonte": "senado/benchmark.json",
+ "sha256_fonte": "0cfa4aa0059b728fc66d33de0f255704e82e77381fa0ea16d75d53de192dba27",
+ "criterio_quartos": "semprompt e hotwords medidos, nenhum dos dois marcado audio_sem_taquigrafia, palavras_referencia iguais nas duas configurações (o mesmo número de palavras, não a mesma lista palavra a palavra)",
+ "calculado_em": "2026-11-23",
+ "quartos": [
+  "q3538532",
+  "q3539315",
+  "q3561462",
+  "q3561468",
+  "q3561471",
+  "q3651836",
+  "q3651839",
+  "q3651846",
+  "q3740598",
+  "q3740626",
+  "q3740646",
+  "q3740662",
+  "q3742998",
+  "q3743090",
+  "q3776097",
+  "q3800227",
+  "q3801435",
+  "q3802995",
+  "q3803828",
+  "q3803835",
+  "q3803838",
+  "q3804289",
+  "q3804290",
+  "q3804292",
+  "q3804293",
+  "q3804867",
+  "q3804881",
+  "q3804886",
+  "q3804943",
+  "q3804949",
+  "q3805556",
+  "q3805557",
+  "q3805733",
+  "q3805751",
+  "q3806212",
+  "q3806223",
+  "q3806231",
+  "q3807086",
+  "q3807097",
+  "q3807169",
+  "q3807171",
+  "q3807507",
+  "q3807831",
+  "q3807866",
+  "q3807868",
+  "q3808226",
+  "q3808954",
+  "q3808980",
+  "q3808984"
+ ],
+ "totais": {
+  "semprompt": {
+   "substituicoes": 908,
+   "remocoes": 448,
+   "insercoes": 471,
+   "palavras_referencia": 22585,
+   "nomes_acertados": 49,
+   "nomes_na_referencia": 73,
+   "wer": 0.0809
+  },
+  "hotwords": {
+   "substituicoes": 931,
+   "remocoes": 1070,
+   "insercoes": 522,
+   "palavras_referencia": 22585,
+   "nomes_acertados": 66,
+   "nomes_na_referencia": 73,
+   "wer": 0.1117
+  }
+ },
+ "por_sessao": {
+  "sessoes": [
+   {
+    "sessao": "Sessão Deliberativa Extraordinária, 10 de abril de 2025",
+    "quartos": 3,
+    "palavras_referencia": 1517,
+    "erros_semprompt": 112,
+    "erros_hotwords": 193
+   },
+   {
+    "sessao": "Sessão Deliberativa Extraordinária, 19 de dezembro de 2024",
+    "quartos": 2,
+    "palavras_referencia": 1068,
+    "erros_semprompt": 88,
+    "erros_hotwords": 137
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 13 de outubro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1477,
+    "erros_semprompt": 120,
+    "erros_hotwords": 156
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 16 de setembro de 2025",
+    "quartos": 3,
+    "palavras_referencia": 1331,
+    "erros_semprompt": 101,
+    "erros_hotwords": 111
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 18 de março de 2026",
+    "quartos": 4,
+    "palavras_referencia": 2088,
+    "erros_semprompt": 170,
+    "erros_hotwords": 250
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 1º de setembro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1580,
+    "erros_semprompt": 111,
+    "erros_hotwords": 183
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 24 de março de 2026",
+    "quartos": 2,
+    "palavras_referencia": 518,
+    "erros_semprompt": 43,
+    "erros_hotwords": 47
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 6 de outubro de 2026",
+    "quartos": 4,
+    "palavras_referencia": 1742,
+    "erros_semprompt": 134,
+    "erros_hotwords": 143
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 7 de outubro de 2026",
+    "quartos": 1,
+    "palavras_referencia": 405,
+    "erros_semprompt": 45,
+    "erros_hotwords": 49
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 8 de outubro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1432,
+    "erros_semprompt": 160,
+    "erros_hotwords": 157
+   },
+   {
+    "sessao": "Sessão Deliberativa Ordinária, 9 de junho de 2026",
+    "quartos": 1,
+    "palavras_referencia": 619,
+    "erros_semprompt": 70,
+    "erros_hotwords": 78
+   },
+   {
+    "sessao": "Sessão Especial, 11 de setembro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1195,
+    "erros_semprompt": 95,
+    "erros_hotwords": 83
+   },
+   {
+    "sessao": "Sessão Especial, 14 de setembro de 2026",
+    "quartos": 2,
+    "palavras_referencia": 968,
+    "erros_semprompt": 65,
+    "erros_hotwords": 247
+   },
+   {
+    "sessao": "Sessão Especial, 17 de setembro de 2026",
+    "quartos": 2,
+    "palavras_referencia": 833,
+    "erros_semprompt": 104,
+    "erros_hotwords": 98
+   },
+   {
+    "sessao": "Sessão Especial, 2 de setembro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1406,
+    "erros_semprompt": 50,
+    "erros_hotwords": 54
+   },
+   {
+    "sessao": "Sessão Especial, 21 de setembro de 2026",
+    "quartos": 2,
+    "palavras_referencia": 988,
+    "erros_semprompt": 89,
+    "erros_hotwords": 93
+   },
+   {
+    "sessao": "Sessão Especial, 25 de setembro de 2026",
+    "quartos": 3,
+    "palavras_referencia": 1148,
+    "erros_semprompt": 85,
+    "erros_hotwords": 253
+   },
+   {
+    "sessao": "Sessão Especial, 4 de setembro de 2026",
+    "quartos": 4,
+    "palavras_referencia": 1843,
+    "erros_semprompt": 141,
+    "erros_hotwords": 145
+   },
+   {
+    "sessao": "Sessão Especial, 9 de outubro de 2026",
+    "quartos": 1,
+    "palavras_referencia": 427,
+    "erros_semprompt": 44,
+    "erros_hotwords": 46
+   }
+  ],
+  "hotwords_pior": 16,
+  "hotwords_melhor": 3,
+  "empates": 0,
+  "p_sinal": 0.0044
+ },
+ "por_quarto": {
+  "hotwords_pior": 32,
+  "hotwords_melhor": 12,
+  "empates": 5,
+  "p_sinal": 0.0037
+ }
+}

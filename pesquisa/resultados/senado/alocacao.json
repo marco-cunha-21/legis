@@ -1,0 +1,1006 @@
+{
+ "o_que_e": "simulação de alocação da segunda passada; oráculo é TETO (olha a referência)",
+ "limite": "região tirada de transcrição do quarto inteiro, não re-decodificada sozinha",
+ "configuracoes": [
+  "semprompt",
+  "hotwords",
+  "hotwords-recuperado"
+ ],
+ "primeira_passada": "semprompt",
+ "quartos": 24,
+ "sessoes": 6,
+ "regioes": 229,
+ "palavras_referencia_total": 28662,
+ "palavras_referencia_fora_das_regioes": 19115,
+ "parametros": {
+  "corte_min": 3,
+  "regiao_min": 40,
+  "bootstrap": 2000,
+  "semente": 20261106,
+  "gatilhos": [
+   "aparte",
+   "concedo",
+   "deputada",
+   "deputado",
+   "excelencia",
+   "lider",
+   "palavra",
+   "presidente",
+   "projeto",
+   "relator",
+   "relatora",
+   "requerimento",
+   "senador",
+   "senadora",
+   "senadores",
+   "sigla",
+   "vereador",
+   "vereadora"
+  ]
+ },
+ "resultados": {
+  "uniforme:semprompt": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ]
+  },
+  "uniforme:hotwords": {
+   "s": 469,
+   "d": 542,
+   "i": 208,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 31,
+   "wer": 0.1277,
+   "taxa_s": 0.0491,
+   "taxa_d": 0.0568,
+   "taxa_i": 0.0218,
+   "recall_nomes": 0.775,
+   "fracao_redecodificada": 1.0,
+   "regioes": 229,
+   "usos": {
+    "hotwords": 229
+   },
+   "wer_ic95": [
+    0.0991,
+    0.1625
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.94
+   ],
+   "delta_wer_ic95": [
+    0.0058,
+    0.0712
+   ],
+   "delta_nomes_ic95": [
+    -2,
+    5
+   ]
+  },
+  "uniforme:hotwords-recuperado": {
+   "s": 481,
+   "d": 293,
+   "i": 211,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 32,
+   "wer": 0.1032,
+   "taxa_s": 0.0504,
+   "taxa_d": 0.0307,
+   "taxa_i": 0.0221,
+   "recall_nomes": 0.8,
+   "fracao_redecodificada": 1.0,
+   "regioes": 229,
+   "usos": {
+    "hotwords-recuperado": 229
+   },
+   "wer_ic95": [
+    0.0893,
+    0.1176
+   ],
+   "recall_nomes_ic95": [
+    0.6852,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    0.0051,
+    0.0178
+   ],
+   "delta_nomes_ic95": [
+    1,
+    5
+   ]
+  },
+  "oraculo:hotwords": {
+   "s": 414,
+   "d": 225,
+   "i": 168,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 32,
+   "wer": 0.0845,
+   "taxa_s": 0.0434,
+   "taxa_d": 0.0236,
+   "taxa_i": 0.0176,
+   "recall_nomes": 0.8,
+   "fracao_redecodificada": 0.162,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 194,
+    "hotwords": 35
+   },
+   "wer_ic95": [
+    0.0721,
+    0.0961
+   ],
+   "recall_nomes_ic95": [
+    0.6852,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0079,
+    -0.0055
+   ],
+   "delta_nomes_ic95": [
+    1,
+    5
+   ]
+  },
+  "oraculo:hotwords-recuperado": {
+   "s": 414,
+   "d": 225,
+   "i": 168,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 32,
+   "wer": 0.0845,
+   "taxa_s": 0.0434,
+   "taxa_d": 0.0236,
+   "taxa_i": 0.0176,
+   "recall_nomes": 0.8,
+   "fracao_redecodificada": 0.162,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 194,
+    "hotwords-recuperado": 35
+   },
+   "wer_ic95": [
+    0.0721,
+    0.0961
+   ],
+   "recall_nomes_ic95": [
+    0.6852,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0079,
+    -0.0055
+   ],
+   "delta_nomes_ic95": [
+    1,
+    5
+   ]
+  },
+  "oraculo:todas": {
+   "s": 414,
+   "d": 225,
+   "i": 168,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 32,
+   "wer": 0.0845,
+   "taxa_s": 0.0434,
+   "taxa_d": 0.0236,
+   "taxa_i": 0.0176,
+   "recall_nomes": 0.8,
+   "fracao_redecodificada": 0.162,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 194,
+    "hotwords": 35
+   },
+   "wer_ic95": [
+    0.0721,
+    0.0961
+   ],
+   "recall_nomes_ic95": [
+    0.6852,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0079,
+    -0.0055
+   ],
+   "delta_nomes_ic95": [
+    1,
+    5
+   ]
+  },
+  "gatilho>=1:hotwords": {
+   "s": 445,
+   "d": 376,
+   "i": 208,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 31,
+   "wer": 0.1078,
+   "taxa_s": 0.0466,
+   "taxa_d": 0.0394,
+   "taxa_i": 0.0218,
+   "recall_nomes": 0.775,
+   "fracao_redecodificada": 0.3508,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 148,
+    "hotwords": 81
+   },
+   "wer_ic95": [
+    0.0925,
+    0.1251
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.94
+   ],
+   "delta_wer_ic95": [
+    0.0035,
+    0.0321
+   ],
+   "delta_nomes_ic95": [
+    -2,
+    5
+   ]
+  },
+  "gatilho>=2:hotwords": {
+   "s": 431,
+   "d": 368,
+   "i": 199,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.1045,
+   "taxa_s": 0.0451,
+   "taxa_d": 0.0385,
+   "taxa_i": 0.0208,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.173,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 191,
+    "hotwords": 38
+   },
+   "wer_ic95": [
+    0.0888,
+    0.1245
+   ],
+   "recall_nomes_ic95": [
+    0.5484,
+    0.931
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0298
+   ],
+   "delta_nomes_ic95": [
+    -2,
+    4
+   ]
+  },
+  "gatilho>=3:hotwords": {
+   "s": 434,
+   "d": 293,
+   "i": 198,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.0969,
+   "taxa_s": 0.0455,
+   "taxa_d": 0.0307,
+   "taxa_i": 0.0207,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.109,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 206,
+    "hotwords": 23
+   },
+   "wer_ic95": [
+    0.0875,
+    0.1043
+   ],
+   "recall_nomes_ic95": [
+    0.5484,
+    0.931
+   ],
+   "delta_wer_ic95": [
+    -0.0001,
+    0.0165
+   ],
+   "delta_nomes_ic95": [
+    -2,
+    4
+   ]
+  },
+  "gatilho>=5:hotwords": {
+   "s": 446,
+   "d": 236,
+   "i": 192,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0915,
+   "taxa_s": 0.0467,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0201,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0133,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 226,
+    "hotwords": 3
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1041
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0007
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.1:hotwords": {
+   "s": 459,
+   "d": 477,
+   "i": 202,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.1192,
+   "taxa_s": 0.0481,
+   "taxa_d": 0.05,
+   "taxa_i": 0.0212,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.8244,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 44,
+    "hotwords": 185
+   },
+   "wer_ic95": [
+    0.0934,
+    0.1565
+   ],
+   "recall_nomes_ic95": [
+    0.5484,
+    0.931
+   ],
+   "delta_wer_ic95": [
+    0.0044,
+    0.0621
+   ],
+   "delta_nomes_ic95": [
+    -2,
+    4
+   ]
+  },
+  "logprob<-0.15:hotwords": {
+   "s": 439,
+   "d": 241,
+   "i": 195,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.0917,
+   "taxa_s": 0.046,
+   "taxa_d": 0.0252,
+   "taxa_i": 0.0204,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.2573,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 174,
+    "hotwords": 55
+   },
+   "wer_ic95": [
+    0.0793,
+    0.1034
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0021,
+    0.0029
+   ],
+   "delta_nomes_ic95": [
+    0,
+    3
+   ]
+  },
+  "logprob<-0.2:hotwords": {
+   "s": 439,
+   "d": 236,
+   "i": 193,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.0909,
+   "taxa_s": 0.046,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0202,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.0551,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 216,
+    "hotwords": 13
+   },
+   "wer_ic95": [
+    0.0782,
+    0.1026
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0011,
+    0.0004
+   ],
+   "delta_nomes_ic95": [
+    0,
+    3
+   ]
+  },
+  "logprob<-0.25:hotwords": {
+   "s": 444,
+   "d": 236,
+   "i": 192,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0913,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0201,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0043,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 228,
+    "hotwords": 1
+   },
+   "wer_ic95": [
+    0.078,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0003
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.3:hotwords": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.4:hotwords": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.5:hotwords": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "gatilho>=1:hotwords-recuperado": {
+   "s": 453,
+   "d": 246,
+   "i": 208,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 32,
+   "wer": 0.095,
+   "taxa_s": 0.0474,
+   "taxa_d": 0.0258,
+   "taxa_i": 0.0218,
+   "recall_nomes": 0.8,
+   "fracao_redecodificada": 0.3508,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 148,
+    "hotwords-recuperado": 81
+   },
+   "wer_ic95": [
+    0.0815,
+    0.1074
+   ],
+   "recall_nomes_ic95": [
+    0.6852,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    0.001,
+    0.0066
+   ],
+   "delta_nomes_ic95": [
+    1,
+    5
+   ]
+  },
+  "gatilho>=2:hotwords-recuperado": {
+   "s": 439,
+   "d": 238,
+   "i": 199,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 31,
+   "wer": 0.0918,
+   "taxa_s": 0.046,
+   "taxa_d": 0.0249,
+   "taxa_i": 0.0208,
+   "recall_nomes": 0.775,
+   "fracao_redecodificada": 0.173,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 191,
+    "hotwords-recuperado": 38
+   },
+   "wer_ic95": [
+    0.0787,
+    0.1039
+   ],
+   "recall_nomes_ic95": [
+    0.6111,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0001,
+    0.0011
+   ],
+   "delta_nomes_ic95": [
+    0,
+    4
+   ]
+  },
+  "gatilho>=3:hotwords-recuperado": {
+   "s": 440,
+   "d": 237,
+   "i": 198,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 31,
+   "wer": 0.0917,
+   "taxa_s": 0.0461,
+   "taxa_d": 0.0248,
+   "taxa_i": 0.0207,
+   "recall_nomes": 0.775,
+   "fracao_redecodificada": 0.109,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 206,
+    "hotwords-recuperado": 23
+   },
+   "wer_ic95": [
+    0.0784,
+    0.1041
+   ],
+   "recall_nomes_ic95": [
+    0.6111,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0001,
+    0.0009
+   ],
+   "delta_nomes_ic95": [
+    0,
+    4
+   ]
+  },
+  "gatilho>=5:hotwords-recuperado": {
+   "s": 446,
+   "d": 236,
+   "i": 192,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0915,
+   "taxa_s": 0.0467,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0201,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0133,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 226,
+    "hotwords-recuperado": 3
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1041
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0007
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.1:hotwords-recuperado": {
+   "s": 471,
+   "d": 277,
+   "i": 203,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 31,
+   "wer": 0.0996,
+   "taxa_s": 0.0493,
+   "taxa_d": 0.029,
+   "taxa_i": 0.0213,
+   "recall_nomes": 0.775,
+   "fracao_redecodificada": 0.8244,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 44,
+    "hotwords-recuperado": 185
+   },
+   "wer_ic95": [
+    0.0846,
+    0.114
+   ],
+   "recall_nomes_ic95": [
+    0.6111,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    0.0034,
+    0.0129
+   ],
+   "delta_nomes_ic95": [
+    0,
+    4
+   ]
+  },
+  "logprob<-0.15:hotwords-recuperado": {
+   "s": 439,
+   "d": 241,
+   "i": 195,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.0917,
+   "taxa_s": 0.046,
+   "taxa_d": 0.0252,
+   "taxa_i": 0.0204,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.2573,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 174,
+    "hotwords-recuperado": 55
+   },
+   "wer_ic95": [
+    0.0793,
+    0.1034
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0021,
+    0.0029
+   ],
+   "delta_nomes_ic95": [
+    0,
+    3
+   ]
+  },
+  "logprob<-0.2:hotwords-recuperado": {
+   "s": 439,
+   "d": 236,
+   "i": 193,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 30,
+   "wer": 0.0909,
+   "taxa_s": 0.046,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0202,
+   "recall_nomes": 0.75,
+   "fracao_redecodificada": 0.0551,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 216,
+    "hotwords-recuperado": 13
+   },
+   "wer_ic95": [
+    0.0782,
+    0.1026
+   ],
+   "recall_nomes_ic95": [
+    0.6,
+    0.9643
+   ],
+   "delta_wer_ic95": [
+    -0.0011,
+    0.0004
+   ],
+   "delta_nomes_ic95": [
+    0,
+    3
+   ]
+  },
+  "logprob<-0.25:hotwords-recuperado": {
+   "s": 444,
+   "d": 236,
+   "i": 192,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0913,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.0201,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0043,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 228,
+    "hotwords-recuperado": 1
+   },
+   "wer_ic95": [
+    0.078,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0003
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.3:hotwords-recuperado": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.4:hotwords-recuperado": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  },
+  "logprob<-0.5:hotwords-recuperado": {
+   "s": 444,
+   "d": 236,
+   "i": 191,
+   "n": 9547,
+   "nomes": 40,
+   "nomes_certos": 29,
+   "wer": 0.0912,
+   "taxa_s": 0.0465,
+   "taxa_d": 0.0247,
+   "taxa_i": 0.02,
+   "recall_nomes": 0.725,
+   "fracao_redecodificada": 0.0,
+   "regioes": 229,
+   "usos": {
+    "semprompt": 229
+   },
+   "wer_ic95": [
+    0.0777,
+    0.1036
+   ],
+   "recall_nomes_ic95": [
+    0.5417,
+    0.9231
+   ],
+   "delta_wer_ic95": [
+    0.0,
+    0.0
+   ],
+   "delta_nomes_ic95": [
+    0,
+    0
+   ]
+  }
+ }
+}

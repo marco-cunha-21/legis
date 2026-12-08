@@ -1,0 +1,244 @@
+{
+ "conjunto": "teste",
+ "quartos": 23,
+ "sessoes": 6,
+ "parametros": {
+  "zipf_comum": 3.0,
+  "min_consoantes": 3
+ },
+ "resultado": {
+  "puro": {
+   "palavras_referencia": 9693,
+   "substituicoes": 401,
+   "remocoes": 204,
+   "insercoes": 185,
+   "nomes_na_referencia": 38,
+   "nomes_acertados": 31,
+   "wer": 0.0815
+  },
+  "corrigido": {
+   "palavras_referencia": 9694,
+   "substituicoes": 381,
+   "remocoes": 204,
+   "insercoes": 185,
+   "nomes_na_referencia": 38,
+   "nomes_acertados": 35,
+   "wer": 0.0794
+  }
+ },
+ "delta_wer_ic95": [
+  -0.0063,
+  -0.0001
+ ],
+ "delta_nomes_ic95": [
+  1,
+  8
+ ],
+ "trocas": 29,
+ "trocas_confirmadas_na_referencia": 29,
+ "lista_trocas": [
+  {
+   "quarto": "q3806208",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "ESCES",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806208",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "ESCES",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806212",
+   "de": "Isalci Lucas",
+   "para": "Izalci Lucas",
+   "fonte": "cadastro:izalci-lucas",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806223",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806231",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806231",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806231",
+   "de": "ESCIS",
+   "para": "ESCS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806231",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3806231",
+   "de": "FEPEX",
+   "para": "FEPECS",
+   "fonte": "pauta:585266",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3807823",
+   "de": "Sérgio Mouro",
+   "para": "Sergio Moro",
+   "fonte": "cadastro:sergio-moro",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3807823",
+   "de": "Confúcio Mouro",
+   "para": "Confúcio Moura",
+   "fonte": "cadastro:confucio-moura",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3808222",
+   "de": "Isalci Lucas",
+   "para": "Izalci Lucas",
+   "fonte": "cadastro:izalci-lucas",
+   "na_referencia": true
+  }
+ ]
+}

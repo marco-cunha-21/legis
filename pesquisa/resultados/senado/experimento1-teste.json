@@ -1,0 +1,7890 @@
+{
+ "experimento": 1,
+ "modo": "teste",
+ "gerado_em": "2026-11-27T03:40:05+00:00",
+ "commit": "1d1c5caf1b449b995796e1dec6bbd99fe8adb299",
+ "backend": {
+  "backend": "faster_whisper",
+  "modelo": "large-v3",
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 8,
+  "faster_whisper": "1.2.1",
+  "transcricao": {
+   "language": "pt",
+   "vad_filter": true,
+   "vad_parameters": {
+    "min_silence_duration_ms": 700
+   },
+   "condition_on_previous_text": false,
+   "word_timestamps": true,
+   "beam_size": 5
+  }
+ },
+ "exploratorio": false,
+ "conjunto": {
+  "quartos": [
+   "q3800227",
+   "q3800241",
+   "q3801367",
+   "q3801434",
+   "q3801435",
+   "q3801441",
+   "q3802971",
+   "q3802995",
+   "q3802998",
+   "q3803828",
+   "q3803835",
+   "q3803838",
+   "q3804289",
+   "q3804290",
+   "q3804292",
+   "q3804293",
+   "q3804867",
+   "q3804878",
+   "q3804881",
+   "q3804886",
+   "q3804943",
+   "q3804944",
+   "q3804949",
+   "q3804953",
+   "q3805547",
+   "q3805551",
+   "q3805556",
+   "q3805557",
+   "q3805730",
+   "q3805733",
+   "q3805739"
+  ],
+  "n_quartos": 31,
+  "sessoes": [
+   "552089",
+   "574592",
+   "574665",
+   "575392",
+   "583371",
+   "586335",
+   "586477"
+  ],
+  "horas_audio": 2.1097
+ },
+ "procedencia": {
+  "entradas": {
+   "parametros": {
+    "caminho": "scripts/pesquisa/experimento1-parametros.json",
+    "sha256": "2b427fb90008ae286654259aeedd0fcd0c298a3fd33603a80609f7e97f9a6d82"
+   },
+   "edicoes": {
+    "caminho": "scripts/pesquisa/experimento1-edicoes.json",
+    "sha256": "db592bd69573717cce7bfbe4262cc9f9fb2d4909964f9ceccb9b02356c2f3a0e"
+   },
+   "cadastro": {
+    "caminho": "cidades/senado.yaml",
+    "sha256": "d7e3b9d0326f6e2354d570a0e4241960efd03ca6ce34984d30da98bbca8bcf99"
+   },
+   "benchmark": {
+    "caminho": "dados/senado/benchmark.json",
+    "sha256": "a9fc8dd081ac01e01433febdf896cba689560b616fee0164c50925f26aad28cd"
+   },
+   "codigo:scripts/pesquisa-registro.py": {
+    "caminho": "scripts/pesquisa-registro.py",
+    "sha256": "f963443fc1717f8c2a1140c4e69ba26c0eab0aef84747434e6cd6d81886e8188"
+   },
+   "codigo:scripts/pesquisa/experimento1.py": {
+    "caminho": "scripts/pesquisa/experimento1.py",
+    "sha256": "4cb5b2ff1484dcfba499676bd0ee04810b5acd62860ef0c520ed1e9cb41868bf"
+   },
+   "codigo:scripts/pesquisa/experimento1.sh": {
+    "caminho": "scripts/pesquisa/experimento1.sh",
+    "sha256": "3bc3fbdaef00ea81c7fed3fbbe9acce81b8d89ee03a6624ba214073d37203f2f"
+   },
+   "codigo:src/__init__.py": {
+    "caminho": "src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "codigo:src/armazenamento.py": {
+    "caminho": "src/armazenamento.py",
+    "sha256": "6c52e03c54a6cea6c2261c4198884916783fd46e3b9561506c4ef169c8a60ad6"
+   },
+   "codigo:src/asr.py": {
+    "caminho": "src/asr.py",
+    "sha256": "3d057b7b721cc178270e507f5d990e93d93dd9539e50435a565edfc80e80db39"
+   },
+   "codigo:src/avaliacao.py": {
+    "caminho": "src/avaliacao.py",
+    "sha256": "c4e3c011654ec01705964e4ee447ef46748cc4f9471e4fe8667f593c3d0be0d6"
+   },
+   "codigo:src/benchmark_senado.py": {
+    "caminho": "src/benchmark_senado.py",
+    "sha256": "20db4651b4f0f5524703d0ba4b3b17a1f0edf26f47bc7ac642b0dd4a39958dbd"
+   },
+   "codigo:src/cadastro.py": {
+    "caminho": "src/cadastro.py",
+    "sha256": "aec77aef237be451a16f021150b9e1f8e5112b9e3f4bf1866c6d03a4f70991bb"
+   },
+   "codigo:src/censo.py": {
+    "caminho": "src/censo.py",
+    "sha256": "507444e94fe5384e95e90f02e78b845158f8eebacc837bfa158e5cc1830897cc"
+   },
+   "codigo:src/cobertura.py": {
+    "caminho": "src/cobertura.py",
+    "sha256": "2bb2e99c0840ddd18d85d78d068ac50fbf0fe0972f96e27b26e92ac1104c4187"
+   },
+   "codigo:src/eco_vies.py": {
+    "caminho": "src/eco_vies.py",
+    "sha256": "6970c25f7033f1b347a3732f5e6be32a52c9498d478deabd1f2277ad74e90783"
+   },
+   "codigo:src/registro_alinhado.py": {
+    "caminho": "src/registro_alinhado.py",
+    "sha256": "1da472b23ed917bd108aad3e7af758b5d24d7992d69c2fcb6b4403dfb8cfa22e"
+   },
+   "resultado_desenvolvimento": {
+    "caminho": "dados/pesquisa/experimento1-dev.json",
+    "sha256": "a519abdcf970140abad80b263c57647e910ed0eda4fa8cd92df488a0bc32762e"
+   }
+  },
+  "quartos": {
+   "q3800227": {
+    "referencia": "76df150195fbde64f0ec39d82d61bf23268f079686fdaa8a6f01ba3521c323c1",
+    "transcricao": "2c238074dca4a3cde7b0cbd2c80f589b984894b359befe02fa4ad8dd66e9944b",
+    "audio": "8ad303d5782cdc0cc3b9552b8747b3a5dc51ba9336adb09ad5539d24d2acc6eb"
+   },
+   "q3800241": {
+    "referencia": "0d8396deae8be2f1a264551d34269a8dbe896109eb2f60ad9c5c74239aac802e",
+    "transcricao": "b5016fe420c4cd9610fc120fa5583c82c26da6e0396d7c605319ef1e32aad6f3",
+    "audio": "8172b626980cd636d4bbc981ac60378f4e207d43668eac04d593b59f6c3d2b38"
+   },
+   "q3801367": {
+    "referencia": "6ce695b34867a8df70930aa8a725628f105b3a38e6716ccbd1dcfbe777fd6f4b",
+    "transcricao": "0e9eadf8c178d1045360ea96e595273c4bd01e613a558f53a8a3709227d92685",
+    "audio": "8e6583926ad16d060b21100502e6d3da0fd7af7d495731b63a7c031497563271"
+   },
+   "q3801434": {
+    "referencia": "d9110c4d6d1f9af45f11cce4a84b25047a427ef9925259a263c3296ec7d1934b",
+    "transcricao": "85086c3a18bc4c21906d4dcf4cd3151d728cb8f0905666b51b481f61b49ebd04",
+    "audio": "831ebab788b62ae50cfaf3c53af98638b682c5ed81a46c4fbe237c6ec10d29f5"
+   },
+   "q3801435": {
+    "referencia": "357a783e1bc05315b42615e5fb5d4c21c452e85223e2aa51e13cc852899ec04a",
+    "transcricao": "7192a8281eae1deb89b60094a6fc2cbc09a40f5922ddeb41e4964c64e065c56e",
+    "audio": "3ac2a88c74dd8de54a3aa807bba92bc3745fd68a01e3e9337769fbcbd4930422"
+   },
+   "q3801441": {
+    "referencia": "a806ae07194c3f27e106e407ff2c91f376eb6e8c581f1f7ee5857440da40fea8",
+    "transcricao": "19971cdd0b1f8003b96c88b8d83799e04f951ae3057e59ff30986d10772d63c1",
+    "audio": "3f52e9d71956596c993726e6c854d311cfc90bc9ad4540014209a9c68774bd20"
+   },
+   "q3802971": {
+    "referencia": "ec91e86c1c59a18d460ac17c552733fdf4131372526df9a79dab1a52a0decb64",
+    "transcricao": "0148f49290dba6129835ee94a30fedcb82a27366a3a65eb3a6f6d3f12343a465",
+    "audio": "05cb1d78da65374737f6b9f2d36ccb5be72855ebf4409a2359dbdcbe544bfd5f"
+   },
+   "q3802995": {
+    "referencia": "512b9fdf6e49031bd877ed05f80df30299b5b44402812f828aa498714d2e0ebe",
+    "transcricao": "b5ea35b8a3b002e4998910ef57affe9fbaa9856b7c41147034a59256e82d995d",
+    "audio": "a8d1adb59ed40015e29f7d11aa06d0d0208eaa0dd7e4d6f2eb347a944110f4a1"
+   },
+   "q3802998": {
+    "referencia": "a30013c48644c7f8e696e611be2f066db5db6891a93b94eda7c1b03389b6f7bf",
+    "transcricao": "21ec6b4dacdc125a269a5b507c8f7257397afbbaf0c044795174fc3075f9ae07",
+    "audio": "a2ced176c74485799d7a829831eb7696754f76177917489c0439ee5b0cd9f8f1"
+   },
+   "q3803828": {
+    "referencia": "c899f87fecb8bbe626b3978735981cbf296f62003158396c44931068f5c73920",
+    "transcricao": "2087db100595499e05a15bb5f0deaa658cd27731c3f7db3782045be61182203c",
+    "audio": "11f81abd6c370fe632d08d7aa882be6b6b19525d6a4f7ef81d3a432d0187b64e"
+   },
+   "q3803835": {
+    "referencia": "be1399b8460c5a752c6b424d77994ca695d346ddf2a592a2c25d64d7bbc90415",
+    "transcricao": "d70e2eda0f5fed61622eb08ce2af26ddeb2efc14a2a6026639126f67bcec58a1",
+    "audio": "65452e51fd3027693b6bc99bf14823cd8f00fbbfb6eede662f3a595bb37601a7"
+   },
+   "q3803838": {
+    "referencia": "d18568001c9ac9af7a5d208e9cb1283b8fa8ad0fbfb4d3aa5e001cbba7686ddb",
+    "transcricao": "456539a4db905c7d85bedae6cb5b2fb0ab5045db83656887befd097cd2b6db1e",
+    "audio": "c44b5c8ae5dd86a99028adbbca3ae7c18c0fb122366c5e643bd4d77f0d58a6f5"
+   },
+   "q3804289": {
+    "referencia": "2933773db4355250b5858fe4f592e9cc3c2426e82e611cb1ed57837e0c8ec562",
+    "transcricao": "fd911329441a3fc362bf9f3b4a0ed49195b09bec3e9f217d3093dcb8d42e531b",
+    "audio": "e4d86efc56d8ea7c69421907d155d36e15283b4fc86c9231b158fc59554a5596"
+   },
+   "q3804290": {
+    "referencia": "dcb093446951d7e7297ee8eac228f857fe49f69bed8a82cc51f1ea5ce9de3db7",
+    "transcricao": "12242370c3c9d088da02bec777948c075364346ea6dc64626ff86b40783d8fa4",
+    "audio": "ac95d13476f4f539ba3033b0841d1ed98e284752d3ddcab0b4f84a32a6ee5e43"
+   },
+   "q3804292": {
+    "referencia": "268538595e7fd4abe0d3f4fed49ea0bd94ca06dfb45759d8c6e43c72ae586ae1",
+    "transcricao": "1217259c507c11ae1b9c454f1bcabb770c258f2458c3c6db32883543585f6bfb",
+    "audio": "476426b11588077eb247b552d07fd38f188368373b1bc5c9ba3aa65a27c6ac63"
+   },
+   "q3804293": {
+    "referencia": "79942dae6872944eb8d92b244fe5a267ca458ddaaa8f785889fb41461482ca50",
+    "transcricao": "e30b86b46779b08914fa433a15e887e28afc52ded9e05fdcf3b448acdd9ea36e",
+    "audio": "ee629933cc5a9908c1e6f8ea04b1bbf98ca5f8db28cde5b82182ddd523ea37b6"
+   },
+   "q3804867": {
+    "referencia": "4d4cdd5ba095427603b40eb13a6969f20725892824ab3350b1bc67b821f69ee8",
+    "transcricao": "9621a9942ffa64448898441345e9d59a95f0031a5d0182ae5c74b6ff7e5827bd",
+    "audio": "7f04b4ad3feaa1ad0bc84058f3f5b408e1f5d597aa49260cb7f261c8aaa1131d"
+   },
+   "q3804878": {
+    "referencia": "d263ed34ae3a3a6d68efae1a51e0a7ed5ecc88dc2d60e5f9bc012a983c12c3ee",
+    "transcricao": "eb907e2964858b0a01b03043fd5456a730ad19b33970b9ab0b1b039c692215ca",
+    "audio": "7ec1fe0a3ae75a4be4cca3bbb1625acf1a0f43406870cac3b18f018b65762f3e"
+   },
+   "q3804881": {
+    "referencia": "245a61d89aa62b69c18974d33e3eccf505abc551488042f12129d06a8e5988ce",
+    "transcricao": "5db75bc6442e7c03dda1549ff064c614cdb5fb5fee90a3290aef60bb1f0281c0",
+    "audio": "20e02c58e97525d2f0419478382ff58f93c188133bacd4503ddc6d4946a7d6ae"
+   },
+   "q3804886": {
+    "referencia": "2a80b488fd29fbf3d8274496c52d85dd0d0d62bbd6a115555e4e95211289d6ca",
+    "transcricao": "bc3a533b72b77ad995eae952b31a0908a0351ce0494a7630cf4877f75df3f42b",
+    "audio": "2c29d481a03e70e3e87daea0f00f34c3d27aed0d0face15a62d53b5625935331"
+   },
+   "q3804943": {
+    "referencia": "9ac951b04e04b4f220d75eb0107d615238b1f0ae7ff19ba09d5a9e3fd0f652c7",
+    "transcricao": "189dbaddcd89825a62df6f984040c60f84f1d565756668fb9db37be1380c7ca1",
+    "audio": "c4815a9fb4d9145b772f2ec39d264f2f05e8d30b91c661df6c617bbf22532e24"
+   },
+   "q3804944": {
+    "referencia": "180eec32ef4059a29ac4067643eaa8d9c4b404d0071df9d726c4c40d061fa144",
+    "transcricao": "be6cb122b790c2db58937f707f3174ad1f122a22abe2b7da0acaf21bfcf71384",
+    "audio": "23a7139594e491b02b8555485efd275f048ca9eaa87240664eac7c9f6c7c1d92"
+   },
+   "q3804949": {
+    "referencia": "899fd695ee4c5251ad3ab362c982461d3870d692a737d2d21bb498c0a4baa93b",
+    "transcricao": "47a717e9f233baf6be4346d981c4020e59fd5cffeb45723feae6b15e37784fe7",
+    "audio": "8a507488406d5916809ae1d4d55da7774af3e44b28f4fb62a6190bef7c3d70b9"
+   },
+   "q3804953": {
+    "referencia": "01f251253eca42aa094148524a90a70a359aafa28c01d12d7a4eef5e109c2638",
+    "transcricao": "98b07f7b1e954e9c8679e73dbdec2a9a0739796d5312dbae304fe5aa0f907ca7",
+    "audio": "7dc90dea01809ebf26641114cbe27bf483a429cac29f2f4b496d60155cfe3006"
+   },
+   "q3805547": {
+    "referencia": "43fb6a7dfb6747342c24a8aebb350e725978d3250a98f4ace082807a7e94e80c",
+    "transcricao": "bde6989dd0aa93ada391da58c9f78d4bab8e9f1ab9ec0029309810f0a05a036e",
+    "audio": "bb1bc10161ecd4383464658908fd25cf5db71e7f727ec19d3d56a01f6184b1e1"
+   },
+   "q3805551": {
+    "referencia": "3440a916aa363dcefbe1e3f69c77a24a3d8b9b92746b65faeb5e37a1f7c37935",
+    "transcricao": "c891f0ac5ca30edc82192b049c0ee5dc43c20d247e4584ee1d3a05328ca69ccd",
+    "audio": "674f2f82cefce16ca6f0df3c49aaaa9cb537c90a42b2f887f469ad93b000051c"
+   },
+   "q3805556": {
+    "referencia": "dbb709141214a4fcf7cb19e25f686fb14eff9fb740829e6b4de0a31a9a2b3ca1",
+    "transcricao": "0b4abe2c643a29f34e63fbb30c588bfc7a009f182fa7d844cc0ec4389003b052",
+    "audio": "1aca212f1d5126e8c25e602ab68a548d3757e09206f92fd42c22e67c4b2ea13b"
+   },
+   "q3805557": {
+    "referencia": "7494663a767e5626f3b0128e3e6a1c3003931d8b7d2821c45590bba5ba8eb6f9",
+    "transcricao": "cd0db5c36edd2ca532f26b6686eeb1913c809d9ce957eca1fe9f7dcd4de98826",
+    "audio": "6b5c4f86317f739b2d8a89b5ce0ddcbd60d1784eaab087d51a46a3544d46d413"
+   },
+   "q3805730": {
+    "referencia": "ce3165753a60b85080fabdf84e7b24f62771550dfedb73b98c90e4177f753856",
+    "transcricao": "e424a78aa1d512dc5a530d1d9a72a73dd8b262a0f29f7c2d482538747cb0d858",
+    "audio": "fd8b32f15d6f44600a0c63e46ead04a0bef31f441cc53b931eed31456cf88805"
+   },
+   "q3805733": {
+    "referencia": "a98ddd5286d3187fdbb1e84ae9639365f43346dd9a6ca6779cdad557cd8f1413",
+    "transcricao": "cf7be56b40194d0715c13b162f7a42d67d6fb6f12427e1f35c556085cc5ed733",
+    "audio": "9a8fbf4496f573049c0fba09c94cfcbf072e46ef2e3f4c12af300c245fcccd75"
+   },
+   "q3805739": {
+    "referencia": "d7920ddccb9a50e049b4ea4a2019ad07c5e953caf37a422a41280b98f1088b0b",
+    "transcricao": "62efc4b0530aade1e7ae3040fa823beb4f0858fa9eedcb26874229fbf222387e",
+    "audio": "3596d124e606ffa1648e684867fb122c2070e3683d562632aa9f116e819d44da"
+   }
+  }
+ },
+ "ambiente": {
+  "modelo": "large-v3",
+  "modelo_caminho": "~/.cache/huggingface/hub/models--Systran--faster-whisper-large-v3/snapshots/edaa852ec7e145841d8ffdb056a99866b5f0a478",
+  "modelo_arquivos": {
+   ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "README.md": "39e96252229f5a3d0141dc81afb65a36fd205461ac21e5b70f2cd1248ef0082c",
+   "config.json": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9",
+   "model.bin": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+   "preprocessor_config.json": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+   "tokenizer.json": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca",
+   "vocabulary.json": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+  },
+  "faster_whisper": "1.2.1",
+  "faster_whisper_sha256": "68751eda70784cb39785b52f69d9ac03e4d9b9ee1e22e9e4e844a0ae63a62835",
+  "ctranslate2": "4.8.1",
+  "ctranslate2_sha256": "1042c31bdffb5f5630241a70b0bb3257da0549c4a230b89bcd2473d7d2c6e8a6",
+  "pacotes": {
+   "numpy": "b6a648966ea486d3f808588da3b01cb5700da388efc1a3074b2cf58d45abf15d",
+   "onnxruntime": "39a6eb609ddf2bd1c6054b8ccf75e62ba01bf7efdfd5022d51a54e13aebeba7b",
+   "av": "fda6e731e718d93ddad2f50430ed9d70a8b8ad84200466152562e6e1ff8a1164",
+   "tokenizers": "1baac1633346c46027e6b4d9b90ad7dd93970af72915da14ea99ce52131c406d"
+  },
+  "python": "3.12.13 (main, Aug 16 2026, 23:12:00) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executavel": ".venv/bin/python",
+  "variaveis": {
+   "OMP_NUM_THREADS": null,
+   "PYTHONHOME": null,
+   "PYTHONPATH": null,
+   "VECLIB_MAXIMUM_THREADS": null
+  }
+ },
+ "regra_janela_editada_usada": "qualquer_toque",
+ "andanca": {
+  "janela_s": 30.0,
+  "folga": 1.5,
+  "margem_s": 0.5,
+  "bordas": "primeira e última janela de cada quarto fora da curva, contadas como roteadas",
+  "texto": "normalizado (src.avaliacao.normalizar_wer) no registro e nas edições"
+ },
+ "parametros": {
+  "_leia": "Critério do Experimento 1. Cada campo 'valor' é preenchido pelo pesquisador, num commit, ANTES de rodar o modo teste. O modo teste recusa rodar enquanto houver 'valor': null. O texto em 'pre_registro' é só referência ao que docs/PESQUISA.md cita; não é o valor.",
+  "auc_minima": {
+   "valor": 0.9,
+   "pre_registro": "0,90 (docs/PESQUISA.md, Experimento 1: 'Mata se a área sob a curva na separação das edições sintéticas ficar abaixo de 0,90')"
+  },
+  "razao_custo_maxima": {
+   "valor": 0.5,
+   "pre_registro": "metade, isto é 0,5 (docs/PESQUISA.md, Experimento 1: 'ou se o custo medido do alinhamento passar de metade do custo da decodificação completa'). Comparado com resultado.custo_cpu_s_por_hora.razao_alinhamento_decodificacao."
+  },
+  "auc_vale_para": {
+   "valor": "cada_tipo",
+   "opcoes": [
+    "cada_tipo",
+    "todas",
+    "cada_tipo_e_todas"
+   ],
+   "pre_registro": "não fixado. Roteiro, Parte 6, ponto 1: a AUC mínima vale para cada tipo de edição ou para todas juntas? O script calcula as duas."
+  },
+  "auc_comparar": {
+   "valor": "ponto",
+   "opcoes": [
+    "ponto",
+    "limite_inferior_ic95"
+   ],
+   "pre_registro": "não fixado. O pré-registro diz 'a área sob a curva ... ficar abaixo de 0,90' sem dizer se é a estimativa pontual ou o limite inferior do intervalo por sessão."
+  },
+  "quartos_teste": {
+   "valor": [
+    "q3800227",
+    "q3800241",
+    "q3801367",
+    "q3801434",
+    "q3801435",
+    "q3801441",
+    "q3802971",
+    "q3802995",
+    "q3802998",
+    "q3803828",
+    "q3803835",
+    "q3803838",
+    "q3804289",
+    "q3804290",
+    "q3804292",
+    "q3804293",
+    "q3804867",
+    "q3804878",
+    "q3804881",
+    "q3804886",
+    "q3804943",
+    "q3804944",
+    "q3804949",
+    "q3804953",
+    "q3805547",
+    "q3805551",
+    "q3805556",
+    "q3805557",
+    "q3805730",
+    "q3805733",
+    "q3805739"
+   ],
+   "proposta": "q3800227, q3800241, q3801367, q3801434, q3801435, q3801441, q3802971, q3802995, q3802998, q3803828, q3803835, q3803838, q3804289, q3804290, q3804292, q3804293, q3804867, q3804878, q3804881, q3804886, q3804943, q3804944, q3804949, q3804953, q3805547, q3805551, q3805556, q3805557, q3805730, q3805733, q3805739",
+   "pre_registro": "'blocos novos', sem lista. Roteiro, Parte 6, ponto 2. A PROPOSTA acima (texto, não valor) são os 31 quartos de setembro do Experimento 2b, deduzidos assim: quartos do benchmark cuja referência tem sessao_codigo entre as 9 sessões listadas no pré-registro do 2b (só 7 desses códigos aparecem nas referências; 588590 e 587381 não), menos q3805751, transcrito em 10/11 às 16:08, depois do resultado do 2b ('31 dos 32 quartos novos transcritos'); o teste do Experimento 3 teve 31 quartos. Confirme copiando a lista para 'valor' (lista JSON de ids) ou escreva outra. O teste usa exatamente esta lista e recusa se faltar referência, transcrição semprompt ou mp3 de qualquer quarto."
+  },
+  "quartos_desenvolvimento": {
+   "valor": [
+    "q3806212",
+    "q3806223",
+    "q3806231",
+    "q3807086",
+    "q3807097",
+    "q3807169",
+    "q3807171",
+    "q3807468",
+    "q3807474",
+    "q3807507",
+    "q3807527",
+    "q3807823",
+    "q3807831",
+    "q3807866",
+    "q3807868",
+    "q3808217",
+    "q3808222",
+    "q3808225",
+    "q3808226",
+    "q3808951",
+    "q3808954",
+    "q3808980",
+    "q3808984"
+   ],
+   "nota": "Os 24 quartos das 6 sessões do benchmark original (sessões 571568, 585266, 590398, 590399, 590401, 591263) menos q3806208 (áudio sem taquigrafia). Fixa; o código confere a lista contra essa regra a cada rodada e recusa se não bater."
+  },
+  "edicoes_e_regra_do_limiar_confirmadas": {
+   "valor": true,
+   "opcoes": [
+    true
+   ],
+   "pre_registro": "Roteiro, Parte 6, ponto 3: os parâmetros de scripts/pesquisa/experimento1-edicoes.json e a regra 'regra_limiar_roteamento' abaixo ficam assim? Para mudar, edite-os e então confirme aqui."
+  },
+  "regra_limiar_roteamento": {
+   "tipo": "quantil_das_editadas",
+   "fracao_editadas_abaixo": 0.9,
+   "_nota": "Sugestão do roteiro (Parte 3.2): o limiar é a pontuação abaixo da qual (ou igual) ficam 90% das janelas editadas do desenvolvimento, todos os tipos juntos. Calculado só no desenvolvimento; o teste reusa o número via --limiar-de. A confirmação desta regra é o campo 'edicoes_e_regra_do_limiar_confirmadas'."
+  },
+  "regra_janela_editada": {
+   "valor": "qualquer_toque",
+   "opcoes": [
+    "qualquer_toque"
+   ],
+   "sugestao": "qualquer_toque: inserção e troca de nome marcam toda janela que consumiu ao menos UMA palavra posta no registro; frase apagada marca toda janela cujo trecho de áudio toca o intervalo da fala apagada (tempo da transcrição semprompt). Basta um toque, sem fração mínima.",
+   "pre_registro": "não fixado. Escolha da reconstrução do código; ensaio e desenvolvimento usam a sugestão e o resultado registra isso. O teste exige o valor confirmado."
+  }
+ },
+ "edicoes_cfg": {
+  "_leia": "Edições sintéticas do Experimento 1 (controle positivo). Geradas de forma determinística a partir destes parâmetros a cada rodada; a lista das edições sai no JSON de resultado. Cada edição é aplicada sozinha ao registro do quarto. A transcrição semprompt serve só para escolher ONDE plantar (trechos que o Whisper ouviu igual ao registro); não entra na pontuação.",
+  "semente": 20261110,
+  "max_por_quarto_e_tipo": 3,
+  "margem_palavras_iguais": 3,
+  "alinhamento_l": 10,
+  "tipos": {
+   "frase_apagada": {
+    "ativo": true,
+    "palavras_min": 15,
+    "palavras_max": 40,
+    "descricao": "uma frase inteira do registro do próprio quarto, toda ouvida igual (e mais 'margem_palavras_iguais' de cada lado), é apagada: fala que o registro não tem"
+   },
+   "frase_inserida": {
+    "ativo": true,
+    "palavras_min": 15,
+    "palavras_max": 40,
+    "descricao": "uma frase inteira de um quarto de OUTRA sessão do mesmo conjunto é posta numa fronteira de frase cercada de 'margem_palavras_iguais' palavras ouvidas iguais de cada lado: registro com texto que ninguém disse"
+   },
+   "nome_trocado": {
+    "ativo": true,
+    "palavras_min_nome": 2,
+    "cadastro": "cidades/senado.yaml",
+    "descricao": "uma ocorrência, ouvida igual, do nome parlamentar (2 ou mais palavras) de um senador do cadastro é trocada pelo nome de outro senador do cadastro (2 ou mais palavras)"
+   }
+  },
+  "tipos_3b": {
+   "_leia": "Tipos do Experimento 3b: desligados até existir o pré-registro dele em docs/PESQUISA.md. Quando existir, copie os parâmetros para cá antes de rodar. O código atual recusa qualquer tipo 3b ativo.",
+   "edicao_curta": {
+    "ativo": false
+   },
+   "parafrase": {
+    "ativo": false
+   }
+  }
+ },
+ "resultado": {
+  "nota_bootstrap": "IC 95% por bootstrap de sessões; réplica sem janela intacta ou sem janela editada não tem AUC e é descartada; a contagem está em bootstrap_descartadas de cada curva",
+  "curva": {
+   "frase_apagada": {
+    "auc": 0.6624154589371981,
+    "auc_ic95": [
+     0.54887326795684,
+     0.7455540559087179
+    ],
+    "bootstrap_reps": 2000,
+    "bootstrap_descartadas": 0,
+    "sessoes": 7,
+    "janelas_intactas": 207,
+    "janelas_editadas": 50
+   },
+   "frase_inserida": {
+    "auc": 0.8083091787439614,
+    "auc_ic95": [
+     0.7056179775280899,
+     0.9187574229218016
+    ],
+    "bootstrap_reps": 2000,
+    "bootstrap_descartadas": 0,
+    "sessoes": 7,
+    "janelas_intactas": 207,
+    "janelas_editadas": 100
+   },
+   "nome_trocado": {
+    "auc": 0.6306543697848046,
+    "auc_ic95": [
+     0.4679012345679012,
+     0.8196233589109094
+    ],
+    "bootstrap_reps": 2000,
+    "bootstrap_descartadas": 6,
+    "sessoes": 7,
+    "janelas_intactas": 207,
+    "janelas_editadas": 11
+   },
+   "todas": {
+    "auc": 0.7508626639061422,
+    "auc_ic95": [
+     0.6635739991003149,
+     0.8469476344914859
+    ],
+    "bootstrap_reps": 2000,
+    "bootstrap_descartadas": 0,
+    "sessoes": 7,
+    "janelas_intactas": 207,
+    "janelas_editadas": 161
+   }
+  },
+  "custo_cpu_s_por_hora": {
+   "horas_audio": 2.109722222222222,
+   "medida": "time.process_time (CPU do processo)",
+   "combinado_e_estimado": true,
+   "nota_combinado": "estimado: alinhamento de tudo + fração roteada x custo medido da transcrição completa; as janelas roteadas não foram transcritas separadamente",
+   "nota_decodificacao": "a transcrição completa usa os parâmetros do benchmark (src/asr.py, PARAMETROS_FIXOS), com word_timestamps=True; portanto já inclui uma passada de alinhamento (find_alignment) para os tempos das palavras",
+   "alinhamento": 5050.438662857134,
+   "decodificacao": 29522.398825279786,
+   "combinado_estimado": 20462.724553868895,
+   "razao_alinhamento_decodificacao": 0.17107141911965787
+  },
+  "roteamento": {
+   "limiar": -0.7779740779662414,
+   "limiar_origem": "reusado de dados/pesquisa/experimento1-dev.json (--limiar-de), sem recalcular",
+   "regra": {
+    "tipo": "quantil_das_editadas",
+    "fracao_editadas_abaixo": 0.9,
+    "_nota": "Sugestão do roteiro (Parte 3.2): o limiar é a pontuação abaixo da qual (ou igual) ficam 90% das janelas editadas do desenvolvimento, todos os tipos juntos. Calculado só no desenvolvimento; o teste reusa o número via --limiar-de. A confirmação desta regra é o campo 'edicoes_e_regra_do_limiar_confirmadas'."
+   },
+   "fracao_audio_roteada": 0.5220539828834759,
+   "fracao_editadas_no_limiar_ou_abaixo": 0.8944099378881988,
+   "nota": "janela roteada = borda, sem palavra consumida, ou pontuação <= limiar; medida na andança do registro intacto"
+  }
+ },
+ "diagnostico": {
+  "andanca": {
+   "janelas_internas": 217,
+   "janelas_internas_sem_palavra": 10,
+   "janelas_internas_que_consumiram_tudo_o_pedido": 28,
+   "quartos_com_registro_esgotado_antes_do_fim": [
+    "q3803828",
+    "q3803835",
+    "q3804292",
+    "q3804867",
+    "q3804886",
+    "q3805551",
+    "q3805730"
+   ],
+   "palavras_nao_consumidas": 277,
+   "palavras_registro": 14274,
+   "consumidas_por_janela_interna_mediana": 59.0,
+   "leitura": "consumir tudo o que pediu e esgotar o registro antes do fim = andança à frente do áudio (DTW espalhando palavras pela janela); muitas não consumidas = andança atrás"
+  },
+  "janelas_internas_sem_palavra_intacto": 10,
+  "palavras_nao_consumidas_intacto": 277,
+  "janelas_intacto": 279,
+  "pontuacao_intactas_mediana": -0.6755,
+  "edicoes_por_tipo": {
+   "frase_apagada": 44,
+   "frase_inserida": 91,
+   "nome_trocado": 11
+  },
+  "edicoes_sem_janela_interna": {
+   "frase_apagada": 0,
+   "frase_inserida": 0,
+   "nome_trocado": 0
+  },
+  "janelas_editadas_sem_pontuacao": {
+   "frase_apagada": 7,
+   "frase_inserida": 0,
+   "nome_trocado": 0
+  }
+ },
+ "veredito": "morre",
+ "motivos": [
+  "AUC de frase_apagada (ponto) = 0.6624154589371981 < 0.9",
+  "AUC de frase_inserida (ponto) = 0.8083091787439614 < 0.9",
+  "AUC de nome_trocado (ponto) = 0.6306543697848046 < 0.9"
+ ],
+ "aplicado": {
+  "auc_minima": 0.9,
+  "razao_custo_maxima": 0.5,
+  "auc_vale_para": "cada_tipo",
+  "auc_comparar": "ponto"
+ },
+ "quartos": [
+  {
+   "quarto": "q3800227",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 553,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 286.219466,
+    "transcricao": 2695.3417040000004
+   },
+   "intacto": {
+    "palavras_por_janela": 102,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       77
+      ],
+      "pedidas": 102,
+      "pontuacao": -1.4376569841043543
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       77,
+       139
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.8769952117590056
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       139,
+       208
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.8152844382769309
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       208,
+       269
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.8371003916908885
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       269,
+       340
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.31616469727089286
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       340,
+       397
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.23672494064847324
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       397,
+       459
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.4453089968211881
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       459,
+       529
+      ],
+      "pedidas": 94,
+      "pontuacao": -0.4258890406671415
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       529,
+       551
+      ],
+      "pedidas": 24,
+      "pontuacao": -1.1668475130390168
+     }
+    ],
+    "palavras_nao_consumidas": 2,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 271,
+     "b": 291,
+     "tempo": [
+      121.52,
+      128.53
+     ],
+     "id": "q3800227:frase_apagada:0",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -0.603571538815517
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 463,
+     "b": 480,
+     "tempo": [
+      211.72,
+      217.98
+     ],
+     "id": "q3800227:frase_apagada:1",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -0.6608371003184728
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 251,
+     "b": 271,
+     "tempo": [
+      111.39,
+      120.8
+     ],
+     "id": "q3800227:frase_apagada:2",
+     "janelas_editadas": [
+      3,
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -2.4831227232174404
+      },
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -0.461887748852264
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 291,
+     "b": 291,
+     "doadora": "q3804881",
+     "tempo": [
+      128.53,
+      129.72
+     ],
+     "id": "q3800227:frase_inserida:3",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.4189870649043979
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 344,
+     "b": 344,
+     "doadora": "q3804953",
+     "tempo": [
+      154.65,
+      155.61
+     ],
+     "id": "q3800227:frase_inserida:4",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -1.3347170376535635
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 398,
+     "b": 398,
+     "doadora": "q3805739",
+     "tempo": [
+      180.27,
+      180.67
+     ],
+     "id": "q3800227:frase_inserida:5",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.469886591226467
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3800241",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 521,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 320.683755,
+    "transcricao": 2041.0616600000003
+   },
+   "intacto": {
+    "palavras_por_janela": 96,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       58
+      ],
+      "pedidas": 96,
+      "pontuacao": -1.1048069753411476
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       58,
+       116
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.5020168874033342
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       116,
+       163
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.5432922509676565
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       163,
+       224
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.9117242334392432
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       224,
+       275
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.7823701784403428
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       275,
+       337
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.31619105757731075
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       337,
+       415
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.37773155464283903
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       415,
+       475
+      ],
+      "pedidas": 96,
+      "pontuacao": -0.5317803664244507
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       475,
+       487
+      ],
+      "pedidas": 46,
+      "pontuacao": -0.7001588504502192
+     }
+    ],
+    "palavras_nao_consumidas": 34,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 125,
+     "b": 142,
+     "tempo": [
+      65.2,
+      75.85
+     ],
+     "id": "q3800241:frase_apagada:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.8816232271224542
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 161,
+     "b": 178,
+     "tempo": [
+      90.15,
+      95.2
+     ],
+     "id": "q3800241:frase_apagada:1",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -2.587571789917762
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 279,
+     "b": 279,
+     "doadora": "q3804953",
+     "tempo": [
+      150.58,
+      152.27
+     ],
+     "id": "q3800241:frase_inserida:2",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -3.9204440031341012
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 142,
+     "b": 142,
+     "doadora": "q3803835",
+     "tempo": [
+      75.85,
+      76.37
+     ],
+     "id": "q3800241:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.756821301608561
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 178,
+     "b": 178,
+     "doadora": "q3804290",
+     "tempo": [
+      95.2,
+      95.26
+     ],
+     "id": "q3800241:frase_inserida:4",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.8909818475189697
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3801367",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 496,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 283.32498899999973,
+    "transcricao": 2018.6718170000004
+   },
+   "intacto": {
+    "palavras_por_janela": 92,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       37
+      ],
+      "pedidas": 92,
+      "pontuacao": -1.150365506215933
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       37,
+       108
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.7395645676095757
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       108,
+       170
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.7182685020615778
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       170,
+       240
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.4196725153377954
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       240,
+       310
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.2816033880325428
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       310,
+       370
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.5703991233893244
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       370,
+       432
+      ],
+      "pedidas": 92,
+      "pontuacao": -0.4877805451260197
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       432,
+       496
+      ],
+      "pedidas": 64,
+      "pontuacao": -0.4099578994937355
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       496,
+       496
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 438,
+     "b": 453,
+     "tempo": [
+      213.78,
+      218.46
+     ],
+     "id": "q3801367:frase_apagada:0",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -0.7019115389322593
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 438,
+     "b": 438,
+     "doadora": "q3805557",
+     "tempo": [
+      213.78,
+      213.78
+     ],
+     "id": "q3801367:frase_inserida:1",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.4658163403292357
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 348,
+     "b": 348,
+     "doadora": "q3803838",
+     "tempo": [
+      169.71,
+      169.71
+     ],
+     "id": "q3801367:frase_inserida:2",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -2.0110357067839537
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 395,
+     "b": 395,
+     "doadora": "q3804293",
+     "tempo": [
+      191.06,
+      191.48
+     ],
+     "id": "q3801367:frase_inserida:3",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.4482468342538668
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3801434",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 672,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 306.9925510000012,
+    "transcricao": 2322.6859139999997
+   },
+   "intacto": {
+    "palavras_por_janela": 124,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       43
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.8699371737255699
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       43,
+       118
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.8311155667393025
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       118,
+       218
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.7979525652886491
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       218,
+       305
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.8605137878009148
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       305,
+       399
+      ],
+      "pedidas": 124,
+      "pontuacao": -1.0293307870795096
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       399,
+       499
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.892617724676772
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       499,
+       585
+      ],
+      "pedidas": 124,
+      "pontuacao": -0.6895581593568599
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       585,
+       663
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.6342426850117755
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       663,
+       672
+      ],
+      "pedidas": 9,
+      "pontuacao": -1.9611994925023852
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 299,
+     "b": 299,
+     "doadora": "q3804293",
+     "tempo": [
+      117.56,
+      117.76
+     ],
+     "id": "q3801434:frase_inserida:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.4459730913086413
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 511,
+     "b": 511,
+     "doadora": "q3804878",
+     "tempo": [
+      185.98,
+      190.24
+     ],
+     "id": "q3801434:frase_inserida:1",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.328797587885287
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 651,
+     "b": 651,
+     "doadora": "q3804290",
+     "tempo": [
+      235.64,
+      236.32
+     ],
+     "id": "q3801434:frase_inserida:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.739598165078748
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 558,
+     "b": 560,
+     "tempo": [
+      200.6,
+      202.0
+     ],
+     "id": "q3801434:nome_trocado:3",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -0.7433293520330875
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3801435",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 589,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 313.1690319999998,
+    "transcricao": 1907.6615770000008
+   },
+   "intacto": {
+    "palavras_por_janela": 109,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       71
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.6726486779417706
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       71,
+       129
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.3831174816155107
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       129,
+       196
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.6627737979474667
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       196,
+       270
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.5718978985400629
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       270,
+       338
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.6733749166514398
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       338,
+       409
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.628009573955331
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       409,
+       475
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.7040744204909062
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       475,
+       542
+      ],
+      "pedidas": 109,
+      "pontuacao": -0.4437801223038829
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       542,
+       554
+      ],
+      "pedidas": 47,
+      "pontuacao": -0.5388812988113595
+     }
+    ],
+    "palavras_nao_consumidas": 35,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 189,
+     "b": 189,
+     "doadora": "q3804290",
+     "tempo": [
+      83.75,
+      84.13
+     ],
+     "id": "q3801435:frase_inserida:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.648200770828284
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 200,
+     "b": 200,
+     "doadora": "q3803838",
+     "tempo": [
+      91.38,
+      91.94
+     ],
+     "id": "q3801435:frase_inserida:1",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.626024719752618
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 487,
+     "b": 487,
+     "doadora": "q3805739",
+     "tempo": [
+      217.04,
+      217.04
+     ],
+     "id": "q3801435:frase_inserida:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.7897810069575824
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 166,
+     "b": 168,
+     "tempo": [
+      74.29,
+      75.19
+     ],
+     "id": "q3801435:nome_trocado:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.9832827145115792
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3801441",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 598,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 249.8922790000015,
+    "transcricao": 2210.3412230000013
+   },
+   "intacto": {
+    "palavras_por_janela": 110,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       65
+      ],
+      "pedidas": 110,
+      "pontuacao": -1.4027451855409132
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       65,
+       136
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.6030561767540461
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       136,
+       204
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.6908522541305527
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       204,
+       277
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.6172429800793723
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       277,
+       353
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.5796746529836984
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       353,
+       430
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.8413429788224798
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       430,
+       519
+      ],
+      "pedidas": 110,
+      "pontuacao": -0.5838578257702377
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       519,
+       598
+      ],
+      "pedidas": 79,
+      "pontuacao": -0.42195737616178736
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       598,
+       598
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 438,
+     "b": 438,
+     "doadora": "q3803828",
+     "tempo": [
+      182.52,
+      182.64
+     ],
+     "id": "q3801441:frase_inserida:0",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.7573294946181164
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 566,
+     "b": 566,
+     "doadora": "q3804867",
+     "tempo": [
+      224.47,
+      224.49
+     ],
+     "id": "q3801441:frase_inserida:1",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.651381151600843
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 456,
+     "b": 456,
+     "doadora": "q3803838",
+     "tempo": [
+      186.11,
+      187.07
+     ],
+     "id": "q3801441:frase_inserida:2",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.360237143810379
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 479,
+     "b": 481,
+     "tempo": [
+      196.09,
+      196.53
+     ],
+     "id": "q3801441:nome_trocado:3",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -0.8849761433741358
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 471,
+     "b": 473,
+     "tempo": [
+      193.53,
+      194.55
+     ],
+     "id": "q3801441:nome_trocado:4",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -0.8139956559435559
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 504,
+     "b": 506,
+     "tempo": [
+      204.57,
+      205.11
+     ],
+     "id": "q3801441:nome_trocado:5",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -0.7896707221849256
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3802971",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 482,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 265.31834399999934,
+    "transcricao": 867.5691369999986
+   },
+   "intacto": {
+    "palavras_por_janela": 89,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       47
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.6861650635724159
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       47,
+       97
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.4895567618888568
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       97,
+       152
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.3458260726059445
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       152,
+       226
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.5195378376189104
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       226,
+       291
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.26685372360407034
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       291,
+       352
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.21102891709420019
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       352,
+       407
+      ],
+      "pedidas": 89,
+      "pontuacao": -0.3844135212527337
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       407,
+       473
+      ],
+      "pedidas": 75,
+      "pontuacao": -0.5674243395845706
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       473,
+       482
+      ],
+      "pedidas": 9,
+      "pontuacao": -0.20609615555830824
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 194,
+     "b": 194,
+     "doadora": "q3803828",
+     "tempo": [
+      108.28,
+      108.28
+     ],
+     "id": "q3802971:frase_inserida:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.3571899629661681
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 237,
+     "b": 237,
+     "doadora": "q3804292",
+     "tempo": [
+      126.1,
+      126.1
+     ],
+     "id": "q3802971:frase_inserida:1",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.5155730455070306
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 178,
+     "b": 178,
+     "doadora": "q3803835",
+     "tempo": [
+      101.56,
+      101.7
+     ],
+     "id": "q3802971:frase_inserida:2",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.8197783024020324
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3802995",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 442,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 248.04624999999942,
+    "transcricao": 917.9849350000004
+   },
+   "intacto": {
+    "palavras_por_janela": 82,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       15
+      ],
+      "pedidas": 82,
+      "pontuacao": -1.0900769944198383
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       15,
+       75
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.560314095161539
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       75,
+       139
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.5385181049454901
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       139,
+       203
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.5061908074410997
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       203,
+       267
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.43926696285642314
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       267,
+       318
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.7499931293565427
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       318,
+       373
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.1749918043968488
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       373,
+       436
+      ],
+      "pedidas": 69,
+      "pontuacao": -0.6754697135224778
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       436,
+       442
+      ],
+      "pedidas": 6,
+      "pontuacao": -1.2456288767521755
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 210,
+     "b": 231,
+     "tempo": [
+      123.53,
+      131.41
+     ],
+     "id": "q3802995:frase_apagada:0",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -0.9118697786407703
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 343,
+     "b": 367,
+     "tempo": [
+      192.72,
+      204.55
+     ],
+     "id": "q3802995:frase_apagada:1",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.9916461212419247
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 39,
+     "b": 54,
+     "tempo": [
+      41.32,
+      46.62
+     ],
+     "id": "q3802995:frase_apagada:2",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -0.7351935024648009
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 81,
+     "b": 81,
+     "doadora": "q3803838",
+     "tempo": [
+      62.04,
+      62.16
+     ],
+     "id": "q3802995:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.2953422793966198
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 210,
+     "b": 210,
+     "doadora": "q3805739",
+     "tempo": [
+      123.47,
+      123.53
+     ],
+     "id": "q3802995:frase_inserida:4",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.4261414651961917
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 54,
+     "b": 54,
+     "doadora": "q3805547",
+     "tempo": [
+      46.62,
+      47.52
+     ],
+     "id": "q3802995:frase_inserida:5",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.9354139726148847
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3802998",
+   "sessao": "586477",
+   "duracao_s": 245.0,
+   "palavras_registro": 475,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 288.8409819999979,
+    "transcricao": 2117.4395210000002
+   },
+   "intacto": {
+    "palavras_por_janela": 88,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       37
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.28299232336978014
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       37,
+       90
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.6402609776769477
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       90,
+       146
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.4125088187158285
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       146,
+       203
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.39917022456821405
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       203,
+       261
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.520328079153662
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       261,
+       330
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.2843923293527739
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       330,
+       400
+      ],
+      "pedidas": 88,
+      "pontuacao": -0.6170611536017936
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       400,
+       464
+      ],
+      "pedidas": 75,
+      "pontuacao": -0.4795611564711735
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       464,
+       475
+      ],
+      "pedidas": 11,
+      "pontuacao": -0.667523113426073
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 383,
+     "b": 403,
+     "tempo": [
+      200.9,
+      212.72
+     ],
+     "id": "q3802998:frase_apagada:0",
+     "janelas_editadas": [
+      6,
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.7889576279247232
+      },
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -0.5352014484274598
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 291,
+     "b": 310,
+     "tempo": [
+      163.54,
+      171.24
+     ],
+     "id": "q3802998:frase_apagada:1",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -0.3543405655297874
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 190,
+     "b": 210,
+     "tempo": [
+      111.88,
+      124.26
+     ],
+     "id": "q3802998:frase_apagada:2",
+     "janelas_editadas": [
+      3,
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.5433690533927782
+      },
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -3.365666853826149
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 133,
+     "b": 133,
+     "doadora": "q3804953",
+     "tempo": [
+      82.98,
+      83.18
+     ],
+     "id": "q3802998:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.4296389877861129
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 190,
+     "b": 190,
+     "doadora": "q3805557",
+     "tempo": [
+      111.7,
+      111.88
+     ],
+     "id": "q3802998:frase_inserida:4",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.497331408415223
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 310,
+     "b": 310,
+     "doadora": "q3803828",
+     "tempo": [
+      171.24,
+      171.26
+     ],
+     "id": "q3802998:frase_inserida:5",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -1.1737269428399366
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3803828",
+   "sessao": "583371",
+   "duracao_s": 245.0,
+   "palavras_registro": 360,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 199.23115300000063,
+    "transcricao": 1208.553824999999
+   },
+   "intacto": {
+    "palavras_por_janela": 67,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       63
+      ],
+      "pedidas": 67,
+      "pontuacao": -4.163314120296822
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       63,
+       128
+      ],
+      "pedidas": 67,
+      "pontuacao": -3.901839157299464
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       128,
+       182
+      ],
+      "pedidas": 67,
+      "pontuacao": -4.4251941295714445
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       182,
+       244
+      ],
+      "pedidas": 67,
+      "pontuacao": -3.9149953200844565
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       244,
+       311
+      ],
+      "pedidas": 67,
+      "pontuacao": -3.3629747091462776
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       311,
+       360
+      ],
+      "pedidas": 49,
+      "pontuacao": -3.2747702930502776
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       360,
+       360
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       360,
+       360
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       360,
+       360
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 2
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 168,
+     "b": 203,
+     "tempo": [
+      189.96,
+      203.04
+     ],
+     "id": "q3803828:frase_apagada:0",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 145,
+     "b": 168,
+     "tempo": [
+      179.8,
+      189.96
+     ],
+     "id": "q3803828:frase_apagada:1",
+     "janelas_editadas": [
+      5,
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.1441139444883324
+      },
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 145,
+     "b": 145,
+     "doadora": "q3804290",
+     "tempo": [
+      178.88,
+      179.8
+     ],
+     "id": "q3803828:frase_inserida:2",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -4.441397364726973
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 102,
+     "b": 102,
+     "doadora": "q3802995",
+     "tempo": [
+      159.38,
+      159.94
+     ],
+     "id": "q3803828:frase_inserida:3",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -3.8844414228596236
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 257,
+     "b": 257,
+     "doadora": "q3802971",
+     "tempo": [
+      225.98,
+      226.72
+     ],
+     "id": "q3803828:frase_inserida:4",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -3.592209577955984
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    }
+   ]
+  },
+  {
+   "quarto": "q3803835",
+   "sessao": "583371",
+   "duracao_s": 245.0,
+   "palavras_registro": 458,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 227.58217700000023,
+    "transcricao": 1731.8973159999987
+   },
+   "intacto": {
+    "palavras_por_janela": 85,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       45
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.5334132181092622
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       45,
+       104
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.40901481715404087
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       104,
+       173
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.17248562488392769
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       173,
+       232
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.33537443217976465
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       232,
+       312
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.3720635870054715
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       312,
+       387
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.3173304820663715
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       387,
+       458
+      ],
+      "pedidas": 71,
+      "pontuacao": -0.4597271620022812
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       458,
+       458
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       458,
+       458
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 1
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 166,
+     "b": 192,
+     "tempo": [
+      86.92,
+      98.28
+     ],
+     "id": "q3803835:frase_apagada:0",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.8048259173760985
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.19947404137558547
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 91,
+     "b": 130,
+     "tempo": [
+      52.87,
+      68.8
+     ],
+     "id": "q3803835:frase_apagada:1",
+     "janelas_editadas": [
+      1,
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.2466848922028793
+      },
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.324185900984078
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 192,
+     "b": 225,
+     "tempo": [
+      99.15,
+      114.46
+     ],
+     "id": "q3803835:frase_apagada:2",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -2.314607615710658
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 158,
+     "b": 158,
+     "doadora": "q3804292",
+     "tempo": [
+      83.26,
+      83.8
+     ],
+     "id": "q3803835:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.100894836273356
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 192,
+     "b": 192,
+     "doadora": "q3804867",
+     "tempo": [
+      98.28,
+      99.15
+     ],
+     "id": "q3803835:frase_inserida:4",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.6839776103155841
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 417,
+     "b": 417,
+     "doadora": "q3804289",
+     "tempo": [
+      193.32,
+      193.64
+     ],
+     "id": "q3803835:frase_inserida:5",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -2.245329503975819
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3803838",
+   "sessao": "583371",
+   "duracao_s": 245.0,
+   "palavras_registro": 572,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 310.00675000000047,
+    "transcricao": 2772.7459930000005
+   },
+   "intacto": {
+    "palavras_por_janela": 106,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       61
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.2800414371284021
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       61,
+       131
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.9874827697636774
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       131,
+       208
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.37583777945805114
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       208,
+       289
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.42892706773479716
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       289,
+       355
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.34390430034048897
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       355,
+       421
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.46643932597265225
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       421,
+       497
+      ],
+      "pedidas": 106,
+      "pontuacao": -0.4026764360605223
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       497,
+       564
+      ],
+      "pedidas": 75,
+      "pontuacao": -0.7006917973195458
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       564,
+       572
+      ],
+      "pedidas": 8,
+      "pontuacao": -0.37820596599392936
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 223,
+     "b": 238,
+     "tempo": [
+      96.4,
+      100.88
+     ],
+     "id": "q3803838:frase_apagada:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.6434746246405331
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 166,
+     "b": 186,
+     "tempo": [
+      74.14,
+      80.02
+     ],
+     "id": "q3803838:frase_apagada:1",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.5707928386678552
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 143,
+     "b": 164,
+     "tempo": [
+      65.6,
+      72.58
+     ],
+     "id": "q3803838:frase_apagada:2",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.6570128833710396
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 166,
+     "b": 166,
+     "doadora": "q3805557",
+     "tempo": [
+      74.14,
+      74.14
+     ],
+     "id": "q3803838:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.4141751198557557
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 452,
+     "b": 452,
+     "doadora": "q3804943",
+     "tempo": [
+      192.19,
+      192.49
+     ],
+     "id": "q3803838:frase_inserida:4",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.4076616741383292
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 450,
+     "b": 450,
+     "doadora": "q3804944",
+     "tempo": [
+      191.59,
+      191.73
+     ],
+     "id": "q3803838:frase_inserida:5",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.4875586458272703
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 532,
+     "b": 534,
+     "tempo": [
+      228.16,
+      228.88
+     ],
+     "id": "q3803838:nome_trocado:6",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -0.789172390083887
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804289",
+   "sessao": "574592",
+   "duracao_s": 245.0,
+   "palavras_registro": 421,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 445.56488199999876,
+    "transcricao": 2022.4214740000025
+   },
+   "intacto": {
+    "palavras_por_janela": 78,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       16
+      ],
+      "pedidas": 78,
+      "pontuacao": -0.7083460516297335
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       16,
+       56
+      ],
+      "pedidas": 78,
+      "pontuacao": -0.727669545180799
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       56,
+       116
+      ],
+      "pedidas": 78,
+      "pontuacao": -1.1102492080230624
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       116,
+       166
+      ],
+      "pedidas": 78,
+      "pontuacao": -1.210245302856997
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       166,
+       216
+      ],
+      "pedidas": 78,
+      "pontuacao": -0.9224715389229075
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       216,
+       252
+      ],
+      "pedidas": 78,
+      "pontuacao": -1.013667736286194
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       252,
+       302
+      ],
+      "pedidas": 78,
+      "pontuacao": -0.42708112591168046
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       302,
+       355
+      ],
+      "pedidas": 78,
+      "pontuacao": -0.9124492086673418
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       355,
+       367
+      ],
+      "pedidas": 66,
+      "pontuacao": -1.2114627064727894
+     }
+    ],
+    "palavras_nao_consumidas": 54,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 279,
+     "b": 313,
+     "tempo": [
+      196.01,
+      216.53
+     ],
+     "id": "q3804289:frase_apagada:0",
+     "janelas_editadas": [
+      6,
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -2.7698973039848678
+      },
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -4.220129075139554
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 223,
+     "b": 223,
+     "doadora": "q3800241",
+     "tempo": [
+      155.22,
+      155.22
+     ],
+     "id": "q3804289:frase_inserida:1",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -2.339641909513774
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 108,
+     "b": 108,
+     "doadora": "q3801441",
+     "tempo": [
+      84.87,
+      84.87
+     ],
+     "id": "q3804289:frase_inserida:2",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -2.309600756085645
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -2.3956509224215017
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 128,
+     "b": 128,
+     "doadora": "q3804867",
+     "tempo": [
+      95.86,
+      95.86
+     ],
+     "id": "q3804289:frase_inserida:3",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.7778025418015835
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804290",
+   "sessao": "574592",
+   "duracao_s": 245.0,
+   "palavras_registro": 365,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 387.1129940000028,
+    "transcricao": 2103.4315309999947
+   },
+   "intacto": {
+    "palavras_por_janela": 68,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       11
+      ],
+      "pedidas": 68,
+      "pontuacao": -1.356032178825308
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       11,
+       55
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.7772360382273363
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       55,
+       100
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.44045255746739265
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       100,
+       157
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.7859410937268831
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       157,
+       211
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.6320422945109364
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       211,
+       260
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.5014682738799124
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       260,
+       322
+      ],
+      "pedidas": 68,
+      "pontuacao": -0.62876527312715
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       322,
+       365
+      ],
+      "pedidas": 43,
+      "pontuacao": -0.542314885934993
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       365,
+       365
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 126,
+     "b": 146,
+     "tempo": [
+      104.6,
+      114.42
+     ],
+     "id": "q3804290:frase_apagada:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.3584760656802708
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 126,
+     "b": 126,
+     "doadora": "q3800241",
+     "tempo": [
+      104.6,
+      104.6
+     ],
+     "id": "q3804290:frase_inserida:1",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.2692607022420268
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 336,
+     "b": 336,
+     "doadora": "q3803838",
+     "tempo": [
+      217.5,
+      218.24
+     ],
+     "id": "q3804290:frase_inserida:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -2.2324217307916614
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 186,
+     "b": 186,
+     "doadora": "q3803835",
+     "tempo": [
+      134.18,
+      134.18
+     ],
+     "id": "q3804290:frase_inserida:3",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.6864885616012217
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804292",
+   "sessao": "574592",
+   "duracao_s": 245.0,
+   "palavras_registro": 667,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 358.2991469999979,
+    "transcricao": 2712.002883000001
+   },
+   "intacto": {
+    "palavras_por_janela": 123,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       122
+      ],
+      "pedidas": 123,
+      "pontuacao": -3.6679984026506616
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       122,
+       238
+      ],
+      "pedidas": 123,
+      "pontuacao": -3.5266947360264234
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       238,
+       358
+      ],
+      "pedidas": 123,
+      "pontuacao": -3.7831161487342353
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       358,
+       465
+      ],
+      "pedidas": 123,
+      "pontuacao": -3.499260109424993
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       465,
+       538
+      ],
+      "pedidas": 123,
+      "pontuacao": -4.132064874825008
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       538,
+       659
+      ],
+      "pedidas": 123,
+      "pontuacao": -3.537239886730849
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       659,
+       667
+      ],
+      "pedidas": 8,
+      "pontuacao": -5.41633977864048
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       667,
+       667
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       667,
+       667
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 1
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 280,
+     "b": 305,
+     "tempo": [
+      164.06,
+      174.81
+     ],
+     "id": "q3804292:frase_apagada:0",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.547755615932215
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 305,
+     "b": 331,
+     "tempo": [
+      175.79,
+      186.87
+     ],
+     "id": "q3804292:frase_apagada:1",
+     "janelas_editadas": [
+      5,
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.547755615932215
+      },
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -4.341742914997731
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 194,
+     "b": 220,
+     "tempo": [
+      127.36,
+      137.22
+     ],
+     "id": "q3804292:frase_apagada:2",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -4.132064874825008
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 431,
+     "b": 431,
+     "doadora": "q3802995",
+     "tempo": [
+      237.25,
+      237.25
+     ],
+     "id": "q3804292:frase_inserida:3",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.6425552226346096
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 220,
+     "b": 220,
+     "doadora": "q3800227",
+     "tempo": [
+      137.22,
+      137.62
+     ],
+     "id": "q3804292:frase_inserida:4",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -3.740245090558621
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 280,
+     "b": 280,
+     "doadora": "q3801441",
+     "tempo": [
+      164.06,
+      164.06
+     ],
+     "id": "q3804292:frase_inserida:5",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -3.91373970809444
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    }
+   ]
+  },
+  {
+   "quarto": "q3804293",
+   "sessao": "574592",
+   "duracao_s": 245.0,
+   "palavras_registro": 276,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 369.03485499999806,
+    "transcricao": 2464.600053000002
+   },
+   "intacto": {
+    "palavras_por_janela": 51,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       51
+      ],
+      "pedidas": 51,
+      "pontuacao": -4.043497505947273
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       51,
+       102
+      ],
+      "pedidas": 51,
+      "pontuacao": -4.292967562747371
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       102,
+       114
+      ],
+      "pedidas": 51,
+      "pontuacao": -3.723009153360699
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       114,
+       165
+      ],
+      "pedidas": 51,
+      "pontuacao": -3.587856263852117
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       165,
+       216
+      ],
+      "pedidas": 51,
+      "pontuacao": -3.9746737079246177
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       216,
+       267
+      ],
+      "pedidas": 51,
+      "pontuacao": -3.648711803583857
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       267,
+       275
+      ],
+      "pedidas": 9,
+      "pontuacao": -2.530667522751879
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       275,
+       276
+      ],
+      "pedidas": 1,
+      "pontuacao": -12.859903526889847
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       276,
+       276
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 92,
+     "b": 127,
+     "tempo": [
+      156.19,
+      169.95
+     ],
+     "id": "q3804293:frase_apagada:0",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.726977220833371
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 127,
+     "b": 127,
+     "doadora": "q3801367",
+     "tempo": [
+      169.95,
+      170.67
+     ],
+     "id": "q3804293:frase_inserida:1",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -4.336390468493043
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 92,
+     "b": 92,
+     "doadora": "q3800227",
+     "tempo": [
+      154.9,
+      156.19
+     ],
+     "id": "q3804293:frase_inserida:2",
+     "janelas_editadas": [
+      1,
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -4.595654630424857
+      },
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -3.9309101056434534
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 174,
+     "b": 174,
+     "doadora": "q3804953",
+     "tempo": [
+      194.77,
+      195.71
+     ],
+     "id": "q3804293:frase_inserida:3",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.807064214556291
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    }
+   ]
+  },
+  {
+   "quarto": "q3804867",
+   "sessao": "575392",
+   "duracao_s": 245.0,
+   "palavras_registro": 428,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 332.36289699999907,
+    "transcricao": 2308.341515999993
+   },
+   "intacto": {
+    "palavras_por_janela": 79,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       77
+      ],
+      "pedidas": 79,
+      "pontuacao": -3.7457846034396236
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       77,
+       144
+      ],
+      "pedidas": 79,
+      "pontuacao": -4.194350682349571
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       144,
+       221
+      ],
+      "pedidas": 79,
+      "pontuacao": -3.560630856866487
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       221,
+       295
+      ],
+      "pedidas": 79,
+      "pontuacao": -3.4538000318453483
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       295,
+       367
+      ],
+      "pedidas": 79,
+      "pontuacao": -3.9172423161610763
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       367,
+       424
+      ],
+      "pedidas": 61,
+      "pontuacao": -3.3278276658105703
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       424,
+       428
+      ],
+      "pedidas": 4,
+      "pontuacao": -3.146061824297997
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       428,
+       428
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       428,
+       428
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 1
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 336,
+     "b": 365,
+     "tempo": [
+      200.35,
+      210.49
+     ],
+     "id": "q3804867:frase_apagada:0",
+     "janelas_editadas": [
+      6,
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -3.146061824297997
+      },
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 152,
+     "b": 167,
+     "tempo": [
+      110.19,
+      117.33
+     ],
+     "id": "q3804867:frase_apagada:1",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.4871217778312262
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 365,
+     "b": 381,
+     "tempo": [
+      210.99,
+      217.57
+     ],
+     "id": "q3804867:frase_apagada:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 119,
+     "b": 119,
+     "doadora": "q3803838",
+     "tempo": [
+      90.67,
+      90.87
+     ],
+     "id": "q3804867:frase_inserida:3",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -4.237431714442858
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 229,
+     "b": 229,
+     "doadora": "q3805739",
+     "tempo": [
+      148.5,
+      148.94
+     ],
+     "id": "q3804867:frase_inserida:4",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.3534841402475455
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 391,
+     "b": 391,
+     "doadora": "q3805739",
+     "tempo": [
+      222.73,
+      222.73
+     ],
+     "id": "q3804867:frase_inserida:5",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.489945330406829
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    }
+   ]
+  },
+  {
+   "quarto": "q3804878",
+   "sessao": "575392",
+   "duracao_s": 245.0,
+   "palavras_registro": 623,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 412.69861899999523,
+    "transcricao": 2939.8657049999965
+   },
+   "intacto": {
+    "palavras_por_janela": 115,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       75
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.4518905806039692
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       75,
+       165
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.3487979099495421
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       165,
+       239
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.3069979507799634
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       239,
+       324
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.3964890529389298
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       324,
+       404
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.5320586497288211
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       404,
+       469
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.3949910436566319
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       469,
+       541
+      ],
+      "pedidas": 115,
+      "pontuacao": -0.28661920234525146
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       541,
+       623
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.37580807173199593
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       623,
+       623
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 137,
+     "b": 168,
+     "tempo": [
+      49.72,
+      61.22
+     ],
+     "id": "q3804878:frase_apagada:0",
+     "janelas_editadas": [
+      1,
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.4746513229381317
+      },
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.6715866971032878
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 547,
+     "b": 547,
+     "doadora": "q3804949",
+     "tempo": [
+      211.51,
+      211.53
+     ],
+     "id": "q3804878:frase_inserida:1",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.4435327539132425
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 137,
+     "b": 137,
+     "doadora": "q3804290",
+     "tempo": [
+      49.72,
+      49.72
+     ],
+     "id": "q3804878:frase_inserida:2",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.3681948407289086
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 168,
+     "b": 168,
+     "doadora": "q3804943",
+     "tempo": [
+      61.22,
+      61.36
+     ],
+     "id": "q3804878:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.2943682347647354
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804881",
+   "sessao": "575392",
+   "duracao_s": 245.0,
+   "palavras_registro": 471,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 438.9363130000056,
+    "transcricao": 2541.486057999995
+   },
+   "intacto": {
+    "palavras_por_janela": 87,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       15
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.7447613992040741
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       15,
+       81
+      ],
+      "pedidas": 87,
+      "pontuacao": -1.027628950659111
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       81,
+       159
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.48383295124181086
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       159,
+       218
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.42650791368109964
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       218,
+       286
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.38806262761980137
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       286,
+       337
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.5984586509399276
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       337,
+       398
+      ],
+      "pedidas": 87,
+      "pontuacao": -0.5081508031971658
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       398,
+       459
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.507175298165778
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       459,
+       471
+      ],
+      "pedidas": 12,
+      "pontuacao": -1.3884758752409156
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 179,
+     "b": 206,
+     "tempo": [
+      99.24,
+      112.65
+     ],
+     "id": "q3804881:frase_apagada:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.9940617890828698
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 233,
+     "b": 233,
+     "doadora": "q3802995",
+     "tempo": [
+      125.71,
+      126.29
+     ],
+     "id": "q3804881:frase_inserida:1",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.5903491905678286
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 339,
+     "b": 339,
+     "doadora": "q3802998",
+     "tempo": [
+      181.07,
+      181.25
+     ],
+     "id": "q3804881:frase_inserida:2",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.2281008116909389
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 92,
+     "b": 92,
+     "doadora": "q3803835",
+     "tempo": [
+      63.68,
+      64.88
+     ],
+     "id": "q3804881:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.5951752200536777
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804886",
+   "sessao": "575392",
+   "duracao_s": 245.0,
+   "palavras_registro": 164,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 326.004237000001,
+    "transcricao": 1153.5122829999964
+   },
+   "intacto": {
+    "palavras_por_janela": 31,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       31
+      ],
+      "pedidas": 31,
+      "pontuacao": -3.2359419326445886
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       31,
+       62
+      ],
+      "pedidas": 31,
+      "pontuacao": -4.27366424591877
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       62,
+       93
+      ],
+      "pedidas": 31,
+      "pontuacao": -4.190221284246803
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       93,
+       118
+      ],
+      "pedidas": 31,
+      "pontuacao": -2.6873841393781124
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       118,
+       144
+      ],
+      "pedidas": 31,
+      "pontuacao": -4.755557906250456
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       144,
+       153
+      ],
+      "pedidas": 20,
+      "pontuacao": -3.94707258442384
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       153,
+       164
+      ],
+      "pedidas": 11,
+      "pontuacao": -3.222582664437772
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       164,
+       164
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       164,
+       164
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 1
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 80,
+     "b": 80,
+     "doadora": "q3802998",
+     "tempo": [
+      107.08,
+      133.24
+     ],
+     "id": "q3804886:frase_inserida:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -3.887576263802157
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 32,
+     "b": 32,
+     "doadora": "q3804290",
+     "tempo": [
+      58.26,
+      58.58
+     ],
+     "id": "q3804886:frase_inserida:1",
+     "janelas_editadas": [
+      0,
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 0,
+       "borda": true,
+       "pontuacao": -3.3806762323919632
+      },
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -4.510756717239865
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    }
+   ]
+  },
+  {
+   "quarto": "q3804943",
+   "sessao": "574665",
+   "duracao_s": 245.0,
+   "palavras_registro": 552,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 393.63408999999956,
+    "transcricao": 2311.939913000002
+   },
+   "intacto": {
+    "palavras_por_janela": 102,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       63
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.5207203508548875
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       63,
+       120
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.32307116461090835
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       120,
+       188
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.631678421043068
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       188,
+       257
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.2494071055913672
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       257,
+       331
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.2918792915067936
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       331,
+       406
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.5670938729504913
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       406,
+       486
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.7776767308365544
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       486,
+       552
+      ],
+      "pedidas": 66,
+      "pontuacao": -0.8893442038537827
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       552,
+       552
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 452,
+     "b": 467,
+     "tempo": [
+      199.41,
+      204.79
+     ],
+     "id": "q3804943:frase_apagada:0",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": -1.0760243933107292
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 184,
+     "b": 203,
+     "tempo": [
+      87.63,
+      96.69
+     ],
+     "id": "q3804943:frase_apagada:1",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.0253791740808327
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.3881746657708271
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 90,
+     "b": 107,
+     "tempo": [
+      45.47,
+      53.47
+     ],
+     "id": "q3804943:frase_apagada:2",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -0.6838864342166537
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 486,
+     "b": 486,
+     "doadora": "q3800227",
+     "tempo": [
+      209.57,
+      209.59
+     ],
+     "id": "q3804943:frase_inserida:3",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.9818748772600032
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 90,
+     "b": 90,
+     "doadora": "q3804290",
+     "tempo": [
+      45.07,
+      45.47
+     ],
+     "id": "q3804943:frase_inserida:4",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.771558396135569
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 382,
+     "b": 382,
+     "doadora": "q3804292",
+     "tempo": [
+      169.95,
+      170.01
+     ],
+     "id": "q3804943:frase_inserida:5",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -1.2467143797574647
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804944",
+   "sessao": "574665",
+   "duracao_s": 245.0,
+   "palavras_registro": 416,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 451.0138450000013,
+    "transcricao": 1812.5779850000035
+   },
+   "intacto": {
+    "palavras_por_janela": 77,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       23
+      ],
+      "pedidas": 77,
+      "pontuacao": -1.8234523096799973
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       23,
+       53
+      ],
+      "pedidas": 77,
+      "pontuacao": -1.9634102109254052
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       53,
+       102
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.3409023825329581
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       102,
+       149
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.3019691103170572
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       149,
+       195
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.4076904145744031
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       195,
+       242
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.4598773220909521
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       242,
+       292
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.19117858335892246
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       292,
+       340
+      ],
+      "pedidas": 77,
+      "pontuacao": -0.29348129284026386
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       340,
+       344
+      ],
+      "pedidas": 76,
+      "pontuacao": -2.044192579485085
+     }
+    ],
+    "palavras_nao_consumidas": 72,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 304,
+     "b": 322,
+     "tempo": [
+      217.29,
+      228.25
+     ],
+     "id": "q3804944:frase_apagada:0",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -0.6835880208069615
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 283,
+     "b": 304,
+     "tempo": [
+      206.01,
+      217.29
+     ],
+     "id": "q3804944:frase_apagada:1",
+     "janelas_editadas": [
+      6,
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": null
+      },
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 322,
+     "b": 339,
+     "tempo": [
+      228.79,
+      238.99
+     ],
+     "id": "q3804944:frase_apagada:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -2.5479549669089177
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 322,
+     "b": 322,
+     "doadora": "q3800241",
+     "tempo": [
+      228.25,
+      228.79
+     ],
+     "id": "q3804944:frase_inserida:3",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.5755884115734087
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 102,
+     "b": 102,
+     "doadora": "q3804867",
+     "tempo": [
+      89.49,
+      90.23
+     ],
+     "id": "q3804944:frase_inserida:4",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.337302204978551
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 187,
+     "b": 187,
+     "doadora": "q3803838",
+     "tempo": [
+      144.04,
+      144.78
+     ],
+     "id": "q3804944:frase_inserida:5",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.419907311750608
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804949",
+   "sessao": "574665",
+   "duracao_s": 245.0,
+   "palavras_registro": 411,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 433.6567700000014,
+    "transcricao": 1867.801539
+   },
+   "intacto": {
+    "palavras_por_janela": 76,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       41
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.4318617293822078
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       41,
+       90
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.5446013263511852
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       90,
+       134
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.8158448237489573
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       134,
+       181
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.7203175506594766
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       181,
+       223
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.9704778653784157
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       223,
+       264
+      ],
+      "pedidas": 76,
+      "pontuacao": -1.2424689297128824
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       264,
+       302
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.904675667260957
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       302,
+       375
+      ],
+      "pedidas": 76,
+      "pontuacao": -0.5941218321880396
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       375,
+       390
+      ],
+      "pedidas": 36,
+      "pontuacao": -0.898098021016262
+     }
+    ],
+    "palavras_nao_consumidas": 21,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 145,
+     "b": 161,
+     "tempo": [
+      98.76,
+      106.2
+     ],
+     "id": "q3804949:frase_apagada:0",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.9754063798011559
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 201,
+     "b": 223,
+     "tempo": [
+      133.55,
+      149.45
+     ],
+     "id": "q3804949:frase_apagada:1",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -2.5923608467610193
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 353,
+     "b": 353,
+     "doadora": "q3800241",
+     "tempo": [
+      231.14,
+      231.5
+     ],
+     "id": "q3804949:frase_inserida:2",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.5102971065318904
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 133,
+     "b": 133,
+     "doadora": "q3804290",
+     "tempo": [
+      88.67,
+      88.91
+     ],
+     "id": "q3804949:frase_inserida:3",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.7986765610928647
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.4755321154647392
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 248,
+     "b": 248,
+     "doadora": "q3801434",
+     "tempo": [
+      168.76,
+      168.98
+     ],
+     "id": "q3804949:frase_inserida:4",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -2.2704296113849325
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3804953",
+   "sessao": "574665",
+   "duracao_s": 245.0,
+   "palavras_registro": 461,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 380.29635899999994,
+    "transcricao": 2439.280316000004
+   },
+   "intacto": {
+    "palavras_por_janela": 85,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       51
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.765771893882539
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       51,
+       103
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.9804165505124137
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       103,
+       161
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.7355023476693396
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       161,
+       220
+      ],
+      "pedidas": 85,
+      "pontuacao": -1.1170419178934254
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       220,
+       288
+      ],
+      "pedidas": 85,
+      "pontuacao": -1.064784713008767
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       288,
+       355
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.7430277168822418
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       355,
+       410
+      ],
+      "pedidas": 85,
+      "pontuacao": -0.6685494063465214
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       410,
+       461
+      ],
+      "pedidas": 51,
+      "pontuacao": -0.7695795330840312
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       461,
+       461
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 134,
+     "b": 160,
+     "tempo": [
+      76.31,
+      88.71
+     ],
+     "id": "q3804953:frase_apagada:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -2.75844041499088
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_apagada",
+     "a": 160,
+     "b": 176,
+     "tempo": [
+      89.79,
+      94.95
+     ],
+     "id": "q3804953:frase_apagada:1",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.9827232782557005
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.36250790301873
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 335,
+     "b": 335,
+     "doadora": "q3804292",
+     "tempo": [
+      173.76,
+      173.76
+     ],
+     "id": "q3804953:frase_inserida:2",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -1.5496243395770835
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 160,
+     "b": 160,
+     "doadora": "q3803828",
+     "tempo": [
+      88.71,
+      89.79
+     ],
+     "id": "q3804953:frase_inserida:3",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -0.852033330246684
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -1.8268067845938616
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 213,
+     "b": 213,
+     "doadora": "q3805733",
+     "tempo": [
+      116.45,
+      116.45
+     ],
+     "id": "q3804953:frase_inserida:4",
+     "janelas_editadas": [
+      3,
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -2.1923232339039878
+      },
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.5112508073258075
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3805547",
+   "sessao": "586335",
+   "duracao_s": 245.0,
+   "palavras_registro": 266,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 371.4263990000036,
+    "transcricao": 1338.6080959999963
+   },
+   "intacto": {
+    "palavras_por_janela": 49,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       49
+      ],
+      "pedidas": 49,
+      "pontuacao": -3.2771274827736
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       49,
+       93
+      ],
+      "pedidas": 49,
+      "pontuacao": -3.9241652630980357
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       93,
+       137
+      ],
+      "pedidas": 49,
+      "pontuacao": -4.387592691303995
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       137,
+       180
+      ],
+      "pedidas": 49,
+      "pontuacao": -3.9794344959518995
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       180,
+       229
+      ],
+      "pedidas": 49,
+      "pontuacao": -4.175390961187702
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       229,
+       253
+      ],
+      "pedidas": 37,
+      "pontuacao": -4.484745024417888
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       253,
+       258
+      ],
+      "pedidas": 13,
+      "pontuacao": -3.1060245613387902
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       258,
+       266
+      ],
+      "pedidas": 8,
+      "pontuacao": -1.6802918278922612
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       266,
+       266
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 189,
+     "b": 211,
+     "tempo": [
+      197.35,
+      205.63
+     ],
+     "id": "q3805547:frase_apagada:0",
+     "janelas_editadas": [
+      6
+     ],
+     "pontuacoes": [
+      {
+       "k": 6,
+       "borda": false,
+       "pontuacao": null
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 160,
+     "b": 160,
+     "doadora": "q3804292",
+     "tempo": [
+      181.91,
+      182.23
+     ],
+     "id": "q3805547:frase_inserida:1",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.7124952382952685
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 178,
+     "b": 178,
+     "doadora": "q3804886",
+     "tempo": [
+      190.85,
+      191.61
+     ],
+     "id": "q3805547:frase_inserida:2",
+     "janelas_editadas": [
+      3,
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -3.964200053759998
+      },
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -4.521390400973976
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 211,
+     "b": 211,
+     "doadora": "q3801435",
+     "tempo": [
+      205.63,
+      206.31
+     ],
+     "id": "q3805547:frase_inserida:3",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -4.507646622036964
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3805551",
+   "sessao": "586335",
+   "duracao_s": 245.0,
+   "palavras_registro": 208,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 278.4300119999971,
+    "transcricao": 1761.5667399999948
+   },
+   "intacto": {
+    "palavras_por_janela": 39,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       39
+      ],
+      "pedidas": 39,
+      "pontuacao": -1.615734590478836
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       39,
+       70
+      ],
+      "pedidas": 39,
+      "pontuacao": -3.44384869336604
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       70,
+       108
+      ],
+      "pedidas": 39,
+      "pontuacao": -4.186758921949511
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       108,
+       147
+      ],
+      "pedidas": 39,
+      "pontuacao": -4.793531288397608
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       147,
+       186
+      ],
+      "pedidas": 39,
+      "pontuacao": -3.490022901032643
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       186,
+       208
+      ],
+      "pedidas": 22,
+      "pontuacao": -4.192225848826923
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       208,
+       208
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       208,
+       208
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       208,
+       208
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 2
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 181,
+     "b": 181,
+     "doadora": "q3804878",
+     "tempo": [
+      72.82,
+      82.57
+     ],
+     "id": "q3805551:frase_inserida:0",
+     "janelas_editadas": [
+      4,
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -5.10991488638611
+      },
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -3.6334761527158803
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 102,
+     "b": 102,
+     "doadora": "q3800227",
+     "tempo": [
+      37.48,
+      37.78
+     ],
+     "id": "q3805551:frase_inserida:1",
+     "janelas_editadas": [
+      2,
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -4.170441036295065
+      },
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -4.454293964994813
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 179,
+     "b": 179,
+     "doadora": "q3801434",
+     "tempo": [
+      72.16,
+      72.3
+     ],
+     "id": "q3805551:frase_inserida:2",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -4.500644182788603
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 97,
+     "b": 99,
+     "tempo": [
+      34.6,
+      36.2
+     ],
+     "id": "q3805551:nome_trocado:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -4.216031762683832
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    }
+   ]
+  },
+  {
+   "quarto": "q3805556",
+   "sessao": "586335",
+   "duracao_s": 245.0,
+   "palavras_registro": 397,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 390.1293489999953,
+    "transcricao": 1976.611923000004
+   },
+   "intacto": {
+    "palavras_por_janela": 73,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       58
+      ],
+      "pedidas": 73,
+      "pontuacao": -1.1726685955461122
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       58,
+       97
+      ],
+      "pedidas": 73,
+      "pontuacao": -1.402266498638073
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       97,
+       143
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.9457692439777652
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       143,
+       199
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.5820231034663507
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       199,
+       257
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.40221237658866765
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       257,
+       308
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.5710567118177051
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       308,
+       358
+      ],
+      "pedidas": 73,
+      "pontuacao": -0.6215726221406309
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       358,
+       397
+      ],
+      "pedidas": 39,
+      "pontuacao": -0.5068066629259185
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       397,
+       397
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 215,
+     "b": 215,
+     "doadora": "q3804867",
+     "tempo": [
+      129.2,
+      129.9
+     ],
+     "id": "q3805556:frase_inserida:0",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.752138324035638
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 222,
+     "b": 222,
+     "doadora": "q3804943",
+     "tempo": [
+      133.42,
+      134.4
+     ],
+     "id": "q3805556:frase_inserida:1",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.2952710892108426
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3805557",
+   "sessao": "586335",
+   "duracao_s": 245.0,
+   "palavras_registro": 442,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 426.16265899999416,
+    "transcricao": 2056.059036000006
+   },
+   "intacto": {
+    "palavras_por_janela": 82,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       64
+      ],
+      "pedidas": 82,
+      "pontuacao": -1.1597266270176478
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       64,
+       121
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.41360744816675
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       121,
+       175
+      ],
+      "pedidas": 82,
+      "pontuacao": -1.1978030133687896
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       175,
+       227
+      ],
+      "pedidas": 82,
+      "pontuacao": -1.2145361450425092
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       227,
+       272
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.771703436751415
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       272,
+       324
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.6494701749810635
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       324,
+       383
+      ],
+      "pedidas": 82,
+      "pontuacao": -0.5641928558222716
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       383,
+       433
+      ],
+      "pedidas": 59,
+      "pontuacao": -0.7989165099279074
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       433,
+       437
+      ],
+      "pedidas": 9,
+      "pontuacao": -2.451415432298123
+     }
+    ],
+    "palavras_nao_consumidas": 5,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 108,
+     "b": 108,
+     "doadora": "q3803838",
+     "tempo": [
+      51.36,
+      52.43
+     ],
+     "id": "q3805557:frase_inserida:0",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.5791462481728216
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 79,
+     "b": 79,
+     "doadora": "q3801441",
+     "tempo": [
+      35.94,
+      36.14
+     ],
+     "id": "q3805557:frase_inserida:1",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.8067970842634848
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 295,
+     "b": 295,
+     "doadora": "q3800241",
+     "tempo": [
+      164.77,
+      165.3
+     ],
+     "id": "q3805557:frase_inserida:2",
+     "janelas_editadas": [
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -1.6900843604489904
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3805730",
+   "sessao": "552089",
+   "duracao_s": 245.0,
+   "palavras_registro": 335,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 287.4487389999995,
+    "transcricao": 1359.5908159999963
+   },
+   "intacto": {
+    "palavras_por_janela": 62,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       62
+      ],
+      "pedidas": 62,
+      "pontuacao": -3.528509363123642
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       62,
+       114
+      ],
+      "pedidas": 62,
+      "pontuacao": -3.1398630777629055
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       114,
+       176
+      ],
+      "pedidas": 62,
+      "pontuacao": -4.239147197266804
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       176,
+       238
+      ],
+      "pedidas": 62,
+      "pontuacao": -3.970583928730951
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       238,
+       296
+      ],
+      "pedidas": 62,
+      "pontuacao": -3.5284680141974283
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       296,
+       335
+      ],
+      "pedidas": 39,
+      "pontuacao": -4.284652232357388
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       335,
+       335
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       335,
+       335
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       335,
+       335
+      ],
+      "pedidas": 0,
+      "pontuacao": null
+     }
+    ],
+    "palavras_nao_consumidas": 0,
+    "janelas_internas_sem_palavra": 2
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_inserida",
+     "a": 314,
+     "b": 314,
+     "doadora": "q3803835",
+     "tempo": [
+      229.83,
+      230.15
+     ],
+     "id": "q3805730:frase_inserida:0",
+     "janelas_editadas": [
+      4,
+      5
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -3.800691333717188
+      },
+      {
+       "k": 5,
+       "borda": false,
+       "pontuacao": -4.11705390596268
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 160,
+     "b": 160,
+     "doadora": "q3802998",
+     "tempo": [
+      144.44,
+      144.72
+     ],
+     "id": "q3805730:frase_inserida:1",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -4.5184109216928166
+      }
+     ],
+     "janelas_internas_sem_palavra": 1
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 52,
+     "b": 52,
+     "doadora": "q3800241",
+     "tempo": [
+      93.34,
+      93.36
+     ],
+     "id": "q3805730:frase_inserida:2",
+     "janelas_editadas": [
+      0,
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 0,
+       "borda": true,
+       "pontuacao": -3.6812184653731235
+      },
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -3.907517618486975
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 79,
+     "b": 81,
+     "tempo": [
+      109.68,
+      110.42
+     ],
+     "id": "q3805730:nome_trocado:3",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -3.046671356604383
+      }
+     ],
+     "janelas_internas_sem_palavra": 2
+    }
+   ]
+  },
+  {
+   "quarto": "q3805733",
+   "sessao": "552089",
+   "duracao_s": 245.0,
+   "palavras_registro": 554,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 444.39674299999024,
+    "transcricao": 2135.7037220000057
+   },
+   "intacto": {
+    "palavras_por_janela": 102,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       61
+      ],
+      "pedidas": 102,
+      "pontuacao": -1.0422041623085088
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       61,
+       131
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.47824726510765336
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       131,
+       198
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.8640286859128243
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       198,
+       254
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.1957396464044357
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       254,
+       321
+      ],
+      "pedidas": 102,
+      "pontuacao": -1.0830091620550437
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       321,
+       388
+      ],
+      "pedidas": 102,
+      "pontuacao": -1.1260330357111932
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       388,
+       451
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.8380895354300217
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       451,
+       532
+      ],
+      "pedidas": 102,
+      "pontuacao": -0.826312244484851
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       532,
+       536
+      ],
+      "pedidas": 22,
+      "pontuacao": -1.642487045185846
+     }
+    ],
+    "palavras_nao_consumidas": 18,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 156,
+     "b": 171,
+     "tempo": [
+      70.38,
+      76.6
+     ],
+     "id": "q3805733:frase_apagada:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.1059088617535358
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 474,
+     "b": 474,
+     "doadora": "q3804867",
+     "tempo": [
+      218.34,
+      218.34
+     ],
+     "id": "q3805733:frase_inserida:1",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.754510694072327
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 287,
+     "b": 287,
+     "doadora": "q3802995",
+     "tempo": [
+      134.36,
+      134.48
+     ],
+     "id": "q3805733:frase_inserida:2",
+     "janelas_editadas": [
+      4
+     ],
+     "pontuacoes": [
+      {
+       "k": 4,
+       "borda": false,
+       "pontuacao": -1.7177002276494597
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 493,
+     "b": 493,
+     "doadora": "q3801434",
+     "tempo": [
+      224.55,
+      224.55
+     ],
+     "id": "q3805733:frase_inserida:3",
+     "janelas_editadas": [
+      7
+     ],
+     "pontuacoes": [
+      {
+       "k": 7,
+       "borda": false,
+       "pontuacao": -1.6538051287700046
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 85,
+     "b": 87,
+     "tempo": [
+      39.46,
+      40.28
+     ],
+     "id": "q3805733:nome_trocado:4",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -0.8293681093446509
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 89,
+     "b": 91,
+     "tempo": [
+      42.08,
+      42.84
+     ],
+     "id": "q3805733:nome_trocado:5",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -0.8126002348422643
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "nome_trocado",
+     "a": 242,
+     "b": 244,
+     "tempo": [
+      114.68,
+      115.42
+     ],
+     "id": "q3805733:nome_trocado:6",
+     "janelas_editadas": [
+      3
+     ],
+     "pontuacoes": [
+      {
+       "k": 3,
+       "borda": false,
+       "pontuacao": -0.4769451973768403
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  },
+  {
+   "quarto": "q3805739",
+   "sessao": "552089",
+   "duracao_s": 245.0,
+   "palavras_registro": 599,
+   "backend": "faster_whisper",
+   "cpu_s": {
+    "alinhamento": 429.10604199999943,
+    "transcricao": 2166.7046439999976
+   },
+   "intacto": {
+    "palavras_por_janela": 111,
+    "janelas": [
+     {
+      "k": 0,
+      "t0": 0.0,
+      "t1": 30.0,
+      "borda": true,
+      "palavras": [
+       0,
+       90
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.6630007225472305
+     },
+     {
+      "k": 1,
+      "t0": 30.0,
+      "t1": 60.0,
+      "borda": false,
+      "palavras": [
+       90,
+       151
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.8689640322322628
+     },
+     {
+      "k": 2,
+      "t0": 60.0,
+      "t1": 90.0,
+      "borda": false,
+      "palavras": [
+       151,
+       219
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.5404890750957767
+     },
+     {
+      "k": 3,
+      "t0": 90.0,
+      "t1": 120.0,
+      "borda": false,
+      "palavras": [
+       219,
+       278
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.7049125739228073
+     },
+     {
+      "k": 4,
+      "t0": 120.0,
+      "t1": 150.0,
+      "borda": false,
+      "palavras": [
+       278,
+       367
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.712934454916658
+     },
+     {
+      "k": 5,
+      "t0": 150.0,
+      "t1": 180.0,
+      "borda": false,
+      "palavras": [
+       367,
+       420
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.4165727371785201
+     },
+     {
+      "k": 6,
+      "t0": 180.0,
+      "t1": 210.0,
+      "borda": false,
+      "palavras": [
+       420,
+       485
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.6379819796806034
+     },
+     {
+      "k": 7,
+      "t0": 210.0,
+      "t1": 240.0,
+      "borda": false,
+      "palavras": [
+       485,
+       554
+      ],
+      "pedidas": 111,
+      "pontuacao": -0.22074131523163112
+     },
+     {
+      "k": 8,
+      "t0": 240.0,
+      "t1": 245.0,
+      "borda": true,
+      "palavras": [
+       554,
+       563
+      ],
+      "pedidas": 45,
+      "pontuacao": -2.6288220615407543
+     }
+    ],
+    "palavras_nao_consumidas": 36,
+    "janelas_internas_sem_palavra": 0
+   },
+   "edicoes": [
+    {
+     "tipo": "frase_apagada",
+     "a": 171,
+     "b": 208,
+     "tempo": [
+      68.7,
+      84.56
+     ],
+     "id": "q3805739:frase_apagada:0",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -2.863595482700261
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 158,
+     "b": 158,
+     "doadora": "q3802971",
+     "tempo": [
+      61.66,
+      62.18
+     ],
+     "id": "q3805739:frase_inserida:1",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.5305645942020334
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 124,
+     "b": 124,
+     "doadora": "q3804949",
+     "tempo": [
+      49.98,
+      50.88
+     ],
+     "id": "q3805739:frase_inserida:2",
+     "janelas_editadas": [
+      1
+     ],
+     "pontuacoes": [
+      {
+       "k": 1,
+       "borda": false,
+       "pontuacao": -1.6239478863391268
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    },
+    {
+     "tipo": "frase_inserida",
+     "a": 171,
+     "b": 171,
+     "doadora": "q3801435",
+     "tempo": [
+      68.44,
+      68.7
+     ],
+     "id": "q3805739:frase_inserida:3",
+     "janelas_editadas": [
+      2
+     ],
+     "pontuacoes": [
+      {
+       "k": 2,
+       "borda": false,
+       "pontuacao": -1.8118878422727804
+      }
+     ],
+     "janelas_internas_sem_palavra": 0
+    }
+   ]
+  }
+ ]
+}

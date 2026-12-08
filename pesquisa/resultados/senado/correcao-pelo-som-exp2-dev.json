@@ -1,0 +1,62 @@
+{
+ "conjunto": "dev",
+ "quartos": 24,
+ "sessoes": 2,
+ "parametros": {
+  "zipf_comum": 3.0,
+  "min_consoantes": 3
+ },
+ "resultado": {
+  "puro": {
+   "palavras_referencia": 11694,
+   "substituicoes": 361,
+   "remocoes": 245,
+   "insercoes": 231,
+   "nomes_na_referencia": 29,
+   "nomes_acertados": 18,
+   "wer": 0.0716
+  },
+  "corrigido": {
+   "palavras_referencia": 11694,
+   "substituicoes": 357,
+   "remocoes": 245,
+   "insercoes": 231,
+   "nomes_na_referencia": 29,
+   "nomes_acertados": 21,
+   "wer": 0.0712
+  }
+ },
+ "delta_wer_ic95": [
+  -0.0005,
+  -0.0002
+ ],
+ "delta_nomes_ic95": [
+  2,
+  4
+ ],
+ "trocas": 3,
+ "trocas_confirmadas_na_referencia": 3,
+ "lista_trocas": [
+  {
+   "quarto": "q3556834",
+   "de": "Alain Hicke",
+   "para": "Alan Rick",
+   "fonte": "cadastro:alan-rick",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3556838",
+   "de": "Jorge Seife",
+   "para": "Jorge Seif",
+   "fonte": "cadastro:jorge-seif",
+   "na_referencia": true
+  },
+  {
+   "quarto": "q3672056",
+   "de": "Jax Wagner",
+   "para": "Jaques Wagner",
+   "fonte": "cadastro:jaques-wagner",
+   "na_referencia": true
+  }
+ ]
+}

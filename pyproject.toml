@@ -1,0 +1,52 @@
+[project]
+name = "legis"
+version = "0.1.0"
+description = "Coleta, confere e publica o que acontece nas casas legislativas brasileiras, com procedência em cada dado"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Marco Cunha" }]
+dependencies = [
+    "pydantic>=2.6",
+    "PyYAML>=6.0",
+    "requests>=2.31",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+# O núcleo roda sem os extras; os testes que dependem deles pulam com motivo
+# escrito (tests/_deps.py).
+ingestao = ["yt-dlp>=2024.1.0"]
+# Reconhecimento de fala. O tokenizer do Whisper vem do Hugging Face na
+# primeira vez.
+asr = ["faster-whisper>=1.0", "huggingface_hub>=0.20", "tokenizers>=0.15"]
+# Medição: WER, número por extenso e frequência de palavras em português.
+avaliacao = ["jiwer>=3.0", "num2words>=0.5", "wordfreq>=3.0"]
+diarizacao = ["pyannote.audio>=3.1", "torch>=2.1", "resemblyzer>=0.1.3", "scipy>=1.11"]
+pdf = ["pypdf>=4.0"]
+planilhas = ["openpyxl>=3.1"]
+verificacao = ["pandas>=2.0"]
+# Geração do dataset do benchmark (scripts/datasets/, Parquet) e huggingface_hub na versão exata com que ele foi
+# conferido.
+datasets = ["pyarrow>=14", "huggingface_hub==2.5.0"]
+# scipy: o agrupamento da diarização aberta (legis/diarizacao_aberta.py) roda nos testes sem o resto do extra.
+dev = ["pytest>=8.0", "scipy>=1.11"]
+
+[project.urls]
+Source = "https://github.com/marco-cunha-21/legis"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["legis", "legis.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q -m 'not rede'"
+markers = [
+    "rede: exige internet e as fontes no ar; fica fora da suíte padrão",
+    "robots_real: lê o robots.txt pela rede simulada do teste, em vez de valer como sem regras",
+]

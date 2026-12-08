@@ -1,0 +1,202 @@
+{
+ "quando": "2026-10-09T06:01:09+00:00",
+ "protocolo": "docs/protocolo-diarizacao-aberta.md, emenda 2",
+ "publicou": false,
+ "codificadores": {
+  "resemblyzer": {
+   "mediu": true,
+   "limiar_da_R1": 0.229172,
+   "taxa_erro_igual_R1": 0.1593,
+   "faixa_sem_erro_R1": null,
+   "R1_desenvolvimento": {
+    "pureza": {
+     "agrupamentos": 4,
+     "palavras_fora_da_maioria": 0,
+     "agrupamentos_impuros": [],
+     "agrupamentos_por_falante": {
+      "jefferson-nogueira-de-oliveira": 1,
+      "carlinhos-peixeira": 3
+     }
+    },
+    "placar": {
+     "janela": {
+      "certas": 666,
+      "tipo_1": 0,
+      "desconhecido": 104
+     },
+     "segmento": {
+      "certas": 673,
+      "tipo_1": 0,
+      "desconhecido": 99,
+      "fora_de_janela": 0
+     }
+    }
+   },
+   "R2": {
+    "P_pureza": {
+     "agrupamentos": 10,
+     "palavras_fora_da_maioria": 222,
+     "agrupamentos_impuros": [
+      {
+       "agrupamento": "VOZ_03",
+       "falantes": {
+        "jefferson-nogueira-de-oliveira": 617,
+        "jeferson-ferreira": 222
+       }
+      }
+     ],
+     "agrupamentos_por_falante": {
+      "elia-cruz-de-moraes": 1,
+      "valdunei-da-silva": 2,
+      "ademir-cunha-pessanha": 1,
+      "jefferson-nogueira-de-oliveira": 2,
+      "jeferson-ferreira": 2,
+      "cristiane-de-oliveira-raposo": 1,
+      "carlinhos-peixeira": 2
+     }
+    },
+    "S_e_G_placar_com_trava": {
+     "janela": {
+      "certas": 2116,
+      "tipo_1": 0,
+      "desconhecido": 1486
+     },
+     "segmento": {
+      "certas": 2045,
+      "tipo_1": 0,
+      "desconhecido": 1381,
+      "fora_de_janela": 0
+     }
+    },
+    "C_contrafactual_sem_trava": {
+     "janela": {
+      "certas": 2363,
+      "tipo_1": 726,
+      "desconhecido": 513
+     },
+     "segmento": {
+      "certas": 2267,
+      "tipo_1": 636,
+      "desconhecido": 522,
+      "fora_de_janela": 0
+     }
+    },
+    "contrafactual_com_trava": {
+     "janela": {
+      "certas": 2116,
+      "tipo_1": 0,
+      "desconhecido": 1486
+     },
+     "segmento": {
+      "certas": 2045,
+      "tipo_1": 0,
+      "desconhecido": 1380,
+      "fora_de_janela": 0
+     }
+    }
+   }
+  },
+  "wespeaker": {
+   "mediu": true,
+   "limiar_da_R1": 0.643213,
+   "taxa_erro_igual_R1": 0.0,
+   "faixa_sem_erro_R1": [
+    0.5310721738096474,
+    0.7553531585795884
+   ],
+   "R1_desenvolvimento": {
+    "pureza": {
+     "agrupamentos": 2,
+     "palavras_fora_da_maioria": 0,
+     "agrupamentos_impuros": [],
+     "agrupamentos_por_falante": {
+      "jefferson-nogueira-de-oliveira": 1,
+      "carlinhos-peixeira": 1
+     }
+    },
+    "placar": {
+     "janela": {
+      "certas": 677,
+      "tipo_1": 0,
+      "desconhecido": 93
+     },
+     "segmento": {
+      "certas": 685,
+      "tipo_1": 0,
+      "desconhecido": 87,
+      "fora_de_janela": 0
+     }
+    }
+   },
+   "R2": {
+    "P_pureza": {
+     "agrupamentos": 6,
+     "palavras_fora_da_maioria": 229,
+     "agrupamentos_impuros": [
+      {
+       "agrupamento": "VOZ_03",
+       "falantes": {
+        "jefferson-nogueira-de-oliveira": 625,
+        "jeferson-ferreira": 229
+       }
+      }
+     ],
+     "agrupamentos_por_falante": {
+      "elia-cruz-de-moraes": 1,
+      "valdunei-da-silva": 1,
+      "ademir-cunha-pessanha": 1,
+      "jefferson-nogueira-de-oliveira": 1,
+      "jeferson-ferreira": 1,
+      "cristiane-de-oliveira-raposo": 1,
+      "carlinhos-peixeira": 1
+     }
+    },
+    "S_e_G_placar_com_trava": {
+     "janela": {
+      "certas": 2116,
+      "tipo_1": 0,
+      "desconhecido": 1486
+     },
+     "segmento": {
+      "certas": 2057,
+      "tipo_1": 0,
+      "desconhecido": 1369,
+      "fora_de_janela": 0
+     }
+    },
+    "C_contrafactual_sem_trava": {
+     "janela": {
+      "certas": 2116,
+      "tipo_1": 0,
+      "desconhecido": 1486
+     },
+     "segmento": {
+      "certas": 2057,
+      "tipo_1": 0,
+      "desconhecido": 1368,
+      "fora_de_janela": 0
+     }
+    },
+    "contrafactual_com_trava": {
+     "janela": {
+      "certas": 2116,
+      "tipo_1": 0,
+      "desconhecido": 1486
+     },
+     "segmento": {
+      "certas": 2057,
+      "tipo_1": 0,
+      "desconhecido": 1368,
+      "fora_de_janela": 0
+     }
+    }
+   }
+  }
+ },
+ "veredito": {
+  "P_primario_wespeaker_mais_puro": false,
+  "S_seguranca_tipo1_zero": true,
+  "C_codificador_sozinho_evita_fusao": true,
+  "decisao": "wespeaker NÃO entra"
+ }
+}

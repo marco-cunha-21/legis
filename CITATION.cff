@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se você usar este software ou os dados dele, cite assim. Código sob MIT; dados sob CC BY 4.0."
+title: "Legis"
+abstract: >-
+  Coleta, conferência e publicação do que as casas legislativas brasileiras
+  publicam (câmaras municipais com SAPL, assembleias, Câmara dos Deputados e
+  Senado), com procedência em cada registro, limpeza de dado pessoal e pacote
+  de dados abertos; e uma linha de pesquisa sobre alinhar o
+  registro taquigráfico do Senado ao áudio da sessão.
+type: software
+authors:
+  - family-names: "Cunha"
+    given-names: "Marco"
+version: "0.1.0"
+date-released: "2026-12-07"
+license: MIT
+# Os dados organizados pelo projeto (dados/, pesquisa/resultados/) estão sob CC BY 4.0 (dados/LICENSE).
+repository-code: "https://github.com/marco-cunha-21/legis"
+keywords:
+  - dados abertos
+  - legislativo
+  - transparência
+  - SAPL
+  - reconhecimento de fala
+  - taquigrafia
+  - português do Brasil

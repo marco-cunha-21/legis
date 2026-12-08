@@ -1,0 +1,21 @@
+{
+ "quartos": 31,
+ "semente": 20261110,
+ "resultados": {
+  "10": {
+   "palavras_no_trecho": 13622,
+   "palavras_com_tempo": 12585,
+   "segundos": 7553.879999999997,
+   "nat_escrito_nao_ouvido": 5,
+   "nat_falado_nao_registrado": 1,
+   "ins_tentadas": 31,
+   "ins_detectadas": 31,
+   "rem_tentadas": 31,
+   "rem_detectadas": 31,
+   "fracao_com_tempo": 0.9239,
+   "recall_insercao": 1.0,
+   "recall_remocao": 1.0,
+   "naturais_por_hora": 2.86
+  }
+ }
+}

@@ -1,0 +1,266 @@
+# Itaperuna/RJ: 19ª Legislatura (2025–2028).
+#
+# Teste de replicação, não segunda cidade. Este arquivo existe para responder
+# uma pergunta: cidade nova custa zero linha em `legis/`? Ele foi montado a
+# partir de uma sessão de 8m52s transcrita à mão, e é isso que ele cobre.
+#
+# Procedência dos nomes: a ata da 28ª reunião ordinária (27ª ata, de
+# 26/05/2026), documento formal que usa nome civil.
+
+cidade: Itaperuna
+uf: RJ
+canal_youtube: https://www.youtube.com/@camaramunicipaldeitaperuna
+fuso: America/Sao_Paulo
+
+# Achado empírico, e a razão de este bloco existir aqui e não no código.
+#
+# Goiânia exige `lang=pt`: sem ele o título vem traduzido ("Plenary Session")
+# e o pareamento por data quebra. Itaperuna faz o oposto: com `lang=pt` o
+# yt-dlp responde "O vídeo não está disponível" nos seis clientes,
+# para um vídeo que é público e tem 34:53. Sem o `lang`, `mweb` baixa na
+# primeira tentativa. `lang=en` também funciona; só `pt` quebra.
+#
+# Hipótese: o YouTube tenta servir uma variante localizada que este vídeo não
+# tem, e erra em vez de cair para o original. A hipótese não foi confirmada, e
+# não precisa ser para o campo existir: é o tipo de diferença por Casa que fica
+# em configuração, porque o cliente que funciona muda sem aviso.
+#
+# O título vem em português assim mesmo, porque é o título original.
+ingestao:
+  idioma: ''
+  clientes:
+    - mweb
+    - ios
+    - android
+    - web_safari
+
+legislatura:
+  numero: 19
+  inicio: '2025-01-01'
+  fim: '2028-12-31'
+
+# O ritual de Itaperuna não é o de Goiânia, e é essa a razão de este arquivo
+# existir. Duas diferenças reais, medidas no texto:
+#
+# 1. Vocativo puro, sem verbo. O presidente concede dizendo apenas
+#    "Vereador X". Nenhum padrão de Goiânia pega isso: todos
+#    lá exigem verbo ("com a palavra", "concedo a palavra", "tem a palavra").
+#    Aqui o padrão usa grupo de captura: `limpar_ritual` devolve o grupo 1
+#    quando ele existe, e limita o alcance com `[^,.!?]{2,40}` para não
+#    engolir a frase inteira em "Vereador X, tem cinco minutos" e diluir o
+#    score abaixo do limiar.
+#
+# 2. Terceira pessoa no passado. A ata narra em vez de transcrever:
+#    "concedeu a palavra a vereadora X". O padrão de Goiânia
+#    é `(?:concedo|passo|repasso)`, primeira pessoa, presente, e não casa com
+#    "concedeu". Daí `conced(?:o|eu|ida|endo)`.
+#
+# 3. Handoff por cargo, sem nome: "Solicito ao segundo secretário que proceda
+#    a leitura da ata". Quem resolve isso é `quem_ocupa(cargo, data)`, não
+#    regex: por isso os cargos da Mesa estão datados abaixo.
+ritual:
+  anuncio:
+    # 3ª formulação, achada na continuação de 28/05: "Com a palavra vereador
+    # X": sem artigo entre "palavra" e "vereador". O padrão de
+    # Goiânia é `com a palavra,? (?:o|a) ...` e exige o artigo, então não casa.
+    - 'com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?'
+    - '^\s*vereador(?:a)?\s+([^,.!?]{2,40})'
+    - 'conced(?:o|eu|ida|endo)\s+a\s+palavra\s+(?:ao|à|a)\s+(?:nobre\s+)?vereador(?:a)?'
+    - '(?:convido|solicito|solicitou)\s+(?:ao|à|a)\s+(?:nobre\s+)?vereador(?:a)?'
+  fim:
+    - 'era o que (?:eu )?tinha a dizer'
+    - 'devolvo a palavra'
+    - 'obrigad[oa],? (?:senhor|sr\.?) presidente'
+
+# Nome parlamentar vs nome civil: a distinção que o spec pede registrada.
+#
+# `nome_parlamentar` é obrigatório no modelo. Para os 12 vereadores cujo nome
+# de urna esta sessão não revelou, ele repete o nome civil. Isso não é uma
+# afirmação de que eles não têm nome de urna: é o registro de que esta fonte
+# não o traz. Preencher por palpite seria fabricar procedência, e o custo do
+# erro é o pior do sistema: atribuir fala à pessoa errada.
+#
+# Consequência medível e esperada: se o áudio disser um apelido que não está
+# aqui, `resolver_falante` devolve `None` e o trecho sai `desconhecido`. É
+# perda de cobertura, que se recupera reprocessando. O inverso não se recupera.
+vereadores:
+  - id: paulo-cesar-da-silva
+    nome_parlamentar: Paulo César da Silva
+    nome_civil: Paulo César da Silva
+    cargos:
+      - cargo: Presidente da Mesa Diretora
+        inicio: '2025-01-01'
+
+  - id: jefferson-nogueira-de-oliveira
+    nome_parlamentar: Jefferson Nogueira de Oliveira
+    nome_civil: Jefferson Nogueira de Oliveira
+    variacoes:
+      - Jefferson Nogueira Oliveira
+    cargos:
+      - cargo: Vice-Presidente da Mesa Diretora
+        inicio: '2025-01-01'
+
+  - id: valdunei-da-silva
+    nome_parlamentar: Barata da Saúde
+    nome_civil: Valdunei da Silva
+    variacoes:
+      - Valdunei da Silva
+      - Valdemir da Silva
+    cargos:
+      - cargo: 1º Secretário da Mesa Diretora
+        inicio: '2025-01-01'
+
+  - id: carlinhos-peixeira
+    nome_parlamentar: Carlinhos Peixeira
+    nome_civil: Carlos Assis Eufrasio
+    cargos:
+      - cargo: 2º Secretário da Mesa Diretora
+        inicio: '2025-01-01'
+
+  - id: ademir-cunha-pessanha
+    nome_parlamentar: Ademir Cunha Pessanha
+    nome_civil: Ademir Cunha Pessanha
+    variacoes:
+      - Ademir Pessanha
+
+  - id: cristiane-de-oliveira-raposo
+    nome_parlamentar: Sargento Cristiane
+    nome_civil: Cristiane de Oliveira Raposo
+    variacoes:
+      - Cristiane Oliveira Raposo
+
+  - id: elia-cruz-de-moraes
+    nome_parlamentar: Elia Cruz de Moraes
+    nome_civil: Elia Cruz de Moraes
+    variacoes:
+      - Elia Cruz
+
+  - id: elton-magno-pimentel-de-britas-teixeira
+    nome_parlamentar: Elton Magno Pimentel de Britas Teixeira
+    nome_civil: Elton Magno Pimentel de Britas Teixeira
+
+  - id: eduardo-branco-dos-santos
+    nome_parlamentar: Eduardo Branco dos Santos
+    nome_civil: Eduardo Branco dos Santos
+
+  - id: jeferson-ferreira
+    nome_parlamentar: Jeferson Ferreira
+    nome_civil: Jeferson Ferreira
+    variacoes:
+      - Jefe Boa ventura
+      - Jefe Boa Aventura
+
+  - id: viviane-braga-pereira-rodrigues
+    nome_parlamentar: Viviane Braga Pereira Rodrigues
+    nome_civil: Viviane Braga Pereira Rodrigues
+
+  - id: wendell-mantovani-neves
+    nome_parlamentar: Wendell Mantovani Neves
+    nome_civil: Wendell Mantovani Neves
+    variacoes:
+      - Wendel Mantovani Neves
+      - Tatu
+
+  - id: wellington-goncalves-figueira
+    nome_parlamentar: Wellington Gonçalves Figueira
+    nome_civil: Wellington Gonçalves Figueira
+
+# Citados na sessão e impossíveis como falantes. Entram no escopo de menção
+# para que uma citação não vire atribuição.
+entidades:
+  - id: daniel-bernardes-rodrigues
+    nome: Daniel Bernardes Rodrigues
+    tipo: executivo
+    cargo: Secretário Municipal de Defesa Civil
+    variacoes:
+      - Daniel Bernardo Rodrigues
+
+  - id: murilo-gouveia
+    nome: Murilo Gouveia
+    tipo: outro
+    cargo: Deputado Federal
+
+# Siglas e termos ouvidos na sessão de 28/05/2026, trecho 10:27–34:53. Este é
+# o primeiro vocabulário do projeto montado a partir de fala confirmada, e não
+# de suposição sobre o que a Casa diria: Goiânia nunca teve uma sigla crítica
+# pronunciada dentro de uma janela medida (`pesquisa/experimentos/vies-no-decodificador/README.md`).
+#
+# `colide_com` descreve o modo de falha, não a importância. Sigla que vira
+# português legítimo é irrecuperável: nenhum casamento aproximado desfaz
+# "iene" de volta para "IFF", porque não há nada de errado com "iene": ele só
+# não é o que foi dito.
+vocabulario_extra:
+  - termo: DNIT
+    colide_com: de nit
+  - termo: IFF
+    colide_com: ife
+  - termo: ALERJ
+    colide_com: alerta
+  - termo: IPVA
+    colide_com: ipeva
+  - termo: Sesi Senai
+    colide_com: se si senai
+  - termo: 103 FM
+    colide_com: cento e três efe eme
+  - termo: FMDPA
+  - termo: esporotricose
+  - termo: castramóvel
+  - termo: Itaperuna
+
+# Toponímia: lugar, equipamento e órgão. São coisas, não pessoas: escopo à
+# parte de `vereadores` e `entidades`, sem cargo e sem mandato, e um topônimo
+# nunca pode virar falante.
+#
+# Existe porque o nome livre era a população sem rede. Medido em Itaperuna:
+# nome de vereador tem lista fechada e o casamento aproximado recupera 100% do
+# que o Whisper erra; nome de rua não tinha lista, e o recall bruto (0,41–0,47)
+# era o recall final.
+#
+# `fonte` não é metadado decorativo. Lista extraída de transcrição não pode ser
+# usada para medir a transcrição de onde saiu, e sem este campo a distinção
+# desaparece em duas semanas. Só `ibge` é independente das referências.
+toponimos:
+  # --- oficiais, independentes das referências -----------------------------
+  - {id: dist-boaventura, nome: Boaventura, tipo: distrito, fonte: ibge,
+     variacoes: [Boa Ventura]}
+  - {id: dist-comendador-venancio, nome: Comendador Venâncio, tipo: distrito, fonte: ibge}
+  - {id: dist-itajara, nome: Itajara, tipo: distrito, fonte: ibge}
+  - {id: dist-nossa-senhora-da-penha, nome: Nossa Senhora da Penha, tipo: distrito,
+     fonte: ibge, variacoes: [Penha]}
+  - {id: dist-raposo, nome: Raposo, tipo: distrito, fonte: ibge}
+  - {id: dist-retiro-do-muriae, nome: Retiro do Muriaé, tipo: distrito, fonte: ibge,
+     variacoes: [Retiro]}
+
+  # Alocação não alterada. Arlete Lichote Tinoco, Varre-sai e Francisco Arrabal
+  # Gonçalves são os 3 que a pós-correção não recupera, e seriam os candidatos a
+  # `grafia_dificil: true`. Ficam em `false` porque a medição disse não: pô-los
+  # no viés melhorou as quatro métricas na fala espontânea e degradou a leitura
+  # da ata (WER 0,1195 -> 0,2104). Ver pesquisa/experimentos/vies-no-decodificador/README.md.
+  #
+  # --- extraídos das referências humanas ------------------------------------
+  # Contaminados para medir estas mesmas referências: qualquer ganho de recall
+  # medido contra elas é teto, não estimativa. Ver pesquisa/experimentos/vies-no-decodificador/README.md.
+  - {id: log-euclides-poubel-de-lima, nome: Euclides Poubel de Lima, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-sebastiao-ferreira-abilio, nome: Sebastião Ferreira Abílio, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-arlete-lichote-tinoco, nome: Arlete Lichote Tinoco, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-teodora-galvao-da-franca, nome: Teodora Galvão da França, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-lindolfo-duarte-coutinho, nome: Lindolfo Duarte Coutinho, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-jose-de-oliveira-campos, nome: José de Oliveira Campos, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-joaquim-martins-da-silva, nome: Joaquim Martins da Silva, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-amadeu-tinoco-de-lacerda, nome: Amadeu Tinoco de Lacerda, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-orlando-raeli, nome: Orlando Raeli, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-fidelis-nassif, nome: Fidelis Nassif, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-antonio-ferraz, nome: Antônio Ferraz, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-luis-fernando-linhares, nome: Luis Fernando Linhares, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-jose-do-nicodemos, nome: José do Nicodemos, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-porto-alegre, nome: Porto Alegre, tipo: logradouro, fonte: referencia_humana}
+  - {id: log-varre-sai, nome: Varre-sai, tipo: logradouro, fonte: referencia_humana}
+  - {id: pra-francisco-arrabal-goncalves, nome: Francisco Arrabal Gonçalves, tipo: logradouro, fonte: referencia_humana}
+  - {id: bai-cidade-nova, nome: Cidade Nova, tipo: bairro, fonte: referencia_humana}
+  - {id: bai-joao-bedim, nome: João Bedim, tipo: bairro, fonte: referencia_humana}
+  - {id: bai-marcatempo, nome: Marcatempo, tipo: bairro, fonte: referencia_humana}
+  - {id: bai-vinhosa, nome: Vinhosa, tipo: bairro, fonte: referencia_humana}
+  - {id: bai-surubi, nome: Surubi, tipo: bairro, fonte: referencia_humana}
+  - {id: bai-sao-mateus, nome: São Mateus, tipo: bairro, fonte: referencia_humana}
+  - {id: equ-maria-madalena-magacho, nome: Maria Madalena Magacho, tipo: equipamento, fonte: referencia_humana}
+  - {id: equ-romualdo-monteiro, nome: Romualdo Monteiro, tipo: equipamento, fonte: referencia_humana}

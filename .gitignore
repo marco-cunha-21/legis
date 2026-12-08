@@ -1,0 +1,37 @@
+# Python e ambiente
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+node_modules/
+
+# Segredos de execução (token do Hugging Face, configuração da API)
+.env
+.env.local
+portal/api/wrangler.toml
+
+# Estado de execução
+logs/
+*.log
+*.pid
+*.lock
+tmp/
+
+# Dados. No repositório só entram dados/README.md, dados/DICIONARIO.md,
+# dados/manifesto.json, dados/amostra/ e dados/cidades/ (cadastros das casas). O resto é baixado ou regenerado
+# (ver dados/README.md).
+dados/*
+!dados/README.md
+!dados/DICIONARIO.md
+!dados/LICENSE
+!dados/manifesto.json
+!dados/amostra/
+!dados/cidades/
+
+# Saída do portal (gerada por portal/gerador)
+portal/saida/

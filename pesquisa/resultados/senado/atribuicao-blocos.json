@@ -1,0 +1,104 @@
+{
+ "medido_em": "2026-11-22T20:27:52+00:00",
+ "vies": "semprompt",
+ "ritual": "cidades/senado.yaml (congelado; ver scripts/avaliar-rito-senado.py)",
+ "blocos": [
+  {
+   "sessao": "452176",
+   "descricao": "Sessão Deliberativa Ordinária, 2 de abril de 2025",
+   "quartos": 12,
+   "palavras_rotuladas": 5832,
+   "tipo_2": null,
+   "publicavel": {
+    "certo": 29,
+    "desconhecido": 5803,
+    "atribuidas": 29,
+    "cobertura": 0.005,
+    "precisao": 1.0
+   },
+   "maquina": {
+    "certo": 1959,
+    "desconhecido": 3639,
+    "tipo_1": 234,
+    "atribuidas": 2193,
+    "cobertura": 0.376,
+    "precisao": 0.8933
+   },
+   "procedencias": {
+    "segmentos": {
+     "ritual": 2,
+     "voz": 0,
+     "propagado": 212,
+     "desconhecido": 264
+    },
+    "palavras": {
+     "ritual": 29,
+     "voz": 0,
+     "propagado": 2170,
+     "desconhecido": 3658
+    },
+    "total_segmentos": 478,
+    "total_palavras": 5857,
+    "fracao_com_nome": 0.005
+   }
+  },
+  {
+   "sessao": "513332",
+   "descricao": "Sessão Deliberativa Ordinária, 15 de outubro de 2025",
+   "quartos": 12,
+   "palavras_rotuladas": 5331,
+   "tipo_2": null,
+   "publicavel": {
+    "desconhecido": 5328,
+    "certo": 3,
+    "atribuidas": 3,
+    "cobertura": 0.0006,
+    "precisao": 1.0
+   },
+   "maquina": {
+    "desconhecido": 156,
+    "certo": 2017,
+    "tipo_1": 3158,
+    "atribuidas": 5175,
+    "cobertura": 0.9707,
+    "precisao": 0.3898
+   },
+   "procedencias": {
+    "segmentos": {
+     "ritual": 1,
+     "voz": 0,
+     "propagado": 374,
+     "desconhecido": 32
+    },
+    "palavras": {
+     "ritual": 3,
+     "voz": 0,
+     "propagado": 5089,
+     "desconhecido": 513
+    },
+    "total_segmentos": 407,
+    "total_palavras": 5605,
+    "fracao_com_nome": 0.0005
+   }
+  }
+ ],
+ "total": {
+  "palavras_rotuladas": 11163,
+  "tipo_2": null,
+  "publicavel": {
+   "certo": 32,
+   "desconhecido": 11131,
+   "atribuidas": 32,
+   "cobertura": 0.0029,
+   "precisao": 1.0
+  },
+  "maquina": {
+   "certo": 3976,
+   "desconhecido": 3795,
+   "tipo_1": 3392,
+   "atribuidas": 7368,
+   "cobertura": 0.66,
+   "precisao": 0.5396
+  }
+ }
+}

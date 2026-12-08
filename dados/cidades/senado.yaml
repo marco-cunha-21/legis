@@ -1,0 +1,1899 @@
+# Senado Federal: cadastro para o benchmark contra a taquigrafia, não uma
+# 'cidade'. Gerado por pesquisa/scripts/benchmark_senado.py cadastro a partir da lista
+# oficial de senadores em exercício (dados abertos do Senado). Os campos de
+# 'vereadores' são o mesmo modelo de dados: a Casa muda, o esquema não.
+#
+# O ritual abaixo foi tirado das notas taquigráficas de 14 sessões que não
+# estão no benchmark (dados/senado/dev-rito/; 16 sorteadas com semente
+# 20261104, 2 sem notas),
+# e congelado antes de qualquer medida de atribuição. No conjunto de
+# desenvolvimento: 42 de 155 passagens de palavra a senador reconhecidas, 2
+# erradas (a semente antiga: 16 e 1). Ver pesquisa/scripts/avaliar_rito_senado.py.
+cidade: Senado Federal
+uf: DF
+canal_youtube: ''
+procedencia_obrigatoria: true
+ritual:
+  anuncio:
+  - "conced(?:o|er|eu)\\s+a\\s+palavra(?:\\s*,[^,]{1,60},)?\\s+(?:a|ao|à|para\\s+o|para\\s+a)\\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\\s+)*senador(?:a)?(?:\\s+l[ií]der)?"
+  - "pass(?:o|ar|amos|ando)\\s+a\\s+palavra(?:\\s*,[^,]{1,60},)?\\s+(?:a|ao|à|para\\s+o|para\\s+a|pro|pra)\\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\\s+)*senador(?:a)?(?:\\s+l[ií]der)?"
+  - "com\\s+a\\s+palavra,?\\s+(?:o|a)\\s+(?:(?:nobre|querid[oa]|nossa|nosso|grande|ilustre|eminente)\\s+)*senador(?:a)?(?:\\s+l[ií]der)?"
+  - "tem\\s+a\\s+palavra,?\\s+(?:o|a)\\s+(?:(?:nobre|querid[oa])\\s+)*senador(?:a)?(?:\\s+l[ií]der)?"
+  - "convid[oa]\\s+(?:agora\\s+)?(?:o|a)\\s+(?:(?:nobre|querid[oa]|nossa|nosso)\\s+)*senador(?:a)?\\s+(.{3,60}?)(?:,|\\s+para\\s+(?:fazer|usar|o\\s+seu|a\\s+sua))"
+  - "pr[oó]xim[oa]\\s+orador(?:a)?\\s+inscrit[oa](?:\\s+[ée])?,?\\s+(?:o\\s+|a\\s+)?senador(?:a)?"
+  - "pr[oó]xim[oa]\\s+senador(?:a)?\\s+inscrit[oa]\\s+[ée]\\s+(?:o|a)\\s+senador(?:a)?"
+  - "(?:o|a)\\s+(?:primeiro|primeira|próximo|próxima|segundo|segunda)\\s+(?:orador(?:a)?\\s+)?inscrit[oa]\\s+é\\s+(?:o|a)\\s+senador(?:a)?"
+  - "agora\\s+[ée]\\s+(?:o|a)\\s+senador(?:a)?"
+  # Tirado do conjunto de desenvolvimento (dados/senado/dev-rito/): depois do
+  # nome, a Presidência ainda diz "V. Exa. dispõe de dez minutos" (5 vezes em
+  # 44 anúncios reconhecidos) ou "por dez minutos".
+  continuacao:
+  - "^\\W*(?:v\\.?\\s*ex[aª]s?\\.?|vossa\\s+excel[eê]ncia)\\s+(?:disp[õo]e|tem)\\b.{0,40}\\bminutos?\\b"
+  - "^\\W*(?:pelo\\s+tempo\\s+de\\s+|por\\s+)\\w+\\s+minutos?\\W*$"
+  fim:
+  - muito obrigad[oa],? (?:sr\.?|senhor) presidente
+  - era o que eu tinha a dizer
+vereadores:
+- id: alan-rick
+  nome_parlamentar: Alan Rick
+  nome_civil: Alan Rick Miranda
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5672
+      valor: Alan Rick
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5672
+      valor: Alan Rick Miranda
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5672
+      valor: REPUBLICANOS
+- id: alessandro-vieira
+  nome_parlamentar: Alessandro Vieira
+  nome_civil: Alessandro Vieira
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5982
+      valor: Alessandro Vieira
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5982
+      valor: Alessandro Vieira
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5982
+      valor: MDB
+- id: ana-paula-lobato
+  nome_parlamentar: Ana Paula Lobato
+  nome_civil: Ana Paula Dias Lobato Nova Alves
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6358
+      valor: Ana Paula Lobato
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6358
+      valor: Ana Paula Dias Lobato Nova Alves
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6358
+      valor: PSB
+- id: angelo-coronel
+  nome_parlamentar: Angelo Coronel
+  nome_civil: Angelo Mario Coronel de Azevedo Martins
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5967
+      valor: Angelo Coronel
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5967
+      valor: Angelo Mario Coronel de Azevedo Martins
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5967
+      valor: REPUBLICANOS
+- id: astronauta-marcos-pontes
+  nome_parlamentar: Astronauta Marcos Pontes
+  nome_civil: Marcos Cesar Pontes
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6009
+      valor: Astronauta Marcos Pontes
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6009
+      valor: Marcos Cesar Pontes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6009
+      valor: PL
+- id: beto-faro
+  nome_parlamentar: Beto Faro
+  nome_civil: José Roberto Oliveira Faro
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4639
+      valor: Beto Faro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4639
+      valor: José Roberto Oliveira Faro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4639
+      valor: PT
+- id: camilo-santana
+  nome_parlamentar: Camilo Santana
+  nome_civil: Camilo Sobreira de Santana
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6336
+      valor: Camilo Santana
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6336
+      valor: Camilo Sobreira de Santana
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6336
+      valor: PT
+- id: carlos-favaro
+  nome_parlamentar: Carlos Fávaro
+  nome_civil: Carlos Henrique Baqueta Fávaro
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6295
+      valor: Carlos Fávaro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6295
+      valor: Carlos Henrique Baqueta Fávaro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6295
+      valor: PSD
+- id: carlos-portinho
+  nome_parlamentar: Carlos Portinho
+  nome_civil: Carlos Francisco Portinho
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5936
+      valor: Carlos Portinho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5936
+      valor: Carlos Francisco Portinho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5936
+      valor: PL
+- id: carlos-viana
+  nome_parlamentar: Carlos Viana
+  nome_civil: Carlos Alberto Dias Viana
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5990
+      valor: Carlos Viana
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5990
+      valor: Carlos Alberto Dias Viana
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5990
+      valor: PSD
+- id: chico-rodrigues
+  nome_parlamentar: Chico Rodrigues
+  nome_civil: Francisco de Assis Rodrigues
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 470
+      valor: Chico Rodrigues
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 470
+      valor: Francisco de Assis Rodrigues
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 470
+      valor: PSB
+- id: cid-gomes
+  nome_parlamentar: Cid Gomes
+  nome_civil: Cid Ferreira Gomes
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5973
+      valor: Cid Gomes
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5973
+      valor: Cid Ferreira Gomes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5973
+      valor: PSB
+- id: ciro-nogueira
+  nome_parlamentar: Ciro Nogueira
+  nome_civil: Ciro Nogueira Lima Filho
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 739
+      valor: Ciro Nogueira
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 739
+      valor: Ciro Nogueira Lima Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 739
+      valor: PP
+- id: cleitinho
+  nome_parlamentar: Cleitinho
+  nome_civil: Cleiton Gontijo de Azevedo
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6337
+      valor: Cleitinho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6337
+      valor: Cleiton Gontijo de Azevedo
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6337
+      valor: REPUBLICANOS
+- id: confucio-moura
+  nome_parlamentar: Confúcio Moura
+  nome_civil: Confúcio Aires Moura
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 475
+      valor: Confúcio Moura
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 475
+      valor: Confúcio Aires Moura
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 475
+      valor: MDB
+- id: damares-alves
+  nome_parlamentar: Damares Alves
+  nome_civil: Damares Regina Alves
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6335
+      valor: Damares Alves
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6335
+      valor: Damares Regina Alves
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6335
+      valor: REPUBLICANOS
+- id: daniella-ribeiro
+  nome_parlamentar: Daniella Ribeiro
+  nome_civil: Daniella Velloso Borges Ribeiro
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5998
+      valor: Daniella Ribeiro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5998
+      valor: Daniella Velloso Borges Ribeiro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5998
+      valor: PP
+- id: davi-alcolumbre
+  nome_parlamentar: Davi Alcolumbre
+  nome_civil: David Samuel Alcolumbre Tobelem
+  partido: UNIÃO
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3830
+      valor: Davi Alcolumbre
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3830
+      valor: David Samuel Alcolumbre Tobelem
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3830
+      valor: UNIÃO
+- id: dr-hiran
+  nome_parlamentar: Dr. Hiran
+  nome_civil: Hiran Manuel Gonçalves da Silva
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5793
+      valor: Dr. Hiran
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5793
+      valor: Hiran Manuel Gonçalves da Silva
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5793
+      valor: PP
+- id: dra-eudocia
+  nome_parlamentar: Dra. Eudócia
+  nome_civil: Eudocia Maria Holanda de Araujo Caldas
+  partido: PSDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5906
+      valor: Dra. Eudócia
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5906
+      valor: Eudocia Maria Holanda de Araujo Caldas
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5906
+      valor: PSDB
+- id: eduardo-braga
+  nome_parlamentar: Eduardo Braga
+  nome_civil: Carlos Eduardo de Souza Braga
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4994
+      valor: Eduardo Braga
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4994
+      valor: Carlos Eduardo de Souza Braga
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4994
+      valor: MDB
+- id: eduardo-gomes
+  nome_parlamentar: Eduardo Gomes
+  nome_civil: Carlos Eduardo Torres Gomes
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3777
+      valor: Eduardo Gomes
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3777
+      valor: Carlos Eduardo Torres Gomes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3777
+      valor: PL
+- id: efraim-filho
+  nome_parlamentar: Efraim Filho
+  nome_civil: Efraim de Araújo Morais Filho
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4642
+      valor: Efraim Filho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4642
+      valor: Efraim de Araújo Morais Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4642
+      valor: PL
+- id: eliziane-gama
+  nome_parlamentar: Eliziane Gama
+  nome_civil: Eliziane Pereira Gama Melo
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5718
+      valor: Eliziane Gama
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5718
+      valor: Eliziane Pereira Gama Melo
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5718
+      valor: PSD
+- id: esperidiao-amin
+  nome_parlamentar: Esperidião Amin
+  nome_civil: Esperidião Amin Helou Filho
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 22
+      valor: Esperidião Amin
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 22
+      valor: Esperidião Amin Helou Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 22
+      valor: PP
+- id: fabiano-contarato
+  nome_parlamentar: Fabiano Contarato
+  nome_civil: Fabiano Contarato
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5953
+      valor: Fabiano Contarato
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5953
+      valor: Fabiano Contarato
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5953
+      valor: PT
+- id: fernando-dueire
+  nome_parlamentar: Fernando Dueire
+  nome_civil: Fernando Antonio Caminha Dueire
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5917
+      valor: Fernando Dueire
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5917
+      valor: Fernando Antonio Caminha Dueire
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5917
+      valor: PSD
+- id: flavio-arns
+  nome_parlamentar: Flávio Arns
+  nome_civil: Flávio José Arns
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 345
+      valor: Flávio Arns
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 345
+      valor: Flávio José Arns
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 345
+      valor: PSB
+- id: flavio-bolsonaro
+  nome_parlamentar: Flávio Bolsonaro
+  nome_civil: Flávio Nantes Bolsonaro
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5894
+      valor: Flávio Bolsonaro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5894
+      valor: Flávio Nantes Bolsonaro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5894
+      valor: PL
+- id: giordano
+  nome_parlamentar: Giordano
+  nome_civil: Alexandre Luiz Giordano
+  partido: PODE
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6008
+      valor: Giordano
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6008
+      valor: Alexandre Luiz Giordano
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6008
+      valor: PODE
+- id: hamilton-mourao
+  nome_parlamentar: Hamilton Mourão
+  nome_civil: Antonio Hamilton Martins Mourão
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6341
+      valor: Hamilton Mourão
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6341
+      valor: Antonio Hamilton Martins Mourão
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6341
+      valor: REPUBLICANOS
+- id: humberto-costa
+  nome_parlamentar: Humberto Costa
+  nome_civil: Humberto Sérgio Costa Lima
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5008
+      valor: Humberto Costa
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5008
+      valor: Humberto Sérgio Costa Lima
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5008
+      valor: PT
+- id: iraja
+  nome_parlamentar: Irajá
+  nome_civil: Irajá Silvestre Filho
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5385
+      valor: Irajá
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5385
+      valor: Irajá Silvestre Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5385
+      valor: PSD
+- id: ivete-da-silveira
+  nome_parlamentar: Ivete da Silveira
+  nome_civil: Ivete Marli Appel da Silveira
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6010
+      valor: Ivete da Silveira
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6010
+      valor: Ivete Marli Appel da Silveira
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6010
+      valor: MDB
+- id: izalci-lucas
+  nome_parlamentar: Izalci Lucas
+  nome_civil: Izalci Lucas Ferreira
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4770
+      valor: Izalci Lucas
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4770
+      valor: Izalci Lucas Ferreira
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4770
+      valor: PL
+- id: jader-barbalho
+  nome_parlamentar: Jader Barbalho
+  nome_civil: Jader Fontenelle Barbalho
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 35
+      valor: Jader Barbalho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 35
+      valor: Jader Fontenelle Barbalho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 35
+      valor: MDB
+- id: jaime-bagattoli
+  nome_parlamentar: Jaime Bagattoli
+  nome_civil: Jaime Maximino Bagattoli
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6340
+      valor: Jaime Bagattoli
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6340
+      valor: Jaime Maximino Bagattoli
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6340
+      valor: PL
+- id: jaques-wagner
+  nome_parlamentar: Jaques Wagner
+  nome_civil: Jaques Wagner
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 581
+      valor: Jaques Wagner
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 581
+      valor: Jaques Wagner
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 581
+      valor: PT
+- id: jayme-campos
+  nome_parlamentar: Jayme Campos
+  nome_civil: Jayme Veríssimo de Campos
+  partido: UNIÃO
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4531
+      valor: Jayme Campos
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4531
+      valor: Jayme Veríssimo de Campos
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4531
+      valor: UNIÃO
+- id: jorge-kajuru
+  nome_parlamentar: Jorge Kajuru
+  nome_civil: Jorge Kajuru Reis da Costa Nasser
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5895
+      valor: Jorge Kajuru
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5895
+      valor: Jorge Kajuru Reis da Costa Nasser
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5895
+      valor: PSB
+- id: jorge-seif
+  nome_parlamentar: Jorge Seif
+  nome_civil: Jorge Seif Júnior
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6342
+      valor: Jorge Seif
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6342
+      valor: Jorge Seif Júnior
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6342
+      valor: PL
+- id: jussara-lima
+  nome_parlamentar: Jussara Lima
+  nome_civil: Antônia Jussara Gomes Alves Sousa Lima
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6369
+      valor: Jussara Lima
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6369
+      valor: Antônia Jussara Gomes Alves Sousa Lima
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6369
+      valor: PSD
+- id: laercio-oliveira
+  nome_parlamentar: Laércio Oliveira
+  nome_civil: Laércio José de Oliveira
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4811
+      valor: Laércio Oliveira
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4811
+      valor: Laércio José de Oliveira
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4811
+      valor: PP
+- id: leany-lemos
+  nome_parlamentar: Leany Lemos
+  nome_civil: Leany Barreiro de Sousa Lemos
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5977
+      valor: Leany Lemos
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5977
+      valor: Leany Barreiro de Sousa Lemos
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5977
+      valor: PSB
+- id: lucas-barreto
+  nome_parlamentar: Lucas Barreto
+  nome_civil: Luiz Cantuária Barreto
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5926
+      valor: Lucas Barreto
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5926
+      valor: Luiz Cantuária Barreto
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5926
+      valor: PSD
+- id: luis-carlos-heinze
+  nome_parlamentar: Luis Carlos Heinze
+  nome_civil: Luis Carlos Heinze
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1186
+      valor: Luis Carlos Heinze
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1186
+      valor: Luis Carlos Heinze
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1186
+      valor: PP
+- id: magno-malta
+  nome_parlamentar: Magno Malta
+  nome_civil: Magno Pereira Malta
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 631
+      valor: Magno Malta
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 631
+      valor: Magno Pereira Malta
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 631
+      valor: PL
+- id: mara-gabrilli
+  nome_parlamentar: Mara Gabrilli
+  nome_civil: Mara Cristina Gabrilli
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5376
+      valor: Mara Gabrilli
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5376
+      valor: Mara Cristina Gabrilli
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5376
+      valor: PSD
+- id: marcelo-castro
+  nome_parlamentar: Marcelo Castro
+  nome_civil: Marcelo Costa e Castro
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 742
+      valor: Marcelo Castro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 742
+      valor: Marcelo Costa e Castro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 742
+      valor: MDB
+- id: marcio-bittar
+  nome_parlamentar: Marcio Bittar
+  nome_civil: Marcio Miguel Bittar
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 285
+      valor: Marcio Bittar
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 285
+      valor: Marcio Miguel Bittar
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 285
+      valor: PL
+- id: marcos-rogerio
+  nome_parlamentar: Marcos Rogério
+  nome_civil: Marcos Rogério da Silva Brito
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5422
+      valor: Marcos Rogério
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5422
+      valor: Marcos Rogério da Silva Brito
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5422
+      valor: PL
+- id: marcos-do-val
+  nome_parlamentar: Marcos do Val
+  nome_civil: Marcos Ribeiro do Val
+  partido: AVANTE
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5942
+      valor: Marcos do Val
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5942
+      valor: Marcos Ribeiro do Val
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5942
+      valor: AVANTE
+- id: nelsinho-trad
+  nome_parlamentar: Nelsinho Trad
+  nome_civil: Nelson Trad Filho
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5985
+      valor: Nelsinho Trad
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5985
+      valor: Nelson Trad Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5985
+      valor: PSD
+- id: omar-aziz
+  nome_parlamentar: Omar Aziz
+  nome_civil: Omar José Abdel Aziz
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5525
+      valor: Omar Aziz
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5525
+      valor: Omar José Abdel Aziz
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5525
+      valor: PSD
+- id: oriovisto-guimaraes
+  nome_parlamentar: Oriovisto Guimarães
+  nome_civil: Oriovisto Guimaraes
+  partido: PSDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5924
+      valor: Oriovisto Guimarães
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5924
+      valor: Oriovisto Guimaraes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5924
+      valor: PSDB
+- id: otto-alencar
+  nome_parlamentar: Otto Alencar
+  nome_civil: Otto Roberto Mendonça de Alencar
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5523
+      valor: Otto Alencar
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5523
+      valor: Otto Roberto Mendonça de Alencar
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5523
+      valor: PSD
+- id: paulo-paim
+  nome_parlamentar: Paulo Paim
+  nome_civil: Paulo Renato Paim
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 825
+      valor: Paulo Paim
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 825
+      valor: Paulo Renato Paim
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 825
+      valor: PT
+- id: plinio-valerio
+  nome_parlamentar: Plínio Valério
+  nome_civil: Francisco Plínio Valério Tomaz
+  partido: PSDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5502
+      valor: Plínio Valério
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5502
+      valor: Francisco Plínio Valério Tomaz
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5502
+      valor: PSDB
+- id: professora-dorinha-seabra
+  nome_parlamentar: Professora Dorinha Seabra
+  nome_civil: Maria Auxiliadora Seabra Rezende
+  partido: UNIÃO
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5386
+      valor: Professora Dorinha Seabra
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5386
+      valor: Maria Auxiliadora Seabra Rezende
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5386
+      valor: UNIÃO
+- id: randolfe-rodrigues
+  nome_parlamentar: Randolfe Rodrigues
+  nome_civil: Randolph Frederich Rodrigues Alves
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5012
+      valor: Randolfe Rodrigues
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5012
+      valor: Randolph Frederich Rodrigues Alves
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5012
+      valor: PT
+- id: renan-calheiros
+  nome_parlamentar: Renan Calheiros
+  nome_civil: José Renan Vasconcelos Calheiros
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 70
+      valor: Renan Calheiros
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 70
+      valor: José Renan Vasconcelos Calheiros
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 70
+      valor: MDB
+- id: renan-filho
+  nome_parlamentar: Renan Filho
+  nome_civil: José Renan Vasconcelos Calheiros Filho
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5207
+      valor: Renan Filho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5207
+      valor: José Renan Vasconcelos Calheiros Filho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5207
+      valor: MDB
+- id: renzo-braz
+  nome_parlamentar: Renzo Braz
+  nome_civil: Renzo do Amaral Braz
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5257
+      valor: Renzo Braz
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5257
+      valor: Renzo do Amaral Braz
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5257
+      valor: PP
+- id: roberta-acioly
+  nome_parlamentar: Roberta Acioly
+  nome_civil: Roberta Leontina Xisto Acioly
+  partido: REPUBLICANOS
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6025
+      valor: Roberta Acioly
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6025
+      valor: Roberta Leontina Xisto Acioly
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6025
+      valor: REPUBLICANOS
+- id: rogerio-marinho
+  nome_parlamentar: Rogerio Marinho
+  nome_civil: Rogério Simonetti Marinho
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4694
+      valor: Rogerio Marinho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4694
+      valor: Rogério Simonetti Marinho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4694
+      valor: PL
+- id: rogerio-carvalho
+  nome_parlamentar: Rogério Carvalho
+  nome_civil: Rogério Carvalho Santos
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5352
+      valor: Rogério Carvalho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5352
+      valor: Rogério Carvalho Santos
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5352
+      valor: PT
+- id: romario
+  nome_parlamentar: Romário
+  nome_civil: Romario de Souza Faria
+  partido: S/Partido
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5322
+      valor: Romário
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5322
+      valor: Romario de Souza Faria
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5322
+      valor: S/Partido
+- id: sargento-reginauro
+  nome_parlamentar: Sargento Reginauro
+  nome_civil: Reginauro Sousa Nascimento
+  partido: PSDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5974
+      valor: Sargento Reginauro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5974
+      valor: Reginauro Sousa Nascimento
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5974
+      valor: PSDB
+- id: sergio-moro
+  nome_parlamentar: Sergio Moro
+  nome_civil: Sergio Fernando Moro
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6331
+      valor: Sergio Moro
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6331
+      valor: Sergio Fernando Moro
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6331
+      valor: PL
+- id: soraya-thronicke
+  nome_parlamentar: Soraya Thronicke
+  nome_civil: Soraya Vieira Thronicke
+  partido: PSB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5988
+      valor: Soraya Thronicke
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5988
+      valor: Soraya Vieira Thronicke
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5988
+      valor: PSB
+- id: styvenson-valentim
+  nome_parlamentar: Styvenson Valentim
+  nome_civil: Eann Styvenson Valentim Mendes
+  partido: PODE
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5959
+      valor: Styvenson Valentim
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5959
+      valor: Eann Styvenson Valentim Mendes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5959
+      valor: PODE
+- id: sergio-petecao
+  nome_parlamentar: Sérgio Petecão
+  nome_civil: Sérgio de Oliveira Cunha
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4560
+      valor: Sérgio Petecão
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4560
+      valor: Sérgio de Oliveira Cunha
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 4560
+      valor: PSD
+- id: teresa-leitao
+  nome_parlamentar: Teresa Leitão
+  nome_civil: Maria Teresa Leitão de Melo
+  partido: PT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6338
+      valor: Teresa Leitão
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6338
+      valor: Maria Teresa Leitão de Melo
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 6338
+      valor: PT
+- id: tereza-cristina
+  nome_parlamentar: Tereza Cristina
+  nome_civil: Tereza Cristina Correa da Costa Dias
+  partido: PP
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5736
+      valor: Tereza Cristina
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5736
+      valor: Tereza Cristina Correa da Costa Dias
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5736
+      valor: PP
+- id: vanderlan-cardoso
+  nome_parlamentar: Vanderlan Cardoso
+  nome_civil: Vanderlan Vieira Cardoso
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5899
+      valor: Vanderlan Cardoso
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5899
+      valor: Vanderlan Vieira Cardoso
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5899
+      valor: PSD
+- id: veneziano-vital-do-rego
+  nome_parlamentar: Veneziano Vital do Rêgo
+  nome_civil: Veneziano Vital do Rêgo Segundo Neto
+  partido: MDB
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5748
+      valor: Veneziano Vital do Rêgo
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5748
+      valor: Veneziano Vital do Rêgo Segundo Neto
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5748
+      valor: MDB
+- id: wellington-fagundes
+  nome_parlamentar: Wellington Fagundes
+  nome_civil: Wellington Antonio Fagundes
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1173
+      valor: Wellington Fagundes
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1173
+      valor: Wellington Antonio Fagundes
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 1173
+      valor: PL
+- id: weverton
+  nome_parlamentar: Weverton
+  nome_civil: Weverton Rocha Marques de Sousa
+  partido: PDT
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5411
+      valor: Weverton
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5411
+      valor: Weverton Rocha Marques de Sousa
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5411
+      valor: PDT
+- id: wilder-morais
+  nome_parlamentar: Wilder Morais
+  nome_civil: Wilder Pedro de Morais
+  partido: PL
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5070
+      valor: Wilder Morais
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5070
+      valor: Wilder Pedro de Morais
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5070
+      valor: PL
+- id: zenaide-maia
+  nome_parlamentar: Zenaide Maia
+  nome_civil: Zenaide Maia Calado Pereira dos Santos
+  partido: PSD
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5783
+      valor: Zenaide Maia
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5783
+      valor: Zenaide Maia Calado Pereira dos Santos
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 5783
+      valor: PSD
+- id: zequinha-marinho
+  nome_parlamentar: Zequinha Marinho
+  nome_civil: José da Cruz Marinho
+  partido: PODE
+  fontes:
+    nome_parlamentar:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3806
+      valor: Zequinha Marinho
+    nome_civil:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3806
+      valor: José da Cruz Marinho
+    partido:
+    - fonte: senado
+      url: https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json
+      coletado_em: '2026-11-02'
+      detalhe: CodigoParlamentar 3806
+      valor: PODE

@@ -1,0 +1,112 @@
+# Legis
+
+[![testes](https://github.com/marco-cunha-21/legis/actions/workflows/testes.yml/badge.svg)](https://github.com/marco-cunha-21/legis/actions/workflows/testes.yml)
+[![licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
+
+O Legis reúne as votações das casas legislativas brasileiras: Câmara dos Deputados, Senado, assembleias estaduais e câmaras municipais. Cada registro guarda o link da página oficial de onde saiu, para que qualquer pessoa possa conferir.
+
+A ideia é atender quem quer saber como votou a câmara de uma cidade que nenhum jornal acompanha. Pode ser um jornalista local, alguém que pesquisa o legislativo ou um morador.
+
+Este repositório tem o código de coleta, conferência e limpeza, os testes, uma amostra agregada dos dados e a pesquisa sobre transcrição de sessões.
+
+## Números
+
+Muitas câmaras municipais usam o SAPL, o sistema legislativo do Interlegis. O Legis procurou o SAPL no endereço padrão dos 5.571 municípios do IBGE e achou 1.190 câmaras. Na coleta de votos de novembro de 2026, 511 das 647 câmaras consultadas tinham votação nominal com o voto de cada vereador. Ao todo são 129.304 votações desde fevereiro de 2025. Em 135 delas, os votos individuais não somam o placar que a própria câmara publicou.
+
+Da Câmara dos Deputados vieram 195.121 votações, desde 1935, e 1.927.219 registros de voto individual, desde 2001. A coleta do Senado ainda estava em andamento em 10/11/2026, com 3.656 votações nominais.
+
+A definição, a data e o arquivo de origem de cada número estão em [docs/numeros.md](docs/numeros.md).
+
+## Como funciona
+
+Os coletores leem o `robots.txt` de cada servidor antes do primeiro pedido e esperam entre um pedido e outro (no acervo do SAPL, 60 segundos). Se o servidor responde 401, 403 ou 429, o coletor para naquele servidor. Cada casa é descrita num arquivo YAML em `dados/cidades/`, e a lista de fontes está em [docs/fontes.md](docs/fontes.md).
+
+Depois da coleta vem a conferência, que refaz as contas: os votos de cada votação precisam somar o placar oficial. Quando não somam, a votação entra na lista de erros conhecidos e fica marcada no dado, sem correção. Cada regra tem um caso inventado em que ela precisa disparar, para provar que funciona. Os relatórios estão em [docs/verificacoes.md](docs/verificacoes.md).
+
+Por último, a limpeza troca CPF, RG, telefone, e-mail e data de nascimento por marcas como `[CPF omitido]`. Se sobrar algum desses dados, a publicação é barrada. Detalhes em [docs/privacidade.md](docs/privacidade.md).
+
+## Para rodar
+
+É preciso ter Python 3.11 ou mais novo. Os testes não usam GPU nem rede.
+
+```bash
+git clone https://github.com/marco-cunha-21/legis.git && cd legis
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m pytest
+python pesquisa/reproduzir.py
+```
+
+Os testes que dependem de um pacote ou de um dado ausente são pulados, e o motivo aparece na saída.
+
+Para ver como um nome é ligado a um vereador do cadastro, com o ranking que explica a escolha:
+
+```bash
+python -m legis.cadastro dados/cidades/goiania.yaml --resolver "Nome de Um Vereador"
+```
+
+Para descobrir e baixar câmaras com SAPL (usa a rede):
+
+```bash
+python coleta/sapl_nacional.py descobrir
+python coleta/sapl_nacional.py sincronizar
+python coleta/sapl_nacional.py conferir
+```
+
+`make` lista os outros alvos.
+
+## Pesquisa
+
+As sessões legislativas têm uma vantagem sobre o áudio comum: muito do que é dito já foi publicado de alguma forma. A pauta e os inscritos saem antes, e no Senado e na Câmara as notas taquigráficas saem depois. A pesquisa testa se dá para usar esse material para transcrever melhor.
+
+O experimento principal usava o alinhamento forçado para decidir em que trechos vale rodar o reconhecimento de fala, e não passou no critério fixado para ele. Já a recuperação de nomes de senador depois da transcrição funcionou: em 15 sessões que não serviram para desenvolver o método, os nomes certos passaram de 151 para 166 de 181, sem aumentar o erro geral. Esse teste foi pré-registrado, com um desvio que a [ficha do experimento](pesquisa/experimentos/nomes-pos-decodificacao/README.md) explica.
+
+Os experimentos, inclusive os que falharam, estão em [pesquisa/](pesquisa/README.md). Em [pesquisa/RESULTADOS.md](pesquisa/RESULTADOS.md) há um resumo de cada resultado, com o quanto o desenho do experimento sustenta o número. O script `pesquisa/reproduzir.py` refaz as contas a partir dos arquivos congelados.
+
+## Limites
+
+Só entram as câmaras que usam o SAPL com a API aberta no endereço padrão. Uma câmara com SAPL em outro endereço fica de fora, e ainda não medimos quantas são.
+
+Votação simbólica é contada, mas não aparece votação por votação. Na Câmara dos Deputados, a orientação de bloco e de federação não é separada por partido.
+
+A limpeza de dados pessoais funciona com regras e listas de termos, então pode deixar passar alguma forma que não conhece. Pedidos de retirada podem ser feitos pelo canal descrito em [SECURITY.md](SECURITY.md).
+
+Nenhuma transcrição de sessão municipal é publicada, porque identificar quem fala só pelo áudio ainda erra demais.
+
+Os leitores de documento oficial (as atas, as notas taquigráficas e as respostas das APIs) não têm teste neste repositório, porque os testes deles usam documentos reais. Eles rodam no repositório de trabalho, e a lista está em [docs/fixtures.md](docs/fixtures.md).
+
+## Estrutura
+
+```
+legis/          pacote Python: cadastro, resolução de nomes, transcrição, alinhamento, avaliação
+coleta/         coletores por fonte (SAPL, Câmara, Senado, assembleias, TSE) e seus verificadores
+portal/         gerador dos dados do portal e API de correções
+pesquisa/       protocolos, experimentos, resultados congelados e scripts de medição
+dados/cidades/  um YAML por casa
+dados/          dicionário dos campos, manifesto e amostra
+docs/           arquitetura, fontes, operação, privacidade e verificações
+tests/          testes (pytest)
+scripts/        verificação do que vai a público e geradores dos datasets
+```
+
+O dicionário dos campos está em [dados/DICIONARIO.md](dados/DICIONARIO.md). O índice do benchmark de transcrição do Senado está no Hugging Face como [legis-asr-senado](https://huggingface.co/datasets/Marco12collav/legis-asr-senado), com os links oficiais do áudio, os sha256 e os tempos (o áudio em si não vai junto).
+
+## Como citar
+
+O [CITATION.cff](CITATION.cff) gera o botão "Cite this repository" no GitHub.
+
+```bibtex
+@software{legis_2026,
+  author  = {Cunha, Marco},
+  title   = {Legis},
+  year    = {2026},
+  version = {0.1.0},
+  url     = {https://github.com/marco-cunha-21/legis}
+}
+```
+
+## Licença
+
+O código está sob a licença MIT ([LICENSE](LICENSE)). Os dados organizados pelo projeto (índices, cadastros, referências e resultados) estão sob CC BY 4.0 ([dados/LICENSE](dados/LICENSE)). Os documentos oficiais republicados seguem os termos de cada fonte, listados em [dados/README.md](dados/README.md).
+
+Para corrigir uma atribuição ou pedir a retirada de um dado pessoal, veja [SECURITY.md](SECURITY.md). Para contribuir, veja [CONTRIBUTING.md](CONTRIBUTING.md).

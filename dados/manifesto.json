@@ -1,0 +1,65 @@
+{
+ "versao": "0.1.0",
+ "gerado_em": "2026-11-23",
+ "nota": "Arquivos no repositório: só a amostra agregada. O acervo completo entra pelo depósito de dados depois da revisão de dado pessoal; cada arquivo dele será listado aqui com bytes, sha256 e endereço de download.",
+ "no_repositorio": [
+  {
+   "arquivo": "amostra/painel.json",
+   "bytes": 2160,
+   "sha256": "85d9644acb3732e51848402018e653caf87950afd81083b3ebf41713f70303a2",
+   "descricao": "contagens por etapa (fonte identificada, coleta, organização, indexação) de cada frente; conferido em 10/11/2026, com as contagens da Câmara dos Deputados lidas em 15/11/2026 (ver a unidade de cada uma)"
+  },
+  {
+   "arquivo": "amostra/vereadores-resumo.json",
+   "descricao": "total de vereadores em exercício e de câmaras com vereador na ficha; gerado em 11/11/2026",
+   "bytes": 239,
+   "sha256": "b87ec6e2ef9f246921075ab0f4d002de711b202d010c55b34b5a396c55d0e68b"
+  },
+  {
+   "arquivo": "amostra/votos-municipais-indice-meta.json",
+   "descricao": "regra, janela e contagens do índice de votos municipais (sem a lista por câmara); gerado em 17/11/2026",
+   "bytes": 10104,
+   "sha256": "1fe44e7061962bad97bc8988a8fb2835fcb49593c6830c84b613a13e20f217ec"
+  },
+  {
+   "arquivo": "amostra/votos-municipais-resumo.json",
+   "bytes": 1576,
+   "sha256": "4e6f33f390220a4d76f91cde0467739dbc1cdd9e22216c3e09bc7d5bc7fec571",
+   "descricao": "totais das votações nominais municipais (votações, votos, unânimes, placar divergente); gerado em 18/11/2026"
+  }
+ ],
+ "deposito": {
+  "endereco": null,
+  "doi": null,
+  "arquivos": [
+   {
+    "arquivo": "pacote/votacoes-municipais.csv",
+    "origem": "coleta/votos_municipais"
+   },
+   {
+    "arquivo": "pacote/votos-municipais.csv",
+    "origem": "coleta/votos_municipais"
+   },
+   {
+    "arquivo": "pacote/vereadores.csv",
+    "origem": "coleta/vereadores_api"
+   },
+   {
+    "arquivo": "pacote/cadeiras-federais.csv",
+    "origem": "coleta/cadastros"
+   },
+   {
+    "arquivo": "pacote/fidelidade-camara.csv",
+    "origem": "coleta/fidelidade_camara.py"
+   },
+   {
+    "arquivo": "pesquisa/referencia/",
+    "origem": "notas taquigráficas do Senado e transcrições humanas"
+   },
+   {
+    "arquivo": "pesquisa/transcricoes/",
+    "origem": "faster-whisper, versões de versoes-da-medicao.txt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,678 @@
+# Uruguaiana/RS: cadastro gerado por `python -m legis.novo_cadastro`.
+#
+# Gerado, não conferido. Cada campo diz de onde veio, em `fontes:`; o que
+# nenhuma fonte sustenta não está aqui. O que este arquivo não tem, e não pode
+# ter sem alguém que conheça a Casa:
+#
+#   - cargos da Mesa Diretora (ata e site os trazem; nenhuma fonte usada aqui)
+#   - o rito desta Casa. O bloco `ritual:` abaixo são as formulações de
+#     Goiânia e Itaperuna copiadas e unidas, como semente, e não dizem nada
+#     sobre esta Casa. Elas não vão ao decodificador; são regex sobre a saída
+#     do ASR.
+#   - `vocabulario_extra:` está vazio de propósito. Ele alimenta as hotwords,
+#     e termo alheio à janela degrada a transcrição: três termos de outra Casa,
+#     que couberam com folga e não expulsaram nada, levaram o WER de 0,1195
+#     para 0,2104. Preencher exige ouvir uma sessão desta Casa.
+#   - toponímia local além dos distritos do IBGE
+#
+# Gerado em 2026-10-27T19:54:24Z. Fila humana: 11 item(ns), em dados/cadastro/uruguaiana/fila-humana.md.
+# Enquanto a fila não estiver vazia, este cadastro não publica matéria.
+procedencia_obrigatoria: true
+cidade: Uruguaiana
+uf: RS
+canal_youtube: ''
+site_camara: https://uruguaiana.rs.leg.br
+# Áudio: da própria Casa, não do YouTube. A Câmara de Uruguaiana publica a
+# íntegra de cada sessão em MP3 no próprio site e declara o endereço no campo
+# `url_audio` da sessão no SAPL (603 sessões com áudio no acervo de
+# 2026-10-27, a mais recente de 30/09/2026). É a rota de pegar o áudio na
+# fonte, e não na plataforma de vídeo: registro público servido pelo órgão. `legis/ingestao_casa.py` baixa um arquivo por vez, com pausa, robots.txt
+# respeitado e parada em qualquer recusa.
+sapl: https://sapl.uruguaiana.rs.leg.br
+ingestao:
+  fonte: casa
+  pausa_casa_s: 120
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|solicito|solicitou) (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  # Retirada em 16/11/2026 a regra de Itaperuna `^\s*vereador(?:a)?\s+(...)`:
+  # aqui ela casa a leitura do expediente pelo secretário (nome do autor ou do
+  # relator lido depois de "Vereador") e dava fala dele ao autor com
+  # procedência `ritual`. Ver docs/fontes.md, seção 3.
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+legislatura:
+  numero: 19
+  inicio: '2025-01-01'
+  fim: '2028-12-31'
+vereadores:
+- id: juca
+  nome_parlamentar: Juca
+  nome_civil: Joalcei Alves Gonçalves
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Juca
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Juca
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=False
+    nome_civil:
+    - fonte: tse
+      valor: Joalcei Alves Gonçalves
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: bispo-padovan
+  nome_parlamentar: Bispo Padovan
+  nome_civil: Adenildo de Jesus Padovan
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Padovan
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Bispo Padovan
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Padovan
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Adenildo de Jesus Padovan
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Padovan
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Bispo Padovan'', SAPL ''Padovan''. As duas estão indexadas; qual é a
+    principal é decisão da Casa.'
+- id: clemente
+  nome_parlamentar: Clemente
+  nome_civil: José Clemente da Silva Corrêa
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Clemente
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Clemente
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: José Clemente da Silva Corrêa
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: manoela
+  nome_parlamentar: Manoela
+  nome_civil: Manoela Rosa Couto
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Manoela
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Manoela
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Manoela Rosa Couto
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: anderson-cuco
+  nome_parlamentar: Anderson Cuco
+  nome_civil: Anderson Menezes da Silva
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Cuco
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Anderson Cuco
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Cuco
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=False
+    nome_civil:
+    - fonte: tse
+      valor: Anderson Menezes da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Cuco
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Anderson Cuco'', SAPL ''Cuco''. As duas estão indexadas; qual é a principal
+    é decisão da Casa.'
+- id: lilian-cuty
+  nome_parlamentar: Lilian Cuty
+  nome_civil: Lilian Leopoldina da Rosa Cuty
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Lilian
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Lilian Cuty
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Lilian
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Lilian Leopoldina da Rosa Cuty
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Lilian
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Lilian Cuty'', SAPL ''Lilian''. As duas estão indexadas; qual é a principal
+    é decisão da Casa.'
+- id: luis-fernando-braite
+  nome_parlamentar: Luis Fernando Braite
+  nome_civil: Luis Fernando Peres dos Santos
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Braite
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Luis Fernando Braite
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Braite
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Luis Fernando Peres dos Santos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Braite
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Luis Fernando Braite'', SAPL ''Braite''. As duas estão indexadas; qual
+    é a principal é decisão da Casa.'
+- id: marcia-fumagalli
+  nome_parlamentar: Márcia Fumagalli
+  nome_civil: Márcia Pedrazzi Fumagalli
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Márcia
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Márcia Fumagalli
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Márcia
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Márcia Pedrazzi Fumagalli
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Márcia
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Márcia Fumagalli'', SAPL ''Márcia''. As duas estão indexadas; qual é
+    a principal é decisão da Casa.'
+- id: egidio-carvalho
+  nome_parlamentar: Egidio Carvalho
+  nome_civil: Antonio Egidio Rufino de Carvalho
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Egidio
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Egidio Carvalho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Egidio
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Antonio Egidio Rufino de Carvalho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Egidio
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Egidio Carvalho'', SAPL ''Egidio''. As duas estão indexadas; qual é a
+    principal é decisão da Casa.'
+- id: mano-gas
+  nome_parlamentar: Mano Gás
+  nome_civil: Vagner Domingues Garcia
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Mano Gás
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Mano Gás
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Vagner Domingues Garcia
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: stella-luzardo
+  nome_parlamentar: Stella Luzardo
+  nome_civil: Stella Luzardo Alves
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Stella
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Stella Luzardo
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Stella
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Stella Luzardo Alves
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T19:53:38Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Stella
+      url: https://sapl.uruguaiana.rs.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/4322400/sapl.json
+      sha256: 3ef732dceaaff4100aef14cdd0357af2913f947870dbf646c6ade2e5671d582d
+      coletado_em: '2026-10-27T19:54:21Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Stella Luzardo'', SAPL ''Stella''. As duas estão indexadas; qual é a
+    principal é decisão da Casa.'
+vocabulario_extra: []

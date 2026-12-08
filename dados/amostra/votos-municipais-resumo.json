@@ -1,0 +1,35 @@
+{
+ "calculado_de": "arquivos votos-municipais-<UF>.json e vereadores.json (coleta de 17/11/2026, recalculado com a regra de tipo de votação)",
+ "votacoes": 129304,
+ "unanimes": 119598,
+ "votos": 1327720,
+ "registros_de_voto": 1433794,
+ "sim": 1297082,
+ "placar_diverge": 135,
+ "votacoes_secretas_sem_voto": 3,
+ "votacoes_simbolicas_com_voto": 76,
+ "votacoes_leitura_com_voto": 42,
+ "regra": "votacoes conta só as nominais (tipo_votacao 2 ou sem tipo); votos conta Sim, Não, Abstenção e Abster; registros_de_voto conta também Não Votou e Ausente; votação secreta sai sem voto individual",
+ "unanimes_regra": "todos os votos registrados iguais, sem contar 'Não Votou'",
+ "verificacao": {
+  "placar_conferido": 129304,
+  "placar_bate": 129169,
+  "placar_diverge": 135,
+  "recoleta_amostra": 10,
+  "recoleta_igual": 0,
+  "recoleta_nota": "contada em 18/11/2026 pela regra antiga, que somava a recoleta que não baixou com a diferente; a verificacao.json daquele dia não foi guardada, e a separação entre erro e diferença não pode ser refeita"
+ },
+ "juncao": {
+  "camaras": 511,
+  "camaras_100": 332,
+  "regra_fora_da_lista": "votou numa votação publicada e não está na lista de vereadores do Legis para a câmara (presença nas sessões recentes ou, sem ela, no acervo); aparece pelo nome, sem ficha. Câmara sem ninguém na lista (não publica presença) conta à parte",
+  "parlamentares_na_lista": 5503,
+  "fora_da_lista": 329,
+  "fora_da_lista_camara_sem_lista": 18,
+  "camaras_sem_lista": [
+   "1706100",
+   "4120507"
+  ],
+  "sem_correspondencia": 17
+ }
+}

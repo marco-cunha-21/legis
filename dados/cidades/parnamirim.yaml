@@ -1,0 +1,1095 @@
+# Parnamirim/RN: cadastro gerado por `python -m legis.novo_cadastro`.
+#
+# Gerado, não conferido. Cada campo diz de onde veio, em `fontes:`; o que
+# nenhuma fonte sustenta não está aqui. O que este arquivo não tem, e não pode
+# ter sem alguém que conheça a Casa:
+#
+#   - cargos da Mesa Diretora (ata e site os trazem; nenhuma fonte usada aqui)
+#   - o rito desta Casa. O bloco `ritual:` abaixo são as formulações de
+#     Goiânia e Itaperuna copiadas e unidas, como semente, e não dizem nada
+#     sobre esta Casa. Elas não vão ao decodificador; são regex sobre a saída
+#     do ASR.
+#   - `vocabulario_extra:` está vazio de propósito. Ele alimenta as hotwords,
+#     e termo alheio à janela degrada a transcrição: três termos de outra Casa,
+#     que couberam com folga e não expulsaram nada, levaram o WER de 0,1195
+#     para 0,2104. Preencher exige ouvir uma sessão desta Casa.
+#   - toponímia local além dos distritos do IBGE
+#
+# Gerado em 2026-10-27T20:01:40Z. Fila humana: 10 item(ns), em dados/cadastro/parnamirim/fila-humana.md.
+# Enquanto a fila não estiver vazia, este cadastro não publica matéria.
+procedencia_obrigatoria: true
+cidade: Parnamirim
+uf: RN
+canal_youtube: ''
+site_camara: https://parnamirim.rn.leg.br
+# Áudio: da própria Casa. A Câmara de Parnamirim publica o vídeo de cada
+# sessão no Legis Vídeos, a plataforma que a Assembleia Legislativa do RN
+# hospeda (cmp.al.rn.leg.br), e declara a página no `url_audio` do SAPL. O
+# arquivo (MP4, ~500 MB por sessão) vem da API da própria plataforma.
+# A plataforma também publica uma transcrição automática de cada sessão: ela é
+# guardada como evidência do que a Casa publicou, nunca usada como referência.
+ingestao:
+  fonte: casa
+  pausa_casa_s: 120
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|solicito|solicitou) (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  - ^\s*vereador(?:a)?\s+([^,.!?]{2,40})
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+vereadores:
+- id: rodrigo
+  nome_parlamentar: Rodrigo
+  nome_civil: Rodrigo Albuquerque Cruz
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Rodrigo Cruz
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Rodrigo
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Rodrigo Cruz
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Rodrigo Albuquerque Cruz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Rodrigo Cruz
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Rodrigo'', SAPL ''Rodrigo Cruz''. As duas estão indexadas; qual é a principal
+    é decisão da Casa.'
+- id: professor-italo
+  nome_parlamentar: Professor Italo
+  nome_civil: Italo de Brito Siqueira
+  partido: PSDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Professor Italo
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Professor Ítalo
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Italo de Brito Siqueira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: leo-lima
+  nome_parlamentar: Leo Lima
+  nome_civil: Leonardo Lima da Costa
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Leo Lima
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Léo Lima
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Leonardo Lima da Costa
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: binho-de-ambrosio
+  nome_parlamentar: Binho de Ambrósio
+  nome_civil: Hamilton Rademacker Pereira
+  partido: PSD
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Binho de Ambrósio
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Binho de Ambrósio
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Hamilton Rademacker Pereira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSD
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: eder-queiroz
+  nome_parlamentar: Eder Queiroz
+  nome_civil: Eder Rodrigues de Queiroz
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Eder Queiroz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Eder Queiroz
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Eder Rodrigues de Queiroz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: irani-guedes
+  nome_parlamentar: Irani Guedes
+  nome_civil: Irani Guedes de Medeiros
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Irani Guedes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Irani Guedes
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Irani Guedes de Medeiros
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: professor-diego
+  nome_parlamentar: Professor Diego
+  nome_civil: Diego Américo de Carvalho
+  partido: DC
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Professor Diego Américo
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Professor Diego
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Professor Diego Américo
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Diego Américo de Carvalho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: DC
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Professor Diego Américo
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Professor Diego'', SAPL ''Professor Diego Américo''. As duas estão indexadas;
+    qual é a principal é decisão da Casa.'
+- id: carol-pires
+  nome_parlamentar: Carol Pires
+  nome_civil: Ana Carolina Carvalho de Lima Pires
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Carol Pires
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Carol Pires
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Ana Carolina Carvalho de Lima Pires
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: dr-jonas-godeiro
+  nome_parlamentar: Dr. Jonas Godeiro
+  nome_civil: Jonas Monteiro Carlos Godeiro
+  partido: AVANTE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Jonas Godeiro
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Dr. Jonas Godeiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Jonas Godeiro
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Jonas Monteiro Carlos Godeiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: AVANTE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Jonas Godeiro
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Dr. Jonas Godeiro'', SAPL ''Jonas Godeiro''. As duas estão indexadas;
+    qual é a principal é decisão da Casa.'
+- id: chicao
+  nome_parlamentar: Chicão
+  nome_civil: Romulo Dantas da Silva
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Chicão
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Chicão
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Romulo Dantas da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: gabriel-cesar
+  nome_parlamentar: Gabriel César
+  nome_civil: Gabriel Cesar de Oliveira Siqueira
+  partido: PL
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Gabriel César
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Gabriel César
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Gabriel Cesar de Oliveira Siqueira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PL
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: thiago-fernandes
+  nome_parlamentar: Thiago Fernandes
+  nome_civil: Thiago Fernandes da Silva
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Thiago Fernandes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Thiago Fernandes
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Thiago Fernandes da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: michael-diniz
+  nome_parlamentar: Michael Diniz
+  nome_civil: Jose Michael Lucena Diniz
+  partido: PL
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Michael Diniz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Michael Diniz
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Jose Michael Lucena Diniz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PL
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: michael-borges
+  nome_parlamentar: Michael Borges
+  nome_civil: Michael Borges de Souza Bernardino
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Michael Borges
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Michael Borges
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Michael Borges de Souza Bernardino
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: rafaela-de-nilda
+  nome_parlamentar: Rafaela de Nilda
+  nome_civil: Raphaela da Silva Cruz
+  partido: SOLIDARIEDADE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Rafaela de Nilda
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Rafaela de Nilda
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Raphaela da Silva Cruz
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: SOLIDARIEDADE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: afranio-bezerra
+  nome_parlamentar: Afrânio Bezerra
+  nome_civil: José Afrânio Bezerra da Silva
+  partido: PL
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - José Afrânio Bezerra da Silva
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Afrânio Bezerra
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: José Afrânio Bezerra da Silva
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: José Afrânio Bezerra da Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PL
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: José Afrânio Bezerra da Silva
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Afrânio Bezerra'', SAPL ''José Afrânio Bezerra da Silva''. As duas estão
+    indexadas; qual é a principal é decisão da Casa.'
+- id: wolney-franca
+  nome_parlamentar: Wolney França
+  nome_civil: Wolney Freitas de Azevedo França
+  partido: PSDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Wolney França
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Wolney França
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Wolney Freitas de Azevedo França
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: dr-cesar-maia
+  nome_parlamentar: Dr. César Maia
+  nome_civil: Cesar Augusto de Paiva Maia
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Dr. César Maia
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Dr. César Maia
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Cesar Augusto de Paiva Maia
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: rhalessa-de-clenio
+  nome_parlamentar: Rhalessa de Clenio
+  nome_civil: Rhalessa Cledylane Freire dos Santos
+  partido: SOLIDARIEDADE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Rhalessa de Clenio
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Rhalessa de Clênio
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Rhalessa Cledylane Freire dos Santos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: SOLIDARIEDADE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: rarika-bastos
+  nome_parlamentar: Rárika Bastos
+  nome_civil: Rarika de Araujo Bastos
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Rárika Bastos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Rárika Bastos
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Rarika de Araujo Bastos
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: eurico-da-japao
+  nome_parlamentar: Eurico da Japão
+  nome_civil: Eurico Shigeyuki dos Santos Shiiki
+  partido: SOLIDARIEDADE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Eurico da Japão
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Eurico da Japão
+      url: https://sapl.parnamirim.rn.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/2403251/sapl.json
+      sha256: 15347f435d23e6ce9e38f798b7dc5b287a1e9701e8130c74feb3130adf7e4ad0
+      coletado_em: '2026-10-27T20:01:36Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Eurico Shigeyuki dos Santos Shiiki
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: SOLIDARIEDADE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:01:24Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+vocabulario_extra: []

@@ -1,0 +1,1191 @@
+# Boa Vista/RR: cadastro gerado por `python -m legis.novo_cadastro`.
+#
+# Gerado, não conferido. Cada campo diz de onde veio, em `fontes:`; o que
+# nenhuma fonte sustenta não está aqui. O que este arquivo não tem, e não pode
+# ter sem alguém que conheça a Casa:
+#
+#   - cargos da Mesa Diretora (ata e site os trazem; nenhuma fonte usada aqui)
+#   - o rito desta Casa. O bloco `ritual:` abaixo são as formulações de
+#     Goiânia e Itaperuna copiadas e unidas, como semente, e não dizem nada
+#     sobre esta Casa. Elas não vão ao decodificador; são regex sobre a saída
+#     do ASR.
+#   - `vocabulario_extra:` está vazio de propósito. Ele alimenta as hotwords,
+#     e termo alheio à janela degrada a transcrição: três termos de outra Casa,
+#     que couberam com folga e não expulsaram nada, levaram o WER de 0,1195
+#     para 0,2104. Preencher exige ouvir uma sessão desta Casa.
+#   - toponímia local além dos distritos do IBGE
+#
+# Gerado em 2026-10-27T20:04:36Z. Fila humana: 11 item(ns), em dados/cadastro/boa-vista/fila-humana.md.
+# Enquanto a fila não estiver vazia, este cadastro não publica matéria.
+procedencia_obrigatoria: true
+cidade: Boa Vista
+uf: RR
+canal_youtube: ''
+site_camara: https://boavista.rr.leg.br
+# Áudio: da própria Casa. A Câmara de Boa Vista publica o áudio de cada
+# sessão em compartilhamentos públicos do Nextcloud dela
+# (nuvem.boavista.rr.leg.br/index.php/s/<código>) e declara o endereço no
+# `url_audio` do SAPL. Alguns registros apontam para link interno
+# (/index.php/f/<n>), que pede login: esses vêm como página HTML e são
+# recusados por `legis/ingestao_casa.py`: nunca contornados.
+#
+# Estado em 2026-10-27: o robots.txt do Nextcloud da Casa é `Disallow: /`
+# (o padrão do Nextcloud), e a ingestão para nele. Cada volta diurna faz um
+# único pedido (o robots.txt) e registra a parada. O caminho é pedir à Câmara:
+# liberar o caminho dos compartilhamentos no robots.txt, ou entregar os
+# arquivos por LAI.
+ingestao:
+  fonte: casa
+  pausa_casa_s: 120
+ritual:
+  anuncio:
+  - com a palavra,?\s+(?:o\s+|a\s+)?(?:nobre\s+)?vereador(?:a)?
+  - (?:concedo|concedeu|concedida|passo|repasso) a palavra (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - tem a palavra (?:o|a) (?:nobre )?vereador(?:a)?
+  - (?:convido|solicito|solicitou) (?:ao|à|a) (?:nobre )?vereador(?:a)?
+  - inscrito(?:a)? (?:o|a) vereador(?:a)?
+  - ^\s*vereador(?:a)?\s+([^,.!?]{2,40})
+  fim:
+  - devolvo a palavra
+  - obrigad[oa],? (?:senhor|sr\.?) presidente
+  - era o que (?:eu )?tinha a dizer
+  - encerro (?:a )?minha fala
+vereadores:
+- id: marcelo-nunes
+  nome_parlamentar: Marcelo Nunes
+  nome_civil: Marcelo de Magalhães Nunes
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Marcelo Nunes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Marcelo Nunes
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Marcelo de Magalhães Nunes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: italo-otavio
+  nome_parlamentar: Italo Otavio
+  nome_civil: Italo Otavio Teixeira Pinto
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Italo Otavio
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Ítalo Otávio
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Italo Otavio Teixeira Pinto
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: barbara-falcao
+  nome_parlamentar: Barbara Falcão
+  nome_civil: Barbara Ribeiro Falcão
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Barbara Falcão
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Bárbara Falcão
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Barbara Ribeiro Falcão
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: walkiria-ribeiro
+  nome_parlamentar: Walkiria Ribeiro
+  nome_civil: Walkiria Ribeiro dos Reis
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Walkiria Ribeiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Walkiria Ribeiro
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Walkiria Ribeiro dos Reis
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: genilson-costa
+  nome_parlamentar: Genilson Costa
+  nome_civil: Genilson Costa e Silva
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Genilson Costa
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Genilson Costa
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Genilson Costa e Silva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: insp-daniel-mangabeira
+  nome_parlamentar: Insp Daniel Mangabeira
+  nome_civil: Moacival Daniel Mangabeira
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Insp Daniel Mangabeira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Insp. Daniel Mangabeira
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Moacival Daniel Mangabeira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: thiago-saraiva
+  nome_parlamentar: Thiago Saraiva
+  nome_civil: Thiago Duarte Saraiva
+  partido: PSD
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Thiago Saraiva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Thiago Saraiva
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Thiago Duarte Saraiva
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSD
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: carol-dantas
+  nome_parlamentar: Carol Dantas
+  nome_civil: Anne Caroliny Dantas Pereira
+  partido: PSD
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Carol Dantas
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Carol Dantas
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Anne Caroliny Dantas Pereira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSD
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: adjalma-goncalves
+  nome_parlamentar: Adjalma Gonçalves
+  nome_civil: Adjalma Gonçalves
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Adjalma Gonçalves
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Adjalma Gonçalves
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Adjalma Gonçalves
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: julio-cezar-medeiros
+  nome_parlamentar: Júlio Cézar Medeiros
+  nome_civil: Júlio Cézar Medeiros Lima
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Júlio Cézar Medeiros
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    nome_civil:
+    - fonte: tse
+      valor: Júlio Cézar Medeiros Lima
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+  revisao_humana:
+  - 'mais de um registro do SAPL casa com esta pessoa: Julio Cezar Medeiros / Julio Cezar Medeiros Lima;
+    Júlio Medeiros / Júlio Cézar Medeiros Lima'
+- id: professor-thiago-reis
+  nome_parlamentar: Professor Thiago Reis
+  nome_civil: Thiago Cesar Reis Pereira
+  partido: PSD
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Prof.º Dr. Thiago Reis
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Professor Thiago Reis
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Prof.º Dr. Thiago Reis
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Thiago Cesar Reis Pereira
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PSD
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Prof.º Dr. Thiago Reis
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Professor Thiago Reis'', SAPL ''Prof.º Dr. Thiago Reis''. As duas estão
+    indexadas; qual é a principal é decisão da Casa.'
+- id: pastora-carla-messias
+  nome_parlamentar: Pastora Carla Messias
+  nome_civil: Carla Demetrio Martins Matos Messias
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Pastora Carla
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Pastora Carla Messias
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Pastora Carla
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Carla Demetrio Martins Matos Messias
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Pastora Carla
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Pastora Carla Messias'', SAPL ''Pastora Carla''. As duas estão indexadas;
+    qual é a principal é decisão da Casa.'
+- id: deyvid-carneiro
+  nome_parlamentar: Deyvid Carneiro
+  nome_civil: Deyvid Everson Silva Carneiro
+  partido: UNIÃO
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Deyvid Carneiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Deyvid Carneiro
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=False
+    nome_civil:
+    - fonte: tse
+      valor: Deyvid Everson Silva Carneiro
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: UNIÃO
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: vava-do-thiangua
+  nome_parlamentar: Vavá do Thianguá
+  nome_civil: Aderval da Rocha Ferreira Filho
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Vavá do Thianguá
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Vavá do Thianguá
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Aderval da Rocha Ferreira Filho
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: bruno-perez
+  nome_parlamentar: Bruno Perez
+  nome_civil: Bruno Perez de Sales
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Bruno Perez
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Bruno Perez
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Bruno Perez de Sales
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: adnan-lima
+  nome_parlamentar: Adnan Lima
+  nome_civil: Adnan Wadson de Lima
+  partido: DC
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Adnan Lima
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Adnan Lima
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Adnan Wadson de Lima
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: DC
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: roberto-franco
+  nome_parlamentar: Roberto Franco
+  nome_civil: Roberto Conceição dos Santos Franco
+  partido: DC
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Roberto Franco
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Roberto Franco
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Roberto Conceição dos Santos Franco
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: DC
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: fogaca
+  nome_parlamentar: Fogaça
+  nome_civil: Thiago Coelho Fogaça
+  partido: MDB
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Thiago Fogaça
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Fogaça
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Thiago Fogaça
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Thiago Coelho Fogaça
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: MDB
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Thiago Fogaça
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Fogaça'', SAPL ''Thiago Fogaça''. As duas estão indexadas; qual é a principal
+    é decisão da Casa.'
+- id: aline-rezende
+  nome_parlamentar: Aline Rezende
+  nome_civil: Aline Maria de Menezes Rezende Chagas
+  partido: PP
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Aline Rezende
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Aline Rezende
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Aline Maria de Menezes Rezende Chagas
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PP
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: pr-gill-rocha
+  nome_parlamentar: Pr Gill Rocha
+  nome_civil: Gildevaldo da Luz Rocha
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  variacoes:
+  - Pastor Gill Rocha
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Pr Gill Rocha
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Pastor Gill Rocha
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Gildevaldo da Luz Rocha
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+    variacoes:
+    - fonte: sapl
+      valor: Pastor Gill Rocha
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: forma divergente do TSE
+  conflito:
+  - nome_parlamentar
+  revisao_humana:
+  - 'nome de urna diverge: TSE ''Pr Gill Rocha'', SAPL ''Pastor Gill Rocha''. As duas estão indexadas;
+    qual é a principal é decisão da Casa.'
+- id: tuti-lopes
+  nome_parlamentar: Tuti Lopes
+  nome_civil: Maria Ines Maturano Lopes
+  partido: PODE
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Tuti Lopes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Tuti Lopes
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=False
+    nome_civil:
+    - fonte: tse
+      valor: Maria Ines Maturano Lopes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PODE
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: jeu-nunes
+  nome_parlamentar: Jeu Nunes
+  nome_civil: Jeusivania Pereira Nunes
+  partido: PDT
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Jeu Nunes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR MÉDIA
+    - fonte: sapl
+      valor: Jeu Nunes
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Jeusivania Pereira Nunes
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: PDT
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+- id: manoel-neves
+  nome_parlamentar: Manoel Neves
+  nome_civil: Manoel Neves de Macedo
+  partido: REPUBLICANOS
+  mandato:
+    inicio: '2025-01-01'
+    fim: '2028-12-31'
+  fontes:
+    nome_parlamentar:
+    - fonte: tse
+      valor: Manoel Neves
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_URNA_CANDIDATO, ELEITO POR QP
+    - fonte: sapl
+      valor: Manoel Neves
+      url: https://sapl.boavista.rr.leg.br/api/parlamentares/parlamentar/?format=json&limit=200
+      arquivo: dados/cadastro/evidencias/1400100/sapl.json
+      sha256: 83ad9041dd86617a5af139f1933a5c3276a09c9a13a46903beb85e2e9c8c2438
+      coletado_em: '2026-10-27T20:04:33Z'
+      detalhe: nome_parlamentar, ativo=True
+    nome_civil:
+    - fonte: tse
+      valor: Manoel Neves de Macedo
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: NM_CANDIDATO
+    partido:
+    - fonte: tse
+      valor: REPUBLICANOS
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: SG_PARTIDO na eleição de 2024; filiação de hoje pode diferir
+    mandato:
+    - fonte: tse
+      valor: 2025-01-01..2028-12-31
+      url: https://dadosabertos.tse.jus.br/dataset/candidatos-2024
+      arquivo: dados/tse/consulta_cand_2024_BRASIL.csv
+      sha256: df0178377bf76ed2422a0d0ad663613b3e11b49bf83003c73e199b2dd7c7c597
+      coletado_em: '2026-10-27T20:04:14Z'
+      detalhe: mandato da eleição de 2024; o NÚMERO da legislatura nenhuma fonte usada aqui fornece
+vocabulario_extra: []
