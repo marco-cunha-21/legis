@@ -73,7 +73,7 @@ seção 2.
   rotina roda `scripts/benchmark-senado.py medir` sozinha e escreve
   `dados/senado/benchmark.json` com todos os quartos de referência, inclusive
   estes. Esse arquivo (e qualquer saída de medida destas sessões) não é aberto
-  por ninguém, pessoa ou agente, até o commit de X e Y.
+  por ninguém até o commit de X e Y.
 
 ## 4. Método, métricas, teste estatístico, X e Y
 

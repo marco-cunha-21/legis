@@ -22,6 +22,17 @@ Cada número do README sai desta tabela. A coluna "data" diz quando ele foi cont
 
 `dados/amostra/painel.json` traz `conferido_em` 10/11/2026, a data em que o painel foi conferido; as duas contagens da Câmara dos Deputados foram trocadas depois pelas dos arquivos anuais lidos em 15/11/2026, como dizem as unidades delas no próprio arquivo, e o campo não foi mudado porque o arquivo não diz se o resto foi conferido de novo nesse dia. A data de cada número é a da coluna "data".
 
+## Site
+
+Os números do site publicado saem de `numeros.json`, que o próprio site serve em https://legis-mog.pages.dev/numeros.json com a regra de contagem de cada um.
+
+| medida | valor | definição | data |
+|---|---|---|---|
+| votações nominais da Câmara no site | 1.147 | Plenário, de 2023 a 03/12/2026: 1.145 com o voto de cada deputado e 2 secretas, só com o placar | 09/12/2026 |
+| votações nominais do Senado no site | 438 | Plenário, de 2023 a 18/11/2026: 198 com o voto de cada senador e 240 secretas, só com o placar | 09/12/2026 |
+| assembleias com o voto de cada deputado | 6 de 27 | Acre, Ceará, Paraíba, Piauí, Rio Grande do Norte e Rondônia; as 27 são as 26 assembleias e a Câmara Legislativa do Distrito Federal | 09/12/2026 |
+| números conferidos pela recontagem | 73.121, com 0 diferença | cada número de `numeros.json` refeito a partir dos dados por um programa separado do gerador | 09/12/2026 |
+
 ## Recoleta dos votos municipais
 
 A verificação dos votos municipais também recoleta 10 votações por outra URL e compara; o código de hoje conta à parte a recoleta que não conseguiu baixar. O resultado gravado (`dados/amostra/votos-municipais-resumo.json`: `recoleta_amostra` 10, `recoleta_igual` 0) foi contado em 18/11/2026 pela regra antiga, que somava a recoleta que não baixou com a diferente, e a separação não pode ser refeita: ele não diz quantas votações diferiram, e a recoleta não é uma garantia.

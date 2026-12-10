@@ -2,6 +2,12 @@
 
 O formato segue o [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) e o projeto usa [versionamento semântico](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Changed
+
+- README: endereço do site e dos conjuntos de dados, resumo em inglês, a seção "No ar" com o que o site mostra, e o resultado da lista de nomes na seção de pesquisa. Os números do site entram em `docs/numeros.md`.
+
 ## [0.1.0] - 2026-12-07
 
 Primeira versão pública, publicada como um commit único; a data da versão é a desse commit. O histórico de trabalho anterior (17/08 a 23/11/2026) está num bundle privado; ver `pesquisa/PROVENANCE.md`. As seções Changed e Fixed descrevem o que mudou entre o fim desse histórico, em 23/11/2026, e a publicação.

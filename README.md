@@ -3,11 +3,27 @@
 [![testes](https://github.com/marco-cunha-21/legis/actions/workflows/testes.yml/badge.svg)](https://github.com/marco-cunha-21/legis/actions/workflows/testes.yml)
 [![licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
+Site: [legis-mog.pages.dev](https://legis-mog.pages.dev). Dados: [legis-votacoes](https://huggingface.co/datasets/Marco12collav/legis-votacoes) e [legis-asr-senado](https://huggingface.co/datasets/Marco12collav/legis-asr-senado). Pesquisa: [pesquisa/RESULTADOS.md](pesquisa/RESULTADOS.md).
+
 O Legis reúne as votações das casas legislativas brasileiras: Câmara dos Deputados, Senado, assembleias estaduais e câmaras municipais. Cada registro guarda o link da página oficial de onde saiu, para que qualquer pessoa possa conferir.
 
 A ideia é atender quem quer saber como votou a câmara de uma cidade que nenhum jornal acompanha. Pode ser um jornalista local, alguém que pesquisa o legislativo ou um morador.
 
 Este repositório tem o código de coleta, conferência e limpeza, os testes, uma amostra agregada dos dados e a pesquisa sobre transcrição de sessões.
+
+## In English
+
+Legis is a public record of how Brazilian legislators voted, built from each chamber's open data. The [site](https://legis-mog.pages.dev) covers roll-call votes from 2023 to 2026: over a thousand in the Chamber of Deputies, 438 in the Senate, and those of the six state assemblies that publish each member's vote in a readable form. Every vote page links to the official record, and every figure on the site is recomputed from the data by a second, independent program before publication.
+
+This repository holds the collectors, the checks, the personal-data cleaning, the tests, and a study on transcribing legislative sessions with Whisper. The main finding of the study is a trade-off: giving the model the list of senators' names gets more names right (49 to 66 of 73) but makes it skip speech, and the words it leaves out more than double. A name-recovery step applied after transcription keeps the gain without that cost: 151 to 166 of 181 names on 15 held-out sessions. The experiments that failed are documented alongside the ones that worked, in [pesquisa/RESULTADOS.md](pesquisa/RESULTADOS.md). The documentation is in Portuguese.
+
+## No ar
+
+O [site](https://legis-mog.pages.dev) mostra as votações nominais do Plenário de 2023 a 2026: 1.147 da Câmara dos Deputados, 438 do Senado e as de 6 das 27 assembleias. Nas votações abertas aparece o voto de cada parlamentar; nas secretas, só o placar. Cada página de votação leva ao registro oficial.
+
+Os números que o site mostra estão no arquivo [numeros.json](https://legis-mog.pages.dev/numeros.json), cada um com a regra de contagem. Antes de publicar, um segundo programa refaz todos a partir dos dados. Na versão de 09/12/2026 foram 73.121 números, sem nenhuma diferença.
+
+As votações municipais da seção seguinte estão na coleta e ainda não estão no site. O código que gera o site entra neste repositório na próxima versão.
 
 ## Números
 
@@ -58,6 +74,8 @@ python coleta/sapl_nacional.py conferir
 ## Pesquisa
 
 As sessões legislativas têm uma vantagem sobre o áudio comum: muito do que é dito já foi publicado de alguma forma. A pauta e os inscritos saem antes, e no Senado e na Câmara as notas taquigráficas saem depois. A pesquisa testa se dá para usar esse material para transcrever melhor.
+
+O resultado que mais mudou o projeto foi sobre a lista de nomes. Dar ao modelo os nomes dos senadores fez os nomes certos subirem de 49 para 66 em 73, mas as palavras que ele deixa de transcrever foram de 448 para 1.070 nos mesmos 49 trechos. A lista faz o modelo pular fala, e o erro total esconde isso se as palavras perdidas não forem contadas à parte.
 
 O experimento principal usava o alinhamento forçado para decidir em que trechos vale rodar o reconhecimento de fala, e não passou no critério fixado para ele. Já a recuperação de nomes de senador depois da transcrição funcionou: em 15 sessões que não serviram para desenvolver o método, os nomes certos passaram de 151 para 166 de 181, sem aumentar o erro geral. Esse teste foi pré-registrado, com um desvio que a [ficha do experimento](pesquisa/experimentos/nomes-pos-decodificacao/README.md) explica.
 
